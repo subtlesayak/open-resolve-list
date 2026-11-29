@@ -1,1 +1,1 @@
-export const catalogueVersion="3fd537c1ad4228bc";
+export const catalogueVersion="194154dc55c6a164";

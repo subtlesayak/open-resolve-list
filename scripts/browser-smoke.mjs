@@ -255,7 +255,7 @@ try{
  const newestRevision=versionHistory.locator('ol > li').first();
  await newestRevision.getByRole('heading',{name:'Source update',exact:true}).waitFor();
  const revisionRecord=JSON.parse(await readFile(new URL('../site/api/v1/resources/autoresolvedeb.json',import.meta.url),'utf8')).resource;
- const revision=revisionRecord.history.find(item=>item.release==='v1.31');
+ const [revision]=[...revisionRecord.history].sort((a,b)=>b.catalogue_date.localeCompare(a.catalogue_date));
  assert.deepEqual(await newestRevision.locator('ul li').allTextContents(),revision.changes);
  assert.doesNotMatch(await versionHistory.textContent(),/\b[a-f\d]{40}\b/i);
  await newestRevision.getByText('Provider notes and links',{exact:true}).press('Enter');
