@@ -76,7 +76,20 @@ Search topics are maintained as `tags` and `search_sources` in each canonical re
 
 Every **update listings** request must revisit **all sources used by the project so far**, including earlier discovery sources and unresolved leads. The source set grows with each update; do not limit a run to recent additions, a few preferred providers or one subreddit.
 
-An update run follows this order: (1) build the accumulated source checklist; (2) check every maintained GitHub repository, release/tag and discovered changelog; (3) check external providers, BMD support pages, marketplaces and all maintained Reddit communities for the preceding seven days; (4) verify every candidate against its original provider; (5) update canonical records, versions, tags, platform and compatibility evidence; (6) record each qualifying provider change in `data/provider-updates.json` with its source changelog; (7) update `CHANGELOG.md`, create one GitHub catalogue release when the run contains a verified provider addition or change, and refresh `data/catalogue-releases.json`; (8) write `data/latest-update.json`, using an empty `added_urls` array when there are no new resources; (9) run `node scripts/rebuild.mjs` and the full serial test suite; and (10) push the reviewed commit and confirm the Pages deployment. Research captures and local paths never enter the repository or release notes.
+An update run follows this order:
+
+1. Build the accumulated source checklist.
+2. Check every maintained GitHub repository, its releases, tags and discovered changelogs. Review the catalogue and upstream issue queues using the [GitHub issues review](#github-issues-review).
+3. Check external providers, BMD support pages, marketplaces and all maintained Reddit communities for the preceding seven days.
+4. Verify every candidate against its original provider.
+5. Update canonical records, versions, tags, platforms and compatibility evidence.
+6. Record each qualifying provider change in `data/provider-updates.json` with its source changelog.
+7. Update `CHANGELOG.md`, create one GitHub catalogue release when the run contains a verified provider addition or change, and refresh `data/catalogue-releases.json`.
+8. Write `data/latest-update.json`, using an empty `added_urls` array when there are no new resources.
+9. Run `node scripts/rebuild.mjs` and the full serial test suite.
+10. Push the reviewed commit and confirm the Pages deployment.
+
+Keep research captures and local paths out of the repository and release notes.
 
 Source changelog evidence is kept in `data/provider-updates.json` under each update's `changelogs` array. Repository-wide audit results and discovered root changelog links are kept in `data/update-audit.json`; version evidence is in `data/versions.json` and `data/version-overrides.json`. The public `CHANGELOG.md` and Updates page show the reviewed catalogue changes, while each resource detail page links back to the provider's original release or changelog. A source with no published changelog remains explicitly marked as having no detailed changelog; repository activity alone is not converted into a product update.
 
@@ -86,7 +99,7 @@ Build a deduplicated source checklist before starting. Use all `data/*-discoveri
 
 The checklist must cover these source families:
 
-- All listed GitHub projects, their releases, tags and relevant repository activity, plus previously used GitHub discovery searches and directory repositories.
+- The catalogue's GitHub issues and all listed GitHub projects, including their issue trackers, releases, tags and relevant repository activity. Include previously used GitHub discovery searches and directory repositories.
 - Original creator websites, product pages, documentation, downloads and changelogs; previously used marketplaces such as Gumroad, Superhive, Ko-fi, itch.io and creator stores.
 - Official Blackmagic Design product, support, download, manual, training, SDK and forum sources, including new support notes and documentation.
 - Community directories, wikis, Reactor/package sources, forums and other previously used websites, including links discovered through bookmarks and earlier directory scans.
@@ -95,6 +108,12 @@ The checklist must cover these source families:
 For each source, record the attempt time, review window where applicable, outcome and next action in local research notes. Distinguish checked with changes, checked with no relevant changes, inaccessible and partially reviewed. Follow relevant new links, verify them against original sources and deduplicate candidates. A blocked page stays on the checklist for future attempts; it must not silently disappear. Report coverage gaps at completion, and never describe unattempted or partial checks as a complete source review. This workflow does not promise every page or historical comment on the internet has been crawled.
 
 For every new item, generate and review descriptive search tags from its title, description and original creator sources, then add its tags and original sources to the canonical record in the same change. Include specific tasks, effects and supported film-stock concepts where the source documents them; do not guess brand or compatibility claims. Review existing tags when an item's purpose changes.
+
+### GitHub issues review
+
+- Review [Open Resolve List issues](https://github.com/subtlesayak/open-resolve-list/issues) for new resource submissions and listing corrections. Check open and unresolved submissions, plus issues created, updated or closed since the last review. Verify the original provider link, check for duplicates and review tags before adding a resource. Retain the public issue permalink as discovery evidence when safe to share.
+- Review each maintained upstream GitHub issue tracker for reports updated since the last review, including newly closed issues and earlier unresolved leads. For a claimed fix, follow the link to provider release notes, a merged pull request or a commit. Confirm which published version contains the fix before recording it as released. If the change is only verified in source, use the existing **Source update** convention where it qualifies. Keep the original release or source link in the changelog and resource history. Issue closure alone is insufficient evidence of a fix.
+- Record the review window, inaccessible or disabled trackers, unresolved reports and next actions in the local research notes. Retain the issue and provider links for follow-up. Keep raw issue text, logs and personal details out of published materials.
 
 ### Reddit review: trailing seven days
 

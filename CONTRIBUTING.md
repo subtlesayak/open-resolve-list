@@ -20,6 +20,8 @@ The weekly maintenance workflow can also synchronize every canonical HTTPS resou
 
 Every `update listings` pass must also review previous catalogue releases and the provider changelog or release source for each changed plugin or resource. Keep those links in `data/provider-updates.json`, expose the relevant catalogue release on the resource page, and verify the Updates page after rebuilding. Do not publish personal data, contact details, credentials, private files, local paths or bookmark-export details anywhere in the repository, GitHub release notes, generated site or submission forms.
 
+Every `update listings` pass must check catalogue issues for new submissions and corrections and upstream issues for fixes to listed resources. Verify each submission and fix with original provider evidence, retain the relevant public source links and record incomplete checks locally. Follow the [GitHub issues review](WEBSITE.md#github-issues-review).
+
 Write release notes with recognizable tool headings and short change bullets in plain language. Use readable version labels and **Source update** for repository revisions; preserve exact hashes in structured history and linked sources. Summarize additions by purpose and access, and show a local preview before publishing. Follow [Readable release notes](AGENTS.md#readable-release-notes) for every future listings update.
 
 Record newly checked vendor versions in `data/version-overrides.json`, with their exact source and check date. These override earlier discovery evidence without rewriting historical snapshots. Do not convert listing/forum ages into release dates.
