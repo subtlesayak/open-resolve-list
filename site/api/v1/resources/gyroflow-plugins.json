@@ -51,18 +51,18 @@
         "note": "Provider-listed platforms; see limitations and exact builds."
       },
       {
-        "field": "version",
-        "level": "documented",
-        "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.0",
-        "checked_at": "2026-11-14T07:53:12.819Z",
-        "note": "Provider release evidence."
-      },
-      {
         "field": "requirements",
         "level": "documented",
         "source": "https://github.com/gyroflow/docs.gyroflow.xyz/blob/main/video-editor-plugins/davinci-resolve-openfx.md",
         "checked_at": "2026-11-23",
         "note": "Provider documents loading a saved Gyroflow project in Resolve Free. Automatic loading for the current clip requires Studio with external scripting enabled."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider evidence."
       }
     ],
     "unknownFields": [
@@ -77,18 +77,39 @@
       "name": "gyroflow/gyroflow-plugins",
       "url": "https://github.com/gyroflow/gyroflow-plugins",
       "kind": "stable-release",
-      "version": "v3.0.0",
-      "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.0",
-      "date": "2026-11-07T01:55:35Z",
-      "checked_at": "2026-11-14T07:53:12.819Z",
+      "version": "v3.0.1",
+      "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+      "date": "2026-11-27T02:24:26Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
       "note": "Original provider source reviewed."
     },
-    "releaseDate": "2026-11-07T01:55:35Z",
-    "activityDate": "2026-11-20T03:52:34Z",
-    "stars": 150,
-    "metadataChecked": "2026-11-21T06:10:41.855Z",
+    "releaseDate": "2026-11-27T02:24:26Z",
+    "activityDate": "2026-11-27T01:40:53Z",
+    "stars": 153,
+    "metadataChecked": "2026-11-29T08:10:35.742Z",
     "history": [
+      {
+        "name": "gyroflow/gyroflow-plugins",
+        "display_name": "gyroflow-plugins",
+        "url": "https://github.com/gyroflow/gyroflow-plugins",
+        "from": "v3.0.0",
+        "to": "v3.0.1",
+        "release": "v1.33",
+        "catalogue_date": "2026-11-30",
+        "upstream_date": "2026-11-27T02:24:26Z",
+        "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+        "summary": "The provider published v3.0.1 without detailed release notes.",
+        "changes": [
+          "The provider published v3.0.1 without detailed release notes."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1"
+          }
+        ]
+      },
       {
         "name": "gyroflow/gyroflow-plugins",
         "url": "https://github.com/gyroflow/gyroflow-plugins",
@@ -111,6 +132,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.33",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+      },
       {
         "version": "v1.30",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.30"

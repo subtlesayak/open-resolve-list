@@ -4,17 +4,17 @@
     {
       "id": "captions",
       "label": "Captions & dialogue",
-      "count": 30
+      "count": 31
     },
     {
       "id": "color",
       "label": "Color & film looks",
-      "count": 121
+      "count": 122
     },
     {
       "id": "fusion",
       "label": "Fusion & animation",
-      "count": 131
+      "count": 132
     },
     {
       "id": "workflow",
@@ -29,7 +29,7 @@
     {
       "id": "audio",
       "label": "Audio",
-      "count": 11
+      "count": 12
     },
     {
       "id": "development",

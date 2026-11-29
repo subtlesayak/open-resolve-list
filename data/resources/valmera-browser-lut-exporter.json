@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "id": "valmera-browser-lut-exporter",
+  "name": "Valmera Browser LUT Exporter",
+  "creator": "Valmera",
+  "urls": {
+    "canonical": "https://valmera.io/tools/color-grade-video#use-lut",
+    "previous": []
+  },
+  "origin": "external",
+  "official": false,
+  "reference": false,
+  "category": "Color / Film",
+  "kind": "workflow-app",
+  "tasks": [
+    "color"
+  ],
+  "tags": [
+    "3d lut",
+    "cube lut",
+    "test chart",
+    "color grading",
+    "display-referred",
+    "sdr",
+    "monochrome",
+    "ffmpeg"
+  ],
+  "description": "Free local browser grade preview and 33-point display-referred .cube LUT export. Includes RGB test charts, a sample monochrome LUT and provider measurements from FFmpeg. Log and HDR footage need an appropriate input transform before applying the LUT. Resolve import and playback were not tested.",
+  "display_description": "Free local browser grade preview and 33-point display-referred .cube LUT export. Includes RGB test charts, a sample monochrome LUT and provider measurements from FFmpeg. Log and HDR footage need an appropriate input transform before applying the LUT. Resolve import and playback were not tested.",
+  "access": "Free local preview and LUT export",
+  "accessGroup": "free",
+  "platforms": [],
+  "platform_notes": "Browser with Canvas filter support.",
+  "display_platforms": "",
+  "display_platform_notes": "Browser with Canvas filter support.",
+  "platform_source": "https://valmera.io/tools/color-grade-video#use-lut",
+  "platform_checked_at": "2026-11-30",
+  "research_snapshot": null,
+  "stars": null,
+  "last_pushed_at": null,
+  "metadata_checked_at": null,
+  "requirements": {
+    "editions": [],
+    "resolve": [],
+    "architectures": [],
+    "gpu": null,
+    "processing": "local",
+    "pricing": "free",
+    "account": "not-required",
+    "dependencies": "Browser with Canvas filter support.",
+    "installation": null
+  },
+  "version": {
+    "name": "Valmera Browser LUT Exporter",
+    "url": "https://valmera.io/tools/color-grade-video#use-lut",
+    "kind": "unverified",
+    "version": null,
+    "source": "https://valmera.io/tools/color-grade-video#use-lut",
+    "date": null,
+    "date_kind": null,
+    "checked_at": "2026-11-29T19:53:20.063Z",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "requirements",
+      "level": "documented",
+      "source": "https://valmera.io/tools/color-grade-video#use-lut",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Browser with Canvas filter support."
+    },
+    {
+      "field": "version",
+      "level": "documented",
+      "source": "https://valmera.io/tools/color-grade-video#use-lut",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Provider version evidence."
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://valmera.io/tools/color-grade-video#use-lut"
+  ],
+  "tags_reviewed_at": "2026-11-30",
+  "requirements_reviewed": true
+}

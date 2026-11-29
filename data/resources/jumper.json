@@ -53,12 +53,12 @@
     "name": "Jumper",
     "url": "https://getjumper.io/",
     "kind": "vendor-version",
-    "version": "macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637",
+    "version": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
     "source": "https://docs.getjumper.io/release-notes/macos",
-    "date": "2026-11-20",
+    "date": "2026-11-22",
     "date_kind": "release",
-    "checked_at": "2026-11-21",
-    "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+    "checked_at": "2026-11-29T19:53:20.063Z",
+    "note": "Original provider source reviewed."
   },
   "evidence": [
     {
@@ -72,15 +72,8 @@
       "field": "version",
       "level": "documented",
       "source": "https://docs.getjumper.io/release-notes/macos",
-      "checked_at": "2026-11-14T07:53:12.819Z",
-      "note": "Provider release evidence."
-    },
-    {
-      "field": "version",
-      "level": "documented",
-      "source": "https://docs.getjumper.io/release-notes/macos",
-      "checked_at": "2026-11-21",
-      "note": "Explicit provider version; no date is inferred when absent."
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider evidence."
     }
   ],
   "unknownFields": [
@@ -92,6 +85,32 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "Jumper",
+      "display_name": "Jumper",
+      "url": "https://getjumper.io/",
+      "from": "macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637",
+      "to": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-22",
+      "source": "https://docs.getjumper.io/release-notes/macos",
+      "summary": "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support. The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19.",
+      "changes": [
+        "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support.",
+        "The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19."
+      ],
+      "changelogs": [
+        {
+          "label": "macOS release notes",
+          "url": "https://docs.getjumper.io/release-notes/macos"
+        },
+        {
+          "label": "Windows release notes",
+          "url": "https://docs.getjumper.io/release-notes/windows"
+        }
+      ]
+    },
     {
       "name": "Jumper",
       "url": "https://getjumper.io/",

@@ -215,12 +215,12 @@
       "name": "WyattBlue/auto-editor",
       "url": "https://github.com/WyattBlue/auto-editor",
       "kind": "stable-release",
-      "version": "31.10.0",
-      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.10.0",
-      "date": "2026-11-23T07:05:00Z",
-      "checked_at": "2026-11-23",
+      "version": "31.11.0",
+      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+      "date": "2026-11-28T20:31:47Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Reviewed the original provider release notes."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "neezr/Auto-Rename-for-DaVinci-Resolve",
@@ -313,30 +313,32 @@
       "name": "Greenysmac/awesome-davinci-resolve",
       "url": "https://github.com/Greenysmac/awesome-davinci-resolve",
       "kind": "commit",
-      "version": "6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
-      "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
-      "date": "2026-09-07T00:53:06Z",
-      "checked_at": "2026-09-15T05:06:04.860Z"
+      "version": "7d22cee58fa66f48cf442554dd9c473237035b80",
+      "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80",
+      "date": "2026-11-28T22:09:37Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "date_kind": "commit",
+      "note": "Verified source revision."
     },
     {
       "name": "ynput/ayon-resolve",
       "url": "https://github.com/ynput/ayon-resolve",
       "kind": "stable-release",
-      "version": "0.6.7",
-      "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.6.7",
-      "date": "2026-10-30T13:06:10Z",
-      "checked_at": "2026-11-06T08:18:50.375Z",
+      "version": "0.7.0",
+      "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
+      "date": "2026-11-27T15:10:15Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Original source reviewed; catalogue review date is separate from the release date."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "veritus-git/BadWords",
       "url": "https://github.com/veritus-git/BadWords",
       "kind": "stable-release",
-      "version": "4.0.1",
-      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.0.1",
-      "date": "2026-11-11T21:05:56Z",
-      "checked_at": "2026-11-14T07:53:12.819Z",
+      "version": "4.1.2",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
+      "date": "2026-11-26T20:45:09Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
       "note": "Original provider source reviewed."
     },
@@ -513,12 +515,12 @@
       "name": "Bipedal/BMD-MicroColorPanel-Tools",
       "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
       "kind": "commit",
-      "version": "f044256c15ad024b92b401687ace3d106c67e41a",
-      "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/f044256c15ad024b92b401687ace3d106c67e41a",
-      "date": "2026-11-17T23:49:39Z",
-      "date_kind": null,
-      "checked_at": "2026-11-21",
-      "note": "Source revision; the repository has no published release."
+      "version": "47be096949d0720e066fa26ee5b08bad9bf193b1",
+      "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1",
+      "date": "2026-11-26T17:56:29Z",
+      "date_kind": "commit",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Verified source revision."
     },
     {
       "name": "Microck/boilify",
@@ -822,21 +824,21 @@
       "name": "stoatworks-labs/cogwheel",
       "url": "https://github.com/stoatworks-labs/cogwheel",
       "kind": "stable-release",
-      "version": "v0.6.3",
-      "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.3",
-      "date": "2026-10-11T17:44:46Z",
-      "checked_at": "2026-10-26T08:19:35.198Z",
+      "version": "v0.6.4",
+      "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
+      "date": "2026-11-29T06:53:13Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Original provider evidence reviewed; review date is separate from product release date."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "ciqueira/ColorEqualizer",
       "url": "https://github.com/ciqueira/ColorEqualizer",
       "kind": "stable-release",
-      "version": "eq-v0.6.6",
-      "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.6.6",
-      "date": "2026-11-07T13:28:02Z",
-      "checked_at": "2026-11-14T07:53:12.819Z",
+      "version": "eq-v0.7.5",
+      "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5",
+      "date": "2026-11-27T04:10:37Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
       "note": "Original provider source reviewed."
     },
@@ -943,12 +945,12 @@
       "name": "CrossFlow",
       "url": "https://nablast.com/",
       "kind": "vendor-version",
-      "version": "1.2",
-      "source": "https://nablast.com/release-notes/",
-      "date": null,
-      "date_kind": null,
-      "checked_at": "2026-11-21",
-      "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+      "version": "1.2.1",
+      "source": "https://nablast.com/release-notes/#v1-2-1",
+      "date": "2026-11-19",
+      "date_kind": "release",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider source reviewed."
     },
     {
       "name": "CutDetect",
@@ -1299,12 +1301,12 @@
       "name": "samuelgursky/davinci-resolve-mcp",
       "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
       "kind": "stable-release",
-      "version": "v5.4.0",
-      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.4.0",
-      "date": "2026-11-20T03:33:05Z",
-      "checked_at": "2026-11-21",
+      "version": "v5.7.4",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
+      "date": "2026-11-28T20:54:22Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Original provider release notes reviewed; not independently installation-tested."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "DaVinci Resolve Micro Color Panel Manual",
@@ -1802,6 +1804,17 @@
       "checked_at": "2026-09-06T12:10:32.364Z"
     },
     {
+      "name": "TulunLK/design2fusion",
+      "url": "https://github.com/TulunLK/design2fusion",
+      "kind": "vendor-version",
+      "version": "0.2.0",
+      "source": "https://github.com/TulunLK/design2fusion#readme",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider documentation reviewed."
+    },
+    {
       "name": "Desktop Video Manual",
       "url": "https://documents.blackmagicdesign.com/UserManuals/DesktopVideoManual.pdf",
       "kind": "not-applicable",
@@ -2187,12 +2200,12 @@
       "name": "EdvinNilsson/ffmpeg_encoder_plugin",
       "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
       "kind": "stable-release",
-      "version": "v1.5.0",
-      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.0",
-      "date": "2026-11-21T18:22:32Z",
-      "checked_at": "2026-11-23",
+      "version": "v1.5.1",
+      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+      "date": "2026-11-23T16:59:06Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Reviewed the original provider release notes."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "ctsrc/ffmpeg-extract-clips-davinci-resolve-edl",
@@ -2718,10 +2731,10 @@
       "name": "gyroflow/gyroflow-plugins",
       "url": "https://github.com/gyroflow/gyroflow-plugins",
       "kind": "stable-release",
-      "version": "v3.0.0",
-      "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.0",
-      "date": "2026-11-07T01:55:35Z",
-      "checked_at": "2026-11-14T07:53:12.819Z",
+      "version": "v3.0.1",
+      "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+      "date": "2026-11-27T02:24:26Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
       "note": "Original provider source reviewed."
     },
@@ -2787,12 +2800,12 @@
       "name": "Jumper",
       "url": "https://getjumper.io/",
       "kind": "vendor-version",
-      "version": "macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637",
+      "version": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
       "source": "https://docs.getjumper.io/release-notes/macos",
-      "date": "2026-11-20",
+      "date": "2026-11-22",
       "date_kind": "release",
-      "checked_at": "2026-11-21",
-      "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider source reviewed."
     },
     {
       "name": "Just Highlighter Plus",
@@ -2895,6 +2908,17 @@
       "checked_at": "2026-09-08"
     },
     {
+      "name": "Layer AI for DaVinci Resolve",
+      "url": "https://layer.ai/integrations/davinci-resolve",
+      "kind": "vendor-version",
+      "version": "0.1.11",
+      "source": "https://layer.ai/integrations/davinci-resolve",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider documentation reviewed."
+    },
+    {
       "name": "LCS-VSP/LCS-DCTLs",
       "url": "https://github.com/LCS-VSP/LCS-DCTLs",
       "kind": "commit",
@@ -2988,10 +3012,12 @@
       "name": "stoatworks-labs/macroblock",
       "url": "https://github.com/stoatworks-labs/macroblock",
       "kind": "stable-release",
-      "version": "v0.1.4",
-      "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.4",
-      "date": "2026-09-22T18:01:35Z",
-      "checked_at": "2026-09-26T00:00:00Z"
+      "version": "v0.1.5",
+      "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
+      "date": "2026-11-29T02:37:09Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "date_kind": "release",
+      "note": "Original provider source reviewed."
     },
     {
       "name": "MagicGradient",
@@ -4106,10 +4132,12 @@
       "name": "postflows/resolve-multicam-angle-colorizer",
       "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
       "kind": "commit",
-      "version": "e696dc7a5d966374510b26557707a7305a1af453",
-      "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/e696dc7a5d966374510b26557707a7305a1af453",
-      "date": "2026-09-13T05:51:53Z",
-      "checked_at": "2026-09-15T05:06:04.860Z"
+      "version": "cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+      "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+      "date": "2026-11-26T21:01:33Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "date_kind": "commit",
+      "note": "Verified source revision."
     },
     {
       "name": "david-ca6/Resolve-OpenCaptions",
@@ -4388,12 +4416,12 @@
       "name": "shumaiOne/shumai",
       "url": "https://github.com/shumaiOne/shumai",
       "kind": "stable-release",
-      "version": "v0.7.0",
-      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.0",
-      "date": "2026-11-18T13:25:32Z",
-      "checked_at": "2026-11-21",
+      "version": "v0.7.2",
+      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
+      "date": "2026-11-27T12:16:16Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Original provider release notes reviewed; not independently installation-tested."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "Shutter Encoder",
@@ -4433,6 +4461,17 @@
       "date": "2021-02-17",
       "date_kind": "Reactor manifest date",
       "checked_at": "2026-09-06"
+    },
+    {
+      "name": "alibahrawy/smoothyapp",
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "kind": "stable-release",
+      "version": "v3.6.0",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
+      "date": "2026-11-24T23:08:24Z",
+      "date_kind": "release",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider documentation reviewed."
     },
     {
       "name": "cutbypham/snap-captions",
@@ -4579,12 +4618,12 @@
       "name": "HooperH/SubFix",
       "url": "https://github.com/HooperH/SubFix",
       "kind": "stable-release",
-      "version": "v3.4.1",
-      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
-      "date": "2026-11-16T10:20:27Z",
-      "checked_at": "2026-11-21",
+      "version": "v3.4.4",
+      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+      "date": "2026-11-28T03:44:45Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Original provider release notes reviewed; not independently installation-tested."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "BambooYC123/SubtitleYC",
@@ -5083,6 +5122,17 @@
       "checked_at": "2026-09-06T12:10:27.497Z"
     },
     {
+      "name": "Valmera Browser LUT Exporter",
+      "url": "https://valmera.io/tools/color-grade-video#use-lut",
+      "kind": "unverified",
+      "version": null,
+      "source": "https://valmera.io/tools/color-grade-video#use-lut",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider documentation reviewed."
+    },
+    {
       "name": "VanityFilter",
       "url": "https://www.vanityfilter.com/",
       "kind": "vendor-version",
@@ -5195,12 +5245,12 @@
       "name": "JaySNL/VSTForResolveLinux",
       "url": "https://github.com/JaySNL/VSTForResolveLinux",
       "kind": "stable-release",
-      "version": "v0.3.1",
-      "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.1",
-      "date": "2026-11-03T13:24:47Z",
-      "checked_at": "2026-11-06T08:18:50.375Z",
+      "version": "v0.3.2",
+      "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+      "date": "2026-11-24T01:57:46Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Original source reviewed; catalogue review date is separate from the release date."
+      "note": "Original provider source reviewed."
     },
     {
       "name": "Warren Eagles Resolve 18 training",

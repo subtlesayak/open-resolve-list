@@ -1,3 +1,165 @@
+## v1.33 - Provider updates and four new tools (2026-11-30)
+
+## Verified provider updates
+
+### Auto-Editor
+
+31.10.0 → 31.11.0
+
+- Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts.
+- Supports additional Parakeet models and improves partial-lossless and layered rendering performance.
+
+[Provider release notes](https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0)
+
+### AYON Resolve
+
+0.6.7 → 0.7.0
+
+- Lets editorial packages temporarily clear and restore timeline in/out marks when rendering.
+- Accepts arbitrary tags for extracted product resources.
+
+[Provider release notes](https://github.com/ynput/ayon-resolve/releases/tag/0.7.0)
+
+### BadWords
+
+4.0.1 → 4.1.2
+
+- Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling.
+- Makes pop-up controls draggable and replaces enlarged raster icons with vector icons.
+
+[Provider release notes](https://github.com/veritus-git/BadWords/releases/tag/4.1.2)
+
+### cogwheel
+
+v0.6.3 → v0.6.4
+
+- Fixes animation speed and straight-alpha compositing in Resolume.
+- Lets Cogwheel Ink pick up source alpha and adds native Resolume presets.
+
+[Provider release notes](https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4)
+
+### ColorEqualizer
+
+eq-v0.6.6 → eq-v0.7.5
+
+- The provider labels this release as a fix without specifying what changed.
+
+[Provider release notes](https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5)
+
+### DaVinci Resolve MCP
+
+v5.4.0 → v5.7.4
+
+- Corrects Windows file-name extraction across advanced Resolve tools.
+- Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations.
+
+[Provider release notes](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4)
+
+### FFmpeg Encoder Plugin
+
+v1.5.0 → v1.5.1
+
+- Fixes setting the AAC audio profile.
+
+[Provider release notes](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1)
+
+### Gyroflow Plugins
+
+v3.0.0 → v3.0.1
+
+- The provider published v3.0.1 without detailed release notes.
+
+[Provider release notes](https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1)
+
+### macroblock
+
+v0.1.4 → v0.1.5
+
+- Keeps audio envelope timing consistent when Resolume draws a frame more than once.
+- Reuses GPU buffers and adds sampling-format presets to Resolume.
+
+[Provider release notes](https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5)
+
+### shumai
+
+v0.7.0 → v0.7.2
+
+- Adds internal and public comments, inline editing and a print view.
+- Adds public share activity and view counts.
+
+[Provider release notes](https://github.com/shumaiOne/shumai/releases/tag/v0.7.2)
+
+### SubFix
+
+v3.4.1 → v3.4.4
+
+- Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles.
+
+[Provider release notes](https://github.com/HooperH/SubFix/releases/tag/v3.4.4)
+
+### VST for Resolve Linux
+
+v0.3.1 → v0.3.2
+
+- Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication.
+- Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin.
+
+[Provider release notes](https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2)
+
+### awesome-davinci-resolve
+
+Source update · 2026-11-28
+
+- The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings.
+
+[Compare source revisions](https://github.com/Greenysmac/awesome-davinci-resolve/compare/6cfd3d5d99d9603b6d6e77536225b461df7ea45c...7d22cee58fa66f48cf442554dd9c473237035b80) · [Source commit](https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80)
+
+### BMD-MicroColorPanel-Tools
+
+Source update · 2026-11-26
+
+- Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls.
+
+[Provider change history](https://github.com/Bipedal/BMD-MicroColorPanel-Tools/blob/main/CHANGES.md) · [Compare source revisions](https://github.com/Bipedal/BMD-MicroColorPanel-Tools/compare/f044256c15ad024b92b401687ace3d106c67e41a...47be096949d0720e066fa26ee5b08bad9bf193b1) · [Source commit](https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1)
+
+### resolve-multicam-angle-colorizer
+
+Source update · 2026-11-26
+
+- Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media.
+
+[Compare source revisions](https://github.com/postflows/resolve-multicam-angle-colorizer/compare/e696dc7a5d966374510b26557707a7305a1af453...cdefaef547aeaa8987cddd13b5ffc4af5268a7fb) · [Source commit](https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb)
+
+### CrossFlow
+
+1.2 → 1.2.1
+
+- Keeps missing or unreadable media as offline placeholders so their timeline positions survive.
+- Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery.
+- Fixes an audio trim error on non-30 fps timelines.
+
+[Provider release notes](https://nablast.com/release-notes/#v1-2-1)
+
+### Jumper
+
+macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637 → macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637
+
+- Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support.
+- The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19.
+
+[macOS release notes](https://docs.getjumper.io/release-notes/macos) · [Windows release notes](https://docs.getjumper.io/release-notes/windows)
+
+## Compatibility correction
+
+- fcp2aaf 26.11.03 also supports Intel Macs as of the November 22 build. [Provider changelog](https://fcp2aaf.com/changelog/)
+
+## Added resources
+
+- [Layer AI for DaVinci Resolve](https://layer.ai/integrations/davinci-resolve) — Workflow Integration for Resolve Studio 19+ that generates video, stills and audio, then imports the results into the Media Pool and timeline. Also edits, reframes and upscales viewer frames. Requires a Layer account and uses workspace Creative Units. Free installer with any Layer plan. Generation uses workspace credits.
+- [smoothyapp](https://github.com/alibahrawy/smoothyapp) — Editing toolkit with multicam switching, silence removal, captions and audio cleanup. The provider documents a Lua connector for Resolve Free. Core processing is local and free with optional cloud features. Free local tools (MIT). Optional cloud Studio features use credits.
+- [design2fusion](https://github.com/TulunLK/design2fusion) — Converts Figma, Penpot and FigCraft designs into positioned Fusion nodes. Text becomes editable Text+ and images and shapes become Loader layers. The provider lists Resolve 18+ for importing the output and reports testing on Resolve 21. Public source code.
+- [Valmera Browser LUT Exporter](https://valmera.io/tools/color-grade-video#use-lut) — Free local browser grade preview and 33-point display-referred .cube LUT export. Includes RGB test charts, a sample monochrome LUT and provider measurements from FFmpeg. Log and HDR footage need an appropriate input transform before applying the LUT. Resolve import and playback were not tested. Free local preview and LUT export.
+
 ## v1.32 - Six verified listing updates (2026-11-23)
 
 Six existing listings were updated. Four tools have new releases and two have reviewed source changes.

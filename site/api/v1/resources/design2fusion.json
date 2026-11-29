@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "design2fusion",
+    "name": "design2fusion",
+    "creator": "TulunLK",
+    "url": "https://github.com/TulunLK/design2fusion",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "Fusion, motion graphics, visual effects, and package management",
+    "kind": "workflow-app",
+    "tasks": [
+      "fusion"
+    ],
+    "tags": [
+      "figma",
+      "penpot",
+      "figcraft",
+      "fusion",
+      "text plus",
+      "design import",
+      "loader"
+    ],
+    "description": "Converts Figma, Penpot and FigCraft designs into positioned Fusion nodes. Text becomes editable Text+ and images and shapes become Loader layers. The provider lists Resolve 18+ for importing the output and reports testing on Resolve 21.",
+    "access": "Public source code",
+    "accessGroup": "public",
+    "platforms": [],
+    "platformNotes": "Platform compatibility is not explicitly documented.",
+    "requirements": {
+      "editions": [],
+      "resolve": [
+        {
+          "min": "18"
+        }
+      ],
+      "architectures": [],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "unknown",
+      "account": "unknown",
+      "dependencies": "Python 3.10+, ImageMagick, and FigCraft CLI or figma2fusion depending on input.",
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "requirements",
+        "level": "documented",
+        "source": "https://github.com/TulunLK/design2fusion#readme",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Platform compatibility is not explicitly documented."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/TulunLK/design2fusion#readme",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Provider version evidence."
+      }
+    ],
+    "unknownFields": [
+      "platforms",
+      "Resolve edition",
+      "architecture",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "TulunLK/design2fusion",
+      "url": "https://github.com/TulunLK/design2fusion",
+      "kind": "vendor-version",
+      "version": "0.2.0",
+      "source": "https://github.com/TulunLK/design2fusion#readme",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": null,
+    "activityDate": "2026-11-29T01:20:00Z",
+    "stars": 0,
+    "metadataChecked": "2026-11-29T19:53:20.063Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.33",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+      }
+    ]
+  }
+}

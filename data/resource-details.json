@@ -821,16 +821,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.9.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.10.0",
-          "checked_at": "2026-11-23",
-          "note": "Reviewed the original provider release notes."
+          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -1245,6 +1238,13 @@
           "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -1270,9 +1270,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.6.7",
-          "checked_at": "2026-11-06T08:18:50.375Z",
-          "note": "Recorded version evidence, not installation testing."
+          "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -1316,9 +1316,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.0.1",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
+          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -1942,6 +1942,13 @@
           "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
           "checked_at": "2026-11-21",
           "note": "Documents the Micro Color Panel USB/Bluetooth protocol and provides a Python reference driver and live panel tester for use outside Resolve. Requires the physical panel, Python 3 and hidapi. The maintainer reports Windows 11 tests on one panel; macOS and Linux notes remain untested. MIDI/OSC and photo-editor backends are not included."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -3029,9 +3036,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.3",
-          "checked_at": "2026-10-26T08:19:35.198Z",
-          "note": "Recorded provider release evidence, not installation testing."
+          "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -3067,9 +3074,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.6.6",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
+          "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -3518,9 +3525,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://nablast.com/release-notes/",
-          "checked_at": "2026-11-21",
-          "note": "Explicit provider version; no date is inferred when absent."
+          "source": "https://nablast.com/release-notes/#v1-2-1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -4835,16 +4842,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.2.8",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.4.0",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
+          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -6557,6 +6557,45 @@
       ]
     },
     {
+      "url": "https://github.com/TulunLK/design2fusion",
+      "requirements": {
+        "editions": [],
+        "resolve": [
+          {
+            "min": "18"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "unknown",
+        "account": "unknown",
+        "dependencies": "Python 3.10+, ImageMagick, and FigCraft CLI or figma2fusion depending on input.",
+        "installation": null
+      },
+      "tasks": [
+        "fusion"
+      ],
+      "platforms": [],
+      "accessGroup": "public",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://github.com/TulunLK/design2fusion#readme",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Platform compatibility is not explicitly documented."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/TulunLK/design2fusion#readme",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
+        }
+      ]
+    },
+    {
       "url": "https://documents.blackmagicdesign.com/UserManuals/DesktopVideoManual.pdf",
       "requirements": {
         "editions": [],
@@ -7722,7 +7761,8 @@
         "editions": [],
         "resolve": [],
         "architectures": [
-          "arm64"
+          "arm64",
+          "x64"
         ],
         "gpu": null,
         "processing": "local",
@@ -7773,6 +7813,13 @@
           "source": "https://fcp2aaf.com/changelog/",
           "checked_at": "2026-11-21",
           "note": "Explicit provider version; no date is inferred when absent."
+        },
+        {
+          "field": "architecture",
+          "level": "documented",
+          "source": "https://fcp2aaf.com/changelog/",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider published an Intel build of 26.11.03 on November 22, 2026."
         }
       ]
     },
@@ -7874,25 +7921,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.4.0",
-          "checked_at": "2026-09-15T05:06:04.860Z",
-          "note": "Recorded version evidence, not installation testing."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.0",
-          "checked_at": "2026-11-23",
-          "note": "Reviewed the original provider release notes."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin#readme",
           "checked_at": "2026-11-23",
           "note": "DaVinci Resolve Studio is required for the encoder plug-in."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -9869,18 +9909,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/gyroflow/docs.gyroflow.xyz/blob/main/video-editor-plugins/davinci-resolve-openfx.md",
           "checked_at": "2026-11-23",
           "note": "Provider documents loading a saved Gyroflow project in Resolve Free. Automatic loading for the current clip requires Studio with external scripting enabled."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -10124,15 +10164,8 @@
           "field": "version",
           "level": "documented",
           "source": "https://docs.getjumper.io/release-notes/macos",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://docs.getjumper.io/release-notes/macos",
-          "checked_at": "2026-11-21",
-          "note": "Explicit provider version; no date is inferred when absent."
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -10447,6 +10480,51 @@
           "source": "https://lacertafilmlab.com/",
           "checked_at": "2026-09-08",
           "note": "Resolve OpenFX film-emulation plugin with modeled negatives, printer lights, print response, halation, grain and LUT export. Windows/Linux 64-bit and macOS Intel/Apple Silicon builds. $249 perpetual license for one machine with online activation; unlimited demo has a watermark and disables LUT export. Exact Resolve edition/version is not established."
+        }
+      ]
+    },
+    {
+      "url": "https://layer.ai/integrations/davinci-resolve",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "min": "19.0",
+            "edition": "Studio"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "cloud",
+        "pricing": "mixed",
+        "account": "required",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "editing"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "accessGroup": "mixed",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://layer.ai/integrations/davinci-resolve",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Resolve Studio 19+ and administrator rights for installation."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://layer.ai/integrations/davinci-resolve",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
         }
       ]
     },
@@ -10834,9 +10912,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.4",
-          "checked_at": "2026-09-26T00:00:00Z",
-          "note": "Recorded provider release evidence, not installation testing."
+          "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -15054,6 +15132,13 @@
           "source": "https://github.com/postflows/resolve-multicam-angle-colorizer#readme",
           "checked_at": "2026-09-06",
           "note": "Structured from the existing source-backed catalogue description; no new installation test: Color-code multicam clips by camera-angle names on audio/video tracks. Resolve Studio 20+."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -16293,25 +16378,18 @@
           "note": "Docker Compose or npm deployment; PostgreSQL with pgvector required for npm setup. Optional AI services have separate requirements."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.6.6",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.0",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.0",
           "checked_at": "2026-11-21",
           "note": "Self-hosted creative asset review and collaboration server with video previews, timestamped feedback and project management. Version 0.4.5 adds comment export for Resolve and other NLEs, space-key previews and comment-count badges. Hosting and optional AI services have separate requirements."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -16447,6 +16525,52 @@
           "source": "https://gitlab.com/WeSuckLess/Reactor/-/blob/master/Atoms/com.Millolab.SkinCorrector/com.Millolab.SkinCorrector.atom",
           "checked_at": "2026-09-06",
           "note": "Recorded version evidence, not installation testing."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "requirements": {
+        "editions": [
+          "Free"
+        ],
+        "resolve": [],
+        "architectures": [
+          "arm64",
+          "x64"
+        ],
+        "gpu": null,
+        "processing": "hybrid",
+        "pricing": "mixed",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "editing",
+        "captions",
+        "audio"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "mixed",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://github.com/alibahrawy/smoothyapp",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
         }
       ]
     },
@@ -16980,20 +17104,6 @@
           "note": "Apple Silicon subtitle utility using local Qwen speech recognition and alignment, batch processing, Chinese text correction, translation and simplified/traditional conversion. Includes an unsigned macOS installer; initial model downloads are required. Exact Resolve edition compatibility and repository reuse license are not established."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
-        },
-        {
           "field": "processing",
           "level": "documented",
           "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
@@ -17013,6 +17123,13 @@
           "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
           "checked_at": "2026-11-21",
           "note": "Apple Silicon subtitle utility with local Qwen recognition/alignment and optional Doubao cloud captions, plus batch processing, Chinese correction and translation. Cloud captions no longer require local Qwen models; local modes still need downloads. The full macOS package is unsigned. Exact Resolve edition compatibility and repository reuse license are not established."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },
@@ -19059,6 +19176,41 @@
       ]
     },
     {
+      "url": "https://valmera.io/tools/color-grade-video#use-lut",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "local",
+        "pricing": "free",
+        "account": "not-required",
+        "dependencies": "Browser with Canvas filter support.",
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://valmera.io/tools/color-grade-video#use-lut",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Browser with Canvas filter support."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://valmera.io/tools/color-grade-video#use-lut",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
+        }
+      ]
+    },
+    {
       "url": "https://www.vanityfilter.com/",
       "requirements": {
         "editions": [],
@@ -19504,9 +19656,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.1",
-          "checked_at": "2026-11-06T08:18:50.375Z",
-          "note": "Recorded version evidence, not installation testing."
+          "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ]
     },

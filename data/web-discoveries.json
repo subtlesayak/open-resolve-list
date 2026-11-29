@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-10-26",
+  "checked_at": "2026-11-30",
   "baseline_count": 130,
-  "added_count": 141,
-  "total_count": 271,
+  "added_count": 143,
+  "total_count": 273,
   "searches": [
     {
       "query": "topic:davinci-resolve fork:false",
@@ -3029,7 +3029,7 @@
       "category": "Hardware, control surfaces, MIDI, and Speed Editor tools",
       "repository": "Bipedal/BMD-MicroColorPanel-Tools",
       "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
-      "description": "Micro Color Panel HID protocol and Python driver for use outside Resolve. Requires the physical panel; maintainer testing covers Windows 11 only.",
+      "description": "Windows helper and reference driver for mapping Blackmagic Design Micro Color Panel controls outside Resolve. Includes a Lightroom Classic plugin. A physical panel is required for real input.",
       "access": "Free; CC0-1.0 code and documentation; physical panel separate",
       "research_snapshot": "2026-11-21",
       "platforms": "Windows",
@@ -3140,6 +3140,50 @@
       "evidence_source": "https://github.com/nikopueringer/CorridorKey2.0",
       "discovery_sources": [
         "https://www.reddit.com/r/vfx/comments/1xykcs3/breakdown_for_scifi_short_jetset_blender_and_of/"
+      ]
+    },
+    {
+      "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+      "repository": "alibahrawy/smoothyapp",
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "description": "Editing toolkit with multicam switching, silence removal, captions and audio cleanup. The provider documents a Lua connector for Resolve Free. Core processing is local and free with optional cloud features.",
+      "access": "Free local tools (MIT). Optional cloud Studio features use credits.",
+      "research_snapshot": "2026-11-30",
+      "platforms": "macOS;Windows;Linux",
+      "platform_notes": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental.",
+      "platform_source": "https://github.com/alibahrawy/smoothyapp",
+      "platform_checked_at": "2026-11-30",
+      "stars": "0",
+      "last_pushed_at": "2026-11-28T21:54:53Z",
+      "metadata_checked_at": "2026-11-29T19:53:20.063Z",
+      "upstream_license": null,
+      "upstream_archived": false,
+      "upstream_fork": false,
+      "evidence_source": "https://github.com/alibahrawy/smoothyapp",
+      "discovery_sources": [
+        "https://github.com/alibahrawy/smoothyapp"
+      ]
+    },
+    {
+      "category": "Fusion, motion graphics, visual effects, and package management",
+      "repository": "TulunLK/design2fusion",
+      "url": "https://github.com/TulunLK/design2fusion",
+      "description": "Converts Figma, Penpot and FigCraft designs into positioned Fusion nodes. Text becomes editable Text+ and images and shapes become Loader layers. The provider lists Resolve 18+ for importing the output and reports testing on Resolve 21.",
+      "access": "Public source code",
+      "research_snapshot": "2026-11-30",
+      "platforms": "Unverified",
+      "platform_notes": "Platform compatibility is not explicitly documented.",
+      "platform_source": "https://github.com/TulunLK/design2fusion#readme",
+      "platform_checked_at": "2026-11-30",
+      "stars": "0",
+      "last_pushed_at": "2026-11-29T01:20:00Z",
+      "metadata_checked_at": "2026-11-29T19:53:20.063Z",
+      "upstream_license": "MIT",
+      "upstream_archived": false,
+      "upstream_fork": false,
+      "evidence_source": "https://github.com/TulunLK/design2fusion#readme",
+      "discovery_sources": [
+        "https://github.com/TulunLK/design2fusion"
       ]
     }
   ],

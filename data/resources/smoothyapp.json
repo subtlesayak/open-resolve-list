@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "smoothyapp",
+  "name": "smoothyapp",
+  "creator": "alibahrawy",
+  "urls": {
+    "canonical": "https://github.com/alibahrawy/smoothyapp",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+  "kind": "workflow-app",
+  "tasks": [
+    "editing",
+    "captions",
+    "audio"
+  ],
+  "tags": [
+    "captions",
+    "multicam",
+    "silence removal",
+    "audio cleanup",
+    "resolve free",
+    "lua connector"
+  ],
+  "description": "Editing toolkit with multicam switching, silence removal, captions and audio cleanup. The provider documents a Lua connector for Resolve Free. Core processing is local and free with optional cloud features.",
+  "display_description": "Editing toolkit with multicam switching, silence removal, captions and audio cleanup. The provider documents a Lua connector for Resolve Free. Core processing is local and free with optional cloud features.",
+  "access": "Free local tools (MIT). Optional cloud Studio features use credits.",
+  "accessGroup": "mixed",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "platform_notes": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental.",
+  "display_platforms": "macOS;Windows;Linux",
+  "display_platform_notes": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental.",
+  "platform_source": "https://github.com/alibahrawy/smoothyapp",
+  "platform_checked_at": "2026-11-30",
+  "research_snapshot": "2026-11-30",
+  "stars": 0,
+  "last_pushed_at": "2026-11-28T21:54:53Z",
+  "metadata_checked_at": "2026-11-29T19:53:20.063Z",
+  "requirements": {
+    "editions": [
+      "Free"
+    ],
+    "resolve": [],
+    "architectures": [
+      "arm64",
+      "x64"
+    ],
+    "gpu": null,
+    "processing": "hybrid",
+    "pricing": "mixed",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "alibahrawy/smoothyapp",
+    "url": "https://github.com/alibahrawy/smoothyapp",
+    "kind": "stable-release",
+    "version": "v3.6.0",
+    "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
+    "date": "2026-11-24T23:08:24Z",
+    "date_kind": "release",
+    "checked_at": "2026-11-29T19:53:20.063Z",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "requirements",
+      "level": "documented",
+      "source": "https://github.com/alibahrawy/smoothyapp",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental."
+    },
+    {
+      "field": "version",
+      "level": "documented",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Provider version evidence."
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/alibahrawy/smoothyapp",
+    "https://github.com/alibahrawy/smoothyapp#readme",
+    "https://smoothyedit.com/changelog",
+    "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0"
+  ],
+  "tags_reviewed_at": "2026-11-30",
+  "requirements_reviewed": true
+}

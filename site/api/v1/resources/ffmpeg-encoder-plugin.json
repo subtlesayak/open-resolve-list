@@ -51,25 +51,18 @@
         "note": "Provider-listed platforms; see limitations and exact builds."
       },
       {
-        "field": "version",
-        "level": "documented",
-        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.4.0",
-        "checked_at": "2026-09-15T05:06:04.860Z",
-        "note": "Recorded version evidence, not installation testing."
-      },
-      {
-        "field": "version",
-        "level": "documented",
-        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.0",
-        "checked_at": "2026-11-23",
-        "note": "Reviewed the original provider release notes."
-      },
-      {
         "field": "requirements",
         "level": "documented",
         "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin#readme",
         "checked_at": "2026-11-23",
         "note": "DaVinci Resolve Studio is required for the encoder plug-in."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider evidence."
       }
     ],
     "unknownFields": [
@@ -84,18 +77,39 @@
       "name": "EdvinNilsson/ffmpeg_encoder_plugin",
       "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
       "kind": "stable-release",
-      "version": "v1.5.0",
-      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.0",
-      "date": "2026-11-21T18:22:32Z",
-      "checked_at": "2026-11-23",
+      "version": "v1.5.1",
+      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+      "date": "2026-11-23T16:59:06Z",
+      "checked_at": "2026-11-29T19:53:20.063Z",
       "date_kind": "release",
-      "note": "Reviewed the original provider release notes."
+      "note": "Original provider source reviewed."
     },
-    "releaseDate": "2026-11-21T18:22:32Z",
-    "activityDate": "2026-11-21T18:22:31Z",
-    "stars": 273,
-    "metadataChecked": "2026-11-23T12:33:58.729Z",
+    "releaseDate": "2026-11-23T16:59:06Z",
+    "activityDate": "2026-11-23T16:59:06Z",
+    "stars": 279,
+    "metadataChecked": "2026-11-29T08:10:35.742Z",
     "history": [
+      {
+        "name": "EdvinNilsson/ffmpeg_encoder_plugin",
+        "display_name": "ffmpeg_encoder_plugin",
+        "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
+        "from": "v1.5.0",
+        "to": "v1.5.1",
+        "release": "v1.33",
+        "catalogue_date": "2026-11-30",
+        "upstream_date": "2026-11-23T16:59:06Z",
+        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+        "summary": "Fixes setting the AAC audio profile.",
+        "changes": [
+          "Fixes setting the AAC audio profile."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1"
+          }
+        ]
+      },
       {
         "name": "EdvinNilsson/ffmpeg_encoder_plugin",
         "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
@@ -124,6 +138,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.33",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+      },
       {
         "version": "v1.32",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.32"

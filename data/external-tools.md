@@ -249,6 +249,10 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 | [Totonoe Skin Retouch for DaVinci Resolve](https://totonoe.designstudiomarimo.com/en/resolve/) | Paid one-time license; watermarked free trial | macOS | Mac OFX skin smoothing with texture restoration. Color-based selection can affect similar tones together. Creator checked Free 20.3.2 on Apple Silicon only. |
 
+#### 👤 Valmera
+
+| [Valmera Browser LUT Exporter](https://valmera.io/tools/color-grade-video#use-lut) | Free local preview and LUT export | Browser with Canvas filter support. | Free local browser grade preview and 33-point display-referred .cube LUT export. Includes RGB test charts, a sample monochrome LUT and provider measurements from FFmpeg. Log and HDR footage need an appropriate input transform before applying the LUT. Resolve import and playback were not tested. |
+
 #### 👤 Veres Deni Alex
 
 | [VHS Retro Camcorder PowerGrades](https://www.veresdenialex.com/product-page/vhs-emulation) | 💰 Paid | ❔ Not established | Six adjustable Resolve PowerGrade variations for a retro VHS camcorder appearance. Sold under an individual license. |
@@ -494,7 +498,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 Soonus
 
-| [fcp2aaf](https://fcp2aaf.com/) | 🆓 Up to 5 minutes; 💰 paid passes or perpetual license | 🍎 macOS | Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display. |
+| [fcp2aaf](https://fcp2aaf.com/) | 🆓 Up to 5 minutes; 💰 paid passes or perpetual license | 🍎 macOS | Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon and Intel with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display. |
 
 #### 👤 Filmkid
 
@@ -575,6 +579,10 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 #### 👤 Lacerta Film Lab
 
 | [Lacerta Film Lab](https://lacertafilmlab.com/) | 🆓 Watermarked demo; 💰 perpetual license | 🪟 Windows · 🍎 macOS · 🐧 Linux | Resolve OpenFX film-emulation plugin with modeled negatives, printer lights, print response, halation, grain and LUT export. Windows/Linux 64-bit and macOS Intel/Apple Silicon builds. $249 perpetual license for one machine with online activation; unlimited demo has a watermark and disables LUT export. Exact Resolve edition/version is not established. |
+
+#### 👤 Layer
+
+| [Layer AI for DaVinci Resolve](https://layer.ai/integrations/davinci-resolve) | Free installer with any Layer plan. Generation uses workspace credits. | macOS, Windows | Workflow Integration for Resolve Studio 19+ that generates video, stills and audio, then imports the results into the Media Pool and timeline. Also edits, reframes and upscales viewer frames. Requires a Layer account and uses workspace Creative Units. |
 
 #### 👤 bashframes
 

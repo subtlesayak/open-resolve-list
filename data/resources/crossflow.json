@@ -68,12 +68,12 @@
     "name": "CrossFlow",
     "url": "https://nablast.com/",
     "kind": "vendor-version",
-    "version": "1.2",
-    "source": "https://nablast.com/release-notes/",
-    "date": null,
-    "date_kind": null,
-    "checked_at": "2026-11-21",
-    "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+    "version": "1.2.1",
+    "source": "https://nablast.com/release-notes/#v1-2-1",
+    "date": "2026-11-19",
+    "date_kind": "release",
+    "checked_at": "2026-11-29T19:53:20.063Z",
+    "note": "Original provider source reviewed."
   },
   "evidence": [
     {
@@ -93,9 +93,9 @@
     {
       "field": "version",
       "level": "documented",
-      "source": "https://nablast.com/release-notes/",
-      "checked_at": "2026-11-21",
-      "note": "Explicit provider version; no date is inferred when absent."
+      "source": "https://nablast.com/release-notes/#v1-2-1",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider evidence."
     }
   ],
   "unknownFields": [
@@ -104,6 +104,29 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "CrossFlow",
+      "display_name": "CrossFlow",
+      "url": "https://nablast.com/",
+      "from": "1.2",
+      "to": "1.2.1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-19",
+      "source": "https://nablast.com/release-notes/#v1-2-1",
+      "summary": "Keeps missing or unreadable media as offline placeholders so their timeline positions survive. Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery. Fixes an audio trim error on non-30 fps timelines.",
+      "changes": [
+        "Keeps missing or unreadable media as offline placeholders so their timeline positions survive.",
+        "Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery.",
+        "Fixes an audio trim error on non-30 fps timelines."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://nablast.com/release-notes/#v1-2-1"
+        }
+      ]
+    },
     {
       "name": "CrossFlow",
       "url": "https://nablast.com/",

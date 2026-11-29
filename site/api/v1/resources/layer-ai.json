@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "layer-ai",
+    "name": "Layer AI for DaVinci Resolve",
+    "creator": "Layer",
+    "url": "https://layer.ai/integrations/davinci-resolve",
+    "origin": "external",
+    "official": false,
+    "reference": false,
+    "category": "Community discoveries",
+    "kind": "workflow-app",
+    "tasks": [
+      "editing"
+    ],
+    "tags": [
+      "generative video",
+      "image generation",
+      "sound generation",
+      "reframing",
+      "upscaling",
+      "workflow integration"
+    ],
+    "description": "Workflow Integration for Resolve Studio 19+ that generates video, stills and audio, then imports the results into the Media Pool and timeline. Also edits, reframes and upscales viewer frames. Requires a Layer account and uses workspace Creative Units.",
+    "access": "Free installer with any Layer plan. Generation uses workspace credits.",
+    "accessGroup": "mixed",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "platformNotes": "Resolve Studio 19+ and administrator rights for installation.",
+    "requirements": {
+      "editions": [
+        "Studio"
+      ],
+      "resolve": [
+        {
+          "min": "19.0",
+          "edition": "Studio"
+        }
+      ],
+      "architectures": [],
+      "gpu": null,
+      "processing": "cloud",
+      "pricing": "mixed",
+      "account": "required",
+      "dependencies": null,
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "requirements",
+        "level": "documented",
+        "source": "https://layer.ai/integrations/davinci-resolve",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Resolve Studio 19+ and administrator rights for installation."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://layer.ai/integrations/davinci-resolve",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Provider version evidence."
+      }
+    ],
+    "unknownFields": [
+      "architecture"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "Layer AI for DaVinci Resolve",
+      "url": "https://layer.ai/integrations/davinci-resolve",
+      "kind": "vendor-version",
+      "version": "0.1.11",
+      "source": "https://layer.ai/integrations/davinci-resolve",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": null,
+    "activityDate": null,
+    "stars": null,
+    "metadataChecked": null,
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.33",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+      }
+    ]
+  }
+}

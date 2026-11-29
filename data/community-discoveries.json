@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-14",
+  "checked_at": "2026-11-30",
   "baseline_count": 72,
-  "added_count": 195,
-  "total_count": 267,
+  "added_count": 197,
+  "total_count": 269,
   "scope": "Search of all seven proposed source families; curated additions and a separate full Reactor folder inventory. Not an exhaustive crawl of the public web. Follow-up: official Blackmagic product, support, training, SDK and forum resources checked on 2026-09-06. Follow-up on 2026-09-07: selected unmatched Greenysmac entries and related creator products checked against primary listings; per-entry review dates are retained. Follow-up on 2026-09-07: five directory repositories scanned (118 text files); 35 selected primary-verified additions, including 18 Akascape listings. The scan is not a claim that every outgoing link is verified. Follow-up on 2026-09-08: Reddit comments and leftover creator sources reviewed; 16 additions. DaSauce remained inaccessible; uncertain leads stay local. Follow-up 2026-09-08: official support feeds inspected; 19 selected document destinations and two support contact pages added. Follow-up 2026-09-08: targeted deeper search across eleven Reddit communities, accessible comments and highlighted threads; eleven external additions verified against original sources. This is not a complete archive or all-comments crawl. Follow-up 2026-09-15: accumulated sources revisited, including five GitHub directories, creator stores, Reactor and eleven Reddit communities. Direct Reddit feeds and some forums were inaccessible; indexed and selected rendered checks are partial. Only verified additions and provider changes are published.",
   "additions": [
     {
@@ -3070,7 +3070,7 @@
       "name": "fcp2aaf",
       "url": "https://fcp2aaf.com/",
       "category": "Community tools and resources",
-      "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
+      "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon and Intel with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
       "access": "🆓 Up to 5 minutes; 💰 paid passes or perpetual license",
       "platforms": "🍎 macOS",
       "version": "26.9.21",
@@ -3864,6 +3864,42 @@
         "https://www.reddit.com/r/AudioPost/comments/1xl1avf/the_audiopost_mine_november_2026_tell_us_about_your/"
       ],
       "checked_at": "2026-11-21"
+    },
+    {
+      "creator": "Layer",
+      "name": "Layer AI for DaVinci Resolve",
+      "url": "https://layer.ai/integrations/davinci-resolve",
+      "access": "Free installer with any Layer plan. Generation uses workspace credits.",
+      "platforms": "macOS, Windows",
+      "description": "Workflow Integration for Resolve Studio 19+ that generates video, stills and audio, then imports the results into the Media Pool and timeline. Also edits, reframes and upscales viewer frames. Requires a Layer account and uses workspace Creative Units.",
+      "category": "Community discoveries",
+      "version": "0.1.11",
+      "updated": null,
+      "date_kind": null,
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://layer.ai/integrations/davinci-resolve",
+        "https://help.layer.ai/articles/3670880745-install-davinci-resolve-plugin"
+      ],
+      "checked_at": "2026-11-30"
+    },
+    {
+      "creator": "Valmera",
+      "name": "Valmera Browser LUT Exporter",
+      "url": "https://valmera.io/tools/color-grade-video#use-lut",
+      "access": "Free local preview and LUT export",
+      "platforms": "Browser with Canvas filter support.",
+      "description": "Free local browser grade preview and 33-point display-referred .cube LUT export. Includes RGB test charts, a sample monochrome LUT and provider measurements from FFmpeg. Log and HDR footage need an appropriate input transform before applying the LUT. Resolve import and playback were not tested.",
+      "category": "Color / Film",
+      "version": null,
+      "updated": null,
+      "date_kind": null,
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://valmera.io/tools/color-grade-video#use-lut",
+        "https://github.com/subtlesayak/open-resolve-list/issues/4"
+      ],
+      "checked_at": "2026-11-30"
     }
   ],
   "held_candidates": [

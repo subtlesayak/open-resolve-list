@@ -24,18 +24,18 @@
     "markers",
     "handoff"
   ],
-  "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
-  "display_description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
+  "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon and Intel with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
+  "display_description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon and Intel with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
   "access": "🆓 Up to 5 minutes; 💰 paid passes or perpetual license",
   "accessGroup": "paid",
   "platforms": [
     "macOS"
   ],
-  "platform_notes": "🍎 macOS",
+  "platform_notes": "macOS 14+ on Apple Silicon and Intel",
   "display_platforms": "🍎 macOS",
-  "display_platform_notes": "",
-  "platform_source": "https://fcp2aaf.com/",
-  "platform_checked_at": "2026-09-15",
+  "display_platform_notes": "macOS 14+ on Apple Silicon and Intel",
+  "platform_source": "https://fcp2aaf.com/changelog/",
+  "platform_checked_at": "2026-11-30",
   "research_snapshot": null,
   "stars": null,
   "last_pushed_at": null,
@@ -44,7 +44,8 @@
     "editions": [],
     "resolve": [],
     "architectures": [
-      "arm64"
+      "arm64",
+      "x64"
     ],
     "gpu": null,
     "processing": "local",
@@ -99,6 +100,13 @@
       "source": "https://fcp2aaf.com/changelog/",
       "checked_at": "2026-11-21",
       "note": "Explicit provider version; no date is inferred when absent."
+    },
+    {
+      "field": "architecture",
+      "level": "documented",
+      "source": "https://fcp2aaf.com/changelog/",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Provider published an Intel build of 26.11.03 on November 22, 2026."
     }
   ],
   "unknownFields": [

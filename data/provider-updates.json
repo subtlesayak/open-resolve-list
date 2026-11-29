@@ -3,6 +3,394 @@
   "entries": [
     {
       "name": "WyattBlue/auto-editor",
+      "display_name": "auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "from": "31.10.0",
+      "to": "31.11.0",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T20:31:47Z",
+      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+      "summary": "Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts. Supports additional Parakeet models and improves partial-lossless and layered rendering performance.",
+      "changes": [
+        "Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts.",
+        "Supports additional Parakeet models and improves partial-lossless and layered rendering performance."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0"
+        }
+      ]
+    },
+    {
+      "name": "ynput/ayon-resolve",
+      "display_name": "ayon-resolve",
+      "url": "https://github.com/ynput/ayon-resolve",
+      "from": "0.6.7",
+      "to": "0.7.0",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T15:10:15Z",
+      "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
+      "summary": "Lets editorial packages temporarily clear and restore timeline in/out marks when rendering. Accepts arbitrary tags for extracted product resources.",
+      "changes": [
+        "Lets editorial packages temporarily clear and restore timeline in/out marks when rendering.",
+        "Accepts arbitrary tags for extracted product resources."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0"
+        }
+      ]
+    },
+    {
+      "name": "veritus-git/BadWords",
+      "display_name": "BadWords",
+      "url": "https://github.com/veritus-git/BadWords",
+      "from": "4.0.1",
+      "to": "4.1.2",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-26T20:45:09Z",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
+      "summary": "Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling. Makes pop-up controls draggable and replaces enlarged raster icons with vector icons.",
+      "changes": [
+        "Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling.",
+        "Makes pop-up controls draggable and replaces enlarged raster icons with vector icons."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2"
+        }
+      ]
+    },
+    {
+      "name": "stoatworks-labs/cogwheel",
+      "display_name": "cogwheel",
+      "url": "https://github.com/stoatworks-labs/cogwheel",
+      "from": "v0.6.3",
+      "to": "v0.6.4",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-29T06:53:13Z",
+      "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
+      "summary": "Fixes animation speed and straight-alpha compositing in Resolume. Lets Cogwheel Ink pick up source alpha and adds native Resolume presets.",
+      "changes": [
+        "Fixes animation speed and straight-alpha compositing in Resolume.",
+        "Lets Cogwheel Ink pick up source alpha and adds native Resolume presets."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4"
+        }
+      ]
+    },
+    {
+      "name": "ciqueira/ColorEqualizer",
+      "display_name": "ColorEqualizer",
+      "url": "https://github.com/ciqueira/ColorEqualizer",
+      "from": "eq-v0.6.6",
+      "to": "eq-v0.7.5",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T04:10:37Z",
+      "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5",
+      "summary": "The provider labels this release as a fix without specifying what changed.",
+      "changes": [
+        "The provider labels this release as a fix without specifying what changed."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5"
+        }
+      ]
+    },
+    {
+      "name": "samuelgursky/davinci-resolve-mcp",
+      "display_name": "davinci-resolve-mcp",
+      "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "from": "v5.4.0",
+      "to": "v5.7.4",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T20:54:22Z",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
+      "summary": "Corrects Windows file-name extraction across advanced Resolve tools. Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations.",
+      "changes": [
+        "Corrects Windows file-name extraction across advanced Resolve tools.",
+        "Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4"
+        }
+      ]
+    },
+    {
+      "name": "EdvinNilsson/ffmpeg_encoder_plugin",
+      "display_name": "ffmpeg_encoder_plugin",
+      "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
+      "from": "v1.5.0",
+      "to": "v1.5.1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-23T16:59:06Z",
+      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+      "summary": "Fixes setting the AAC audio profile.",
+      "changes": [
+        "Fixes setting the AAC audio profile."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1"
+        }
+      ]
+    },
+    {
+      "name": "gyroflow/gyroflow-plugins",
+      "display_name": "gyroflow-plugins",
+      "url": "https://github.com/gyroflow/gyroflow-plugins",
+      "from": "v3.0.0",
+      "to": "v3.0.1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T02:24:26Z",
+      "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+      "summary": "The provider published v3.0.1 without detailed release notes.",
+      "changes": [
+        "The provider published v3.0.1 without detailed release notes."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1"
+        }
+      ]
+    },
+    {
+      "name": "stoatworks-labs/macroblock",
+      "display_name": "macroblock",
+      "url": "https://github.com/stoatworks-labs/macroblock",
+      "from": "v0.1.4",
+      "to": "v0.1.5",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-29T02:37:09Z",
+      "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
+      "summary": "Keeps audio envelope timing consistent when Resolume draws a frame more than once. Reuses GPU buffers and adds sampling-format presets to Resolume.",
+      "changes": [
+        "Keeps audio envelope timing consistent when Resolume draws a frame more than once.",
+        "Reuses GPU buffers and adds sampling-format presets to Resolume."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5"
+        }
+      ]
+    },
+    {
+      "name": "shumaiOne/shumai",
+      "display_name": "shumai",
+      "url": "https://github.com/shumaiOne/shumai",
+      "from": "v0.7.0",
+      "to": "v0.7.2",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T12:16:16Z",
+      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
+      "summary": "Adds internal and public comments, inline editing and a print view. Adds public share activity and view counts.",
+      "changes": [
+        "Adds internal and public comments, inline editing and a print view.",
+        "Adds public share activity and view counts."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2"
+        }
+      ]
+    },
+    {
+      "name": "HooperH/SubFix",
+      "display_name": "SubFix",
+      "url": "https://github.com/HooperH/SubFix",
+      "from": "v3.4.1",
+      "to": "v3.4.4",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T03:44:45Z",
+      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+      "summary": "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles.",
+      "changes": [
+        "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4"
+        }
+      ]
+    },
+    {
+      "name": "JaySNL/VSTForResolveLinux",
+      "display_name": "VSTForResolveLinux",
+      "url": "https://github.com/JaySNL/VSTForResolveLinux",
+      "from": "v0.3.1",
+      "to": "v0.3.2",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-24T01:57:46Z",
+      "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+      "summary": "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication. Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin.",
+      "changes": [
+        "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication.",
+        "Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2"
+        }
+      ]
+    },
+    {
+      "name": "Greenysmac/awesome-davinci-resolve",
+      "display_name": "awesome-davinci-resolve",
+      "url": "https://github.com/Greenysmac/awesome-davinci-resolve",
+      "from": "6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
+      "to": "7d22cee58fa66f48cf442554dd9c473237035b80",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T22:09:37Z",
+      "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80",
+      "summary": "The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings.",
+      "changes": [
+        "The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings."
+      ],
+      "changelogs": [
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/Greenysmac/awesome-davinci-resolve/compare/6cfd3d5d99d9603b6d6e77536225b461df7ea45c...7d22cee58fa66f48cf442554dd9c473237035b80"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80"
+        }
+      ]
+    },
+    {
+      "name": "Bipedal/BMD-MicroColorPanel-Tools",
+      "display_name": "BMD-MicroColorPanel-Tools",
+      "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
+      "from": "f044256c15ad024b92b401687ace3d106c67e41a",
+      "to": "47be096949d0720e066fa26ee5b08bad9bf193b1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-26T17:56:29Z",
+      "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1",
+      "summary": "Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls.",
+      "changes": [
+        "Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider change history",
+          "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/blob/main/CHANGES.md"
+        },
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/compare/f044256c15ad024b92b401687ace3d106c67e41a...47be096949d0720e066fa26ee5b08bad9bf193b1"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1"
+        }
+      ]
+    },
+    {
+      "name": "postflows/resolve-multicam-angle-colorizer",
+      "display_name": "resolve-multicam-angle-colorizer",
+      "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
+      "from": "e696dc7a5d966374510b26557707a7305a1af453",
+      "to": "cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-26T21:01:33Z",
+      "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+      "summary": "Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media.",
+      "changes": [
+        "Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media."
+      ],
+      "changelogs": [
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/postflows/resolve-multicam-angle-colorizer/compare/e696dc7a5d966374510b26557707a7305a1af453...cdefaef547aeaa8987cddd13b5ffc4af5268a7fb"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb"
+        }
+      ]
+    },
+    {
+      "name": "CrossFlow",
+      "display_name": "CrossFlow",
+      "url": "https://nablast.com/",
+      "from": "1.2",
+      "to": "1.2.1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-19",
+      "source": "https://nablast.com/release-notes/#v1-2-1",
+      "summary": "Keeps missing or unreadable media as offline placeholders so their timeline positions survive. Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery. Fixes an audio trim error on non-30 fps timelines.",
+      "changes": [
+        "Keeps missing or unreadable media as offline placeholders so their timeline positions survive.",
+        "Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery.",
+        "Fixes an audio trim error on non-30 fps timelines."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://nablast.com/release-notes/#v1-2-1"
+        }
+      ]
+    },
+    {
+      "name": "Jumper",
+      "display_name": "Jumper",
+      "url": "https://getjumper.io/",
+      "from": "macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637",
+      "to": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-22",
+      "source": "https://docs.getjumper.io/release-notes/macos",
+      "summary": "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support. The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19.",
+      "changes": [
+        "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support.",
+        "The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19."
+      ],
+      "changelogs": [
+        {
+          "label": "macOS release notes",
+          "url": "https://docs.getjumper.io/release-notes/macos"
+        },
+        {
+          "label": "Windows release notes",
+          "url": "https://docs.getjumper.io/release-notes/windows"
+        }
+      ]
+    },
+    {
+      "name": "WyattBlue/auto-editor",
       "url": "https://github.com/WyattBlue/auto-editor",
       "from": "31.9.0",
       "to": "31.10.0",

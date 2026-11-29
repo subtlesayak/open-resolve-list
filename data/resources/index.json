@@ -1650,6 +1650,15 @@
       "kind": "powergrade"
     },
     {
+      "id": "design2fusion",
+      "name": "design2fusion",
+      "creator": "TulunLK",
+      "url": "https://github.com/TulunLK/design2fusion",
+      "origin": "github",
+      "category": "Fusion, motion graphics, visual effects, and package management",
+      "kind": "workflow-app"
+    },
+    {
       "id": "desktop-video-manual",
       "name": "Desktop Video Manual",
       "creator": "Blackmagic Design",
@@ -2647,6 +2656,15 @@
       "origin": "external",
       "category": "Community discoveries",
       "kind": "ofx"
+    },
+    {
+      "id": "layer-ai",
+      "name": "Layer AI for DaVinci Resolve",
+      "creator": "Layer",
+      "url": "https://layer.ai/integrations/davinci-resolve",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "workflow-app"
     },
     {
       "id": "lcs-dctls",
@@ -4062,6 +4080,15 @@
       "kind": "fusion-macro"
     },
     {
+      "id": "smoothyapp",
+      "name": "smoothyapp",
+      "creator": "alibahrawy",
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "origin": "github",
+      "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+      "kind": "workflow-app"
+    },
+    {
       "id": "snap-captions",
       "name": "snap-captions",
       "creator": "cutbypham",
@@ -4653,6 +4680,15 @@
       "url": "https://valhalladsp.com/shop/reverb/valhalla-supermassive/",
       "origin": "external",
       "category": "Audio / Fairlight companions",
+      "kind": "workflow-app"
+    },
+    {
+      "id": "valmera-browser-lut-exporter",
+      "name": "Valmera Browser LUT Exporter",
+      "creator": "Valmera",
+      "url": "https://valmera.io/tools/color-grade-video#use-lut",
+      "origin": "external",
+      "category": "Color / Film",
       "kind": "workflow-app"
     },
     {

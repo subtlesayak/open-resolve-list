@@ -22,18 +22,19 @@
       "markers",
       "handoff"
     ],
-    "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
+    "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon and Intel with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
     "access": "🆓 Up to 5 minutes; 💰 paid passes or perpetual license",
     "accessGroup": "paid",
     "platforms": [
       "macOS"
     ],
-    "platformNotes": "🍎 macOS",
+    "platformNotes": "macOS 14+ on Apple Silicon and Intel",
     "requirements": {
       "editions": [],
       "resolve": [],
       "architectures": [
-        "arm64"
+        "arm64",
+        "x64"
       ],
       "gpu": null,
       "processing": "local",
@@ -77,6 +78,13 @@
         "source": "https://fcp2aaf.com/changelog/",
         "checked_at": "2026-11-21",
         "note": "Explicit provider version; no date is inferred when absent."
+      },
+      {
+        "field": "architecture",
+        "level": "documented",
+        "source": "https://fcp2aaf.com/changelog/",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Provider published an Intel build of 26.11.03 on November 22, 2026."
       }
     ],
     "unknownFields": [
@@ -230,6 +238,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.33",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+      },
       {
         "version": "v1.31",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"

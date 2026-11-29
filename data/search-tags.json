@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy": "Generated from data/resources/*.json. Edit canonical records, then run npm run build.",
-  "reviewed_at": "2026-11-23",
+  "reviewed_at": "2026-11-30",
   "entries": [
     {
       "url": "https://tikastudio.gumroad.com/l/filmtitlepack",
@@ -720,7 +720,9 @@
         "usb",
         "bluetooth",
         "python driver",
-        "control surface"
+        "control surface",
+        "lightroom classic",
+        "control mapping"
       ],
       "sources": [
         "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
@@ -2607,6 +2609,22 @@
       ]
     },
     {
+      "url": "https://github.com/TulunLK/design2fusion",
+      "name": "design2fusion",
+      "tags": [
+        "figma",
+        "penpot",
+        "figcraft",
+        "fusion",
+        "text plus",
+        "design import",
+        "loader"
+      ],
+      "sources": [
+        "https://github.com/TulunLK/design2fusion#readme"
+      ]
+    },
+    {
       "url": "https://documents.blackmagicdesign.com/UserManuals/DesktopVideoManual.pdf",
       "name": "Desktop Video Manual",
       "tags": [
@@ -4199,6 +4217,22 @@
       ],
       "sources": [
         "https://lacertafilmlab.com/"
+      ]
+    },
+    {
+      "url": "https://layer.ai/integrations/davinci-resolve",
+      "name": "Layer AI for DaVinci Resolve",
+      "tags": [
+        "generative video",
+        "image generation",
+        "sound generation",
+        "reframing",
+        "upscaling",
+        "workflow integration"
+      ],
+      "sources": [
+        "https://layer.ai/integrations/davinci-resolve",
+        "https://help.layer.ai/articles/3670880745-install-davinci-resolve-plugin"
       ]
     },
     {
@@ -6436,6 +6470,24 @@
       ]
     },
     {
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "name": "smoothyapp",
+      "tags": [
+        "captions",
+        "multicam",
+        "silence removal",
+        "audio cleanup",
+        "resolve free",
+        "lua connector"
+      ],
+      "sources": [
+        "https://github.com/alibahrawy/smoothyapp",
+        "https://github.com/alibahrawy/smoothyapp#readme",
+        "https://smoothyedit.com/changelog",
+        "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0"
+      ]
+    },
+    {
       "url": "https://github.com/cutbypham/snap-captions",
       "name": "snap-captions",
       "tags": [
@@ -7373,6 +7425,23 @@
       ],
       "sources": [
         "https://valhalladsp.com/shop/reverb/valhalla-supermassive/"
+      ]
+    },
+    {
+      "url": "https://valmera.io/tools/color-grade-video#use-lut",
+      "name": "Valmera Browser LUT Exporter",
+      "tags": [
+        "3d lut",
+        "cube lut",
+        "test chart",
+        "color grading",
+        "display-referred",
+        "sdr",
+        "monochrome",
+        "ffmpeg"
+      ],
+      "sources": [
+        "https://valmera.io/tools/color-grade-video#use-lut"
       ]
     },
     {

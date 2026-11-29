@@ -37,9 +37,9 @@
   "platform_source": "https://github.com/HooperH/SubFix#readme",
   "platform_checked_at": "2026-09-15",
   "research_snapshot": "2026-09-15",
-  "stars": 42,
-  "last_pushed_at": "2026-11-16T10:19:46Z",
-  "metadata_checked_at": "2026-11-21T06:10:41.855Z",
+  "stars": 44,
+  "last_pushed_at": "2026-11-28T03:44:56Z",
+  "metadata_checked_at": "2026-11-29T08:10:35.742Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -57,12 +57,12 @@
     "name": "HooperH/SubFix",
     "url": "https://github.com/HooperH/SubFix",
     "kind": "stable-release",
-    "version": "v3.4.1",
-    "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
-    "date": "2026-11-16T10:20:27Z",
-    "checked_at": "2026-11-21",
+    "version": "v3.4.4",
+    "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+    "date": "2026-11-28T03:44:45Z",
+    "checked_at": "2026-11-29T19:53:20.063Z",
     "date_kind": "release",
-    "note": "Original provider release notes reviewed; not independently installation-tested."
+    "note": "Original provider source reviewed."
   },
   "evidence": [
     {
@@ -78,20 +78,6 @@
       "source": "https://github.com/HooperH/SubFix#readme",
       "checked_at": "2026-09-15",
       "note": "Apple Silicon subtitle utility using local Qwen speech recognition and alignment, batch processing, Chinese text correction, translation and simplified/traditional conversion. Includes an unsigned macOS installer; initial model downloads are required. Exact Resolve edition compatibility and repository reuse license are not established."
-    },
-    {
-      "field": "version",
-      "level": "documented",
-      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.0",
-      "checked_at": "2026-11-14T07:53:12.819Z",
-      "note": "Provider release evidence."
-    },
-    {
-      "field": "version",
-      "level": "documented",
-      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
-      "checked_at": "2026-11-21",
-      "note": "Original provider release notes reviewed; not independently installation-tested."
     },
     {
       "field": "processing",
@@ -113,6 +99,13 @@
       "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
       "checked_at": "2026-11-21",
       "note": "Apple Silicon subtitle utility with local Qwen recognition/alignment and optional Doubao cloud captions, plus batch processing, Chinese correction and translation. Cloud captions no longer require local Qwen models; local modes still need downloads. The full macOS package is unsigned. Exact Resolve edition compatibility and repository reuse license are not established."
+    },
+    {
+      "field": "version",
+      "level": "documented",
+      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider evidence."
     }
   ],
   "unknownFields": [
@@ -123,6 +116,27 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "HooperH/SubFix",
+      "display_name": "SubFix",
+      "url": "https://github.com/HooperH/SubFix",
+      "from": "v3.4.1",
+      "to": "v3.4.4",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T03:44:45Z",
+      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+      "summary": "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles.",
+      "changes": [
+        "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4"
+        }
+      ]
+    },
     {
       "name": "HooperH/SubFix",
       "url": "https://github.com/HooperH/SubFix",

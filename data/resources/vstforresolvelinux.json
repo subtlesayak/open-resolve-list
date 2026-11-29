@@ -36,9 +36,9 @@
   "platform_source": "https://github.com/JaySNL/VSTForResolveLinux#readme",
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
-  "stars": 14,
-  "last_pushed_at": "2026-11-03T14:15:20Z",
-  "metadata_checked_at": "2026-11-21T06:10:41.855Z",
+  "stars": 15,
+  "last_pushed_at": "2026-11-24T01:57:37Z",
+  "metadata_checked_at": "2026-11-29T08:10:35.742Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -54,12 +54,12 @@
     "name": "JaySNL/VSTForResolveLinux",
     "url": "https://github.com/JaySNL/VSTForResolveLinux",
     "kind": "stable-release",
-    "version": "v0.3.1",
-    "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.1",
-    "date": "2026-11-03T13:24:47Z",
-    "checked_at": "2026-11-06T08:18:50.375Z",
+    "version": "v0.3.2",
+    "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+    "date": "2026-11-24T01:57:46Z",
+    "checked_at": "2026-11-29T19:53:20.063Z",
     "date_kind": "release",
-    "note": "Original source reviewed; catalogue review date is separate from the release date."
+    "note": "Original provider source reviewed."
   },
   "evidence": [
     {
@@ -72,9 +72,9 @@
     {
       "field": "version",
       "level": "documented",
-      "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.1",
-      "checked_at": "2026-11-06T08:18:50.375Z",
-      "note": "Recorded version evidence, not installation testing."
+      "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+      "checked_at": "2026-11-29T19:53:20.063Z",
+      "note": "Original provider evidence."
     }
   ],
   "unknownFields": [
@@ -86,6 +86,28 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "JaySNL/VSTForResolveLinux",
+      "display_name": "VSTForResolveLinux",
+      "url": "https://github.com/JaySNL/VSTForResolveLinux",
+      "from": "v0.3.1",
+      "to": "v0.3.2",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-24T01:57:46Z",
+      "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+      "summary": "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication. Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin.",
+      "changes": [
+        "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication.",
+        "Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2"
+        }
+      ]
+    },
     {
       "name": "JaySNL/VSTForResolveLinux",
       "url": "https://github.com/JaySNL/VSTForResolveLinux",

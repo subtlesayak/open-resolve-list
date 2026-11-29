@@ -1,10 +1,15 @@
 {
   "latestUpdate": {
     "schema_version": 1,
-    "date": "2026-11-23",
-    "release": "v1.32",
-    "added_urls": [],
-    "addedCount": 0
+    "date": "2026-11-30",
+    "release": "v1.33",
+    "added_urls": [
+      "https://layer.ai/integrations/davinci-resolve",
+      "https://github.com/alibahrawy/smoothyapp",
+      "https://github.com/TulunLK/design2fusion",
+      "https://valmera.io/tools/color-grade-video#use-lut"
+    ],
+    "addedCount": 4
   },
   "schema_version": 1,
   "title": "Open Resolve List",
@@ -372,7 +377,7 @@
       "releaseDate": null,
       "activityDate": "2021-08-30T18:35:33Z",
       "stars": 75,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -538,7 +543,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-13T23:41:49Z",
       "stars": 61,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "thatcherfreeman/aces-transforms",
@@ -810,7 +815,7 @@
       "releaseDate": null,
       "activityDate": "2019-04-03T17:31:58Z",
       "stars": 41,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -885,7 +890,7 @@
       "releaseDate": null,
       "activityDate": "2024-11-25T02:35:25Z",
       "stars": 114,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -1261,7 +1266,7 @@
       "releaseDate": null,
       "activityDate": "2026-04-16T19:59:07Z",
       "stars": 6,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -1525,9 +1530,9 @@
         "note": "Original provider source reviewed."
       },
       "releaseDate": "2026-11-11T03:47:17Z",
-      "activityDate": "2026-11-16T21:06:58Z",
+      "activityDate": "2026-11-27T16:15:42Z",
       "stars": 81,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "vulture-s/arkiv",
@@ -1993,16 +1998,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.9.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.10.0",
-          "checked_at": "2026-11-23",
-          "note": "Reviewed the original provider release notes."
+          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -2019,18 +2017,40 @@
         "name": "WyattBlue/auto-editor",
         "url": "https://github.com/WyattBlue/auto-editor",
         "kind": "stable-release",
-        "version": "31.10.0",
-        "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.10.0",
-        "date": "2026-11-23T07:05:00Z",
-        "checked_at": "2026-11-23",
+        "version": "31.11.0",
+        "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+        "date": "2026-11-28T20:31:47Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Reviewed the original provider release notes."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-23T07:05:00Z",
-      "activityDate": "2026-11-23T07:08:08Z",
-      "stars": 6063,
-      "metadataChecked": "2026-11-23T12:33:58.729Z",
+      "releaseDate": "2026-11-28T20:31:47Z",
+      "activityDate": "2026-11-28T22:24:05Z",
+      "stars": 6210,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "WyattBlue/auto-editor",
+          "display_name": "auto-editor",
+          "url": "https://github.com/WyattBlue/auto-editor",
+          "from": "31.10.0",
+          "to": "31.11.0",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-28T20:31:47Z",
+          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+          "summary": "Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts. Supports additional Parakeet models and improves partial-lossless and layered rendering performance.",
+          "changes": [
+            "Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts.",
+            "Supports additional Parakeet models and improves partial-lossless and layered rendering performance."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0"
+            }
+          ]
+        },
         {
           "name": "WyattBlue/auto-editor",
           "url": "https://github.com/WyattBlue/auto-editor",
@@ -2146,6 +2166,10 @@
       ],
       "catalogueReleases": [
         {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
+        {
           "version": "v1.32",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.32"
         },
@@ -2254,7 +2278,7 @@
       "releaseDate": null,
       "activityDate": "2026-04-11T14:08:51Z",
       "stars": 17,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -2338,7 +2362,7 @@
       "releaseDate": "2025-09-05T00:17:42Z",
       "activityDate": "2025-09-24T20:40:15Z",
       "stars": 25,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -2429,9 +2453,9 @@
         "date_kind": "release"
       },
       "releaseDate": "2026-09-29T19:07:26Z",
-      "activityDate": "2026-11-11T02:09:57Z",
-      "stars": 4596,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "activityDate": "2026-11-29T01:15:50Z",
+      "stars": 4628,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "tmoroney/auto-subs",
@@ -2685,7 +2709,7 @@
       "releaseDate": null,
       "activityDate": "2022-11-08T10:10:40Z",
       "stars": 21,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -2771,7 +2795,7 @@
       "releaseDate": "2025-12-16T11:40:33Z",
       "activityDate": "2025-12-16T12:27:17Z",
       "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -2871,7 +2895,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-23T01:44:03Z",
       "stars": 31,
-      "metadataChecked": "2026-11-23T12:33:58.729Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "psygreg/autoresolvedeb",
@@ -3063,7 +3087,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-09T13:33:45Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -3146,9 +3170,9 @@
         "note": "Reviewed source revision, not a published software release."
       },
       "releaseDate": null,
-      "activityDate": "2026-11-17T12:27:48Z",
-      "stars": 72,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "activityDate": "2026-11-23T16:02:01Z",
+      "stars": 73,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "cutbypham/awesome-davinci-resolve",
@@ -3258,6 +3282,13 @@
           "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -3274,17 +3305,49 @@
         "name": "Greenysmac/awesome-davinci-resolve",
         "url": "https://github.com/Greenysmac/awesome-davinci-resolve",
         "kind": "commit",
-        "version": "6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
-        "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
-        "date": "2026-09-07T00:53:06Z",
-        "checked_at": "2026-09-15T05:06:04.860Z"
+        "version": "7d22cee58fa66f48cf442554dd9c473237035b80",
+        "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80",
+        "date": "2026-11-28T22:09:37Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "date_kind": "commit",
+        "note": "Verified source revision."
       },
       "releaseDate": null,
-      "activityDate": "2026-09-07T00:53:29Z",
-      "stars": 428,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
-      "history": [],
+      "activityDate": "2026-11-29T00:46:52Z",
+      "stars": 439,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
+      "history": [
+        {
+          "name": "Greenysmac/awesome-davinci-resolve",
+          "display_name": "awesome-davinci-resolve",
+          "url": "https://github.com/Greenysmac/awesome-davinci-resolve",
+          "from": "6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
+          "to": "7d22cee58fa66f48cf442554dd9c473237035b80",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-28T22:09:37Z",
+          "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80",
+          "summary": "The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings.",
+          "changes": [
+            "The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings."
+          ],
+          "changelogs": [
+            {
+              "label": "Compare source revisions",
+              "url": "https://github.com/Greenysmac/awesome-davinci-resolve/compare/6cfd3d5d99d9603b6d6e77536225b461df7ea45c...7d22cee58fa66f48cf442554dd9c473237035b80"
+            },
+            {
+              "label": "Source commit",
+              "url": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80"
+            }
+          ]
+        }
+      ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.13",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.13"
@@ -3337,9 +3400,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.6.7",
-          "checked_at": "2026-11-06T08:18:50.375Z",
-          "note": "Recorded version evidence, not installation testing."
+          "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -3356,18 +3419,40 @@
         "name": "ynput/ayon-resolve",
         "url": "https://github.com/ynput/ayon-resolve",
         "kind": "stable-release",
-        "version": "0.6.7",
-        "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.6.7",
-        "date": "2026-10-30T13:06:10Z",
-        "checked_at": "2026-11-06T08:18:50.375Z",
+        "version": "0.7.0",
+        "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
+        "date": "2026-11-27T15:10:15Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Original source reviewed; catalogue review date is separate from the release date."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-10-30T13:06:10Z",
-      "activityDate": "2026-11-20T13:37:27Z",
+      "releaseDate": "2026-11-27T15:10:15Z",
+      "activityDate": "2026-11-27T15:10:43Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "ynput/ayon-resolve",
+          "display_name": "ayon-resolve",
+          "url": "https://github.com/ynput/ayon-resolve",
+          "from": "0.6.7",
+          "to": "0.7.0",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-27T15:10:15Z",
+          "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
+          "summary": "Lets editorial packages temporarily clear and restore timeline in/out marks when rendering. Accepts arbitrary tags for extracted product resources.",
+          "changes": [
+            "Lets editorial packages temporarily clear and restore timeline in/out marks when rendering.",
+            "Accepts arbitrary tags for extracted product resources."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0"
+            }
+          ]
+        },
         {
           "name": "ynput/ayon-resolve",
           "url": "https://github.com/ynput/ayon-resolve",
@@ -3430,6 +3515,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.29",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.29"
@@ -3506,9 +3595,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.0.1",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
+          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -3523,18 +3612,40 @@
         "name": "veritus-git/BadWords",
         "url": "https://github.com/veritus-git/BadWords",
         "kind": "stable-release",
-        "version": "4.0.1",
-        "source": "https://github.com/veritus-git/BadWords/releases/tag/4.0.1",
-        "date": "2026-11-11T21:05:56Z",
-        "checked_at": "2026-11-14T07:53:12.819Z",
+        "version": "4.1.2",
+        "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
+        "date": "2026-11-26T20:45:09Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
         "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-11T21:05:56Z",
-      "activityDate": "2026-11-17T22:52:36Z",
+      "releaseDate": "2026-11-26T20:45:09Z",
+      "activityDate": "2026-11-29T06:30:42Z",
       "stars": 45,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "veritus-git/BadWords",
+          "display_name": "BadWords",
+          "url": "https://github.com/veritus-git/BadWords",
+          "from": "4.0.1",
+          "to": "4.1.2",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-26T20:45:09Z",
+          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
+          "summary": "Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling. Makes pop-up controls draggable and replaces enlarged raster icons with vector icons.",
+          "changes": [
+            "Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling.",
+            "Makes pop-up controls draggable and replaces enlarged raster icons with vector icons."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2"
+            }
+          ]
+        },
         {
           "name": "veritus-git/BadWords",
           "url": "https://github.com/veritus-git/BadWords",
@@ -3578,6 +3689,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.30",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.30"
@@ -3677,7 +3792,7 @@
       "releaseDate": "2026-07-03T00:12:25Z",
       "activityDate": "2026-09-16T02:39:28Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -3761,7 +3876,7 @@
       "releaseDate": null,
       "activityDate": "2021-09-01T16:13:51Z",
       "stars": 148,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -4025,7 +4140,7 @@
       "releaseDate": "2026-08-11T10:20:10Z",
       "activityDate": "2026-08-23T13:34:52Z",
       "stars": 28,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -4101,7 +4216,7 @@
       "releaseDate": "2026-04-30T20:11:12Z",
       "activityDate": "2026-06-16T10:30:06Z",
       "stars": 14,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -4553,7 +4668,7 @@
       "releaseDate": null,
       "activityDate": "2025-10-05T20:53:19Z",
       "stars": 5,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -4999,7 +5114,7 @@
       "releaseDate": null,
       "activityDate": "2026-01-23T01:44:47Z",
       "stars": 20,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -5028,9 +5143,11 @@
         "usb",
         "bluetooth",
         "python driver",
-        "control surface"
+        "control surface",
+        "lightroom classic",
+        "control mapping"
       ],
-      "description": "Micro Color Panel HID protocol and Python driver for use outside Resolve. Requires the physical panel; maintainer testing covers Windows 11 only.",
+      "description": "Windows helper and reference driver for mapping Blackmagic Design Micro Color Panel controls outside Resolve. Includes a Lightroom Classic plugin. A physical panel is required for real input.",
       "access": "Free; CC0-1.0 code and documentation; physical panel separate",
       "accessGroup": "free",
       "platforms": [
@@ -5097,6 +5214,13 @@
           "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
           "checked_at": "2026-11-21",
           "note": "Documents the Micro Color Panel USB/Bluetooth protocol and provides a Python reference driver and live panel tester for use outside Resolve. Requires the physical panel, Python 3 and hidapi. The maintainer reports Windows 11 tests on one panel; macOS and Linux notes remain untested. MIDI/OSC and photo-editor backends are not included."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -5111,19 +5235,53 @@
         "name": "Bipedal/BMD-MicroColorPanel-Tools",
         "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
         "kind": "commit",
-        "version": "f044256c15ad024b92b401687ace3d106c67e41a",
-        "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/f044256c15ad024b92b401687ace3d106c67e41a",
-        "date": "2026-11-17T23:49:39Z",
-        "date_kind": null,
-        "checked_at": "2026-11-21",
-        "note": "Source revision; the repository has no published release."
+        "version": "47be096949d0720e066fa26ee5b08bad9bf193b1",
+        "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1",
+        "date": "2026-11-26T17:56:29Z",
+        "date_kind": "commit",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Verified source revision."
       },
       "releaseDate": null,
-      "activityDate": "2026-11-17T23:49:43Z",
+      "activityDate": "2026-11-26T18:00:17Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
-      "history": [],
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
+      "history": [
+        {
+          "name": "Bipedal/BMD-MicroColorPanel-Tools",
+          "display_name": "BMD-MicroColorPanel-Tools",
+          "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
+          "from": "f044256c15ad024b92b401687ace3d106c67e41a",
+          "to": "47be096949d0720e066fa26ee5b08bad9bf193b1",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-26T17:56:29Z",
+          "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1",
+          "summary": "Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls.",
+          "changes": [
+            "Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider change history",
+              "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/blob/main/CHANGES.md"
+            },
+            {
+              "label": "Compare source revisions",
+              "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/compare/f044256c15ad024b92b401687ace3d106c67e41a...47be096949d0720e066fa26ee5b08bad9bf193b1"
+            },
+            {
+              "label": "Source commit",
+              "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1"
+            }
+          ]
+        }
+      ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.31",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"
@@ -5219,7 +5377,7 @@
       "releaseDate": "2026-02-19T02:15:17Z",
       "activityDate": "2026-07-15T10:57:42Z",
       "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -5493,8 +5651,8 @@
       },
       "releaseDate": "2026-11-11T01:48:25Z",
       "activityDate": "2026-11-11T01:48:24Z",
-      "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 5,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "laurentchicoine/braw-pack",
@@ -5786,7 +5944,7 @@
       "releaseDate": null,
       "activityDate": "2020-12-29T17:07:39Z",
       "stars": 7,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -5873,7 +6031,7 @@
       "releaseDate": "2026-08-11T12:35:36Z",
       "activityDate": "2026-08-11T12:34:54Z",
       "stars": 10,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -6188,7 +6346,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-16T15:07:54Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -6263,7 +6421,7 @@
       "releaseDate": null,
       "activityDate": "2021-06-02T14:45:02Z",
       "stars": 6,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -6431,7 +6589,7 @@
       "releaseDate": null,
       "activityDate": "2021-07-14T06:20:23Z",
       "stars": 15,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -6516,7 +6674,7 @@
       "releaseDate": "2025-10-01T21:45:44Z",
       "activityDate": "2025-10-01T22:03:17Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -6871,7 +7029,7 @@
       "releaseDate": "2026-04-17T13:42:17Z",
       "activityDate": "2026-04-17T14:06:52Z",
       "stars": 10,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -7118,8 +7276,8 @@
       },
       "releaseDate": "2026-10-20T12:27:31Z",
       "activityDate": "2026-10-20T12:49:35Z",
-      "stars": 111,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 112,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "Gianluca-Improta/cinekive",
@@ -7624,8 +7782,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-06-22T15:07:47Z",
-      "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 4,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -7788,9 +7946,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.3",
-          "checked_at": "2026-10-26T08:19:35.198Z",
-          "note": "Recorded provider release evidence, not installation testing."
+          "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -7805,18 +7963,40 @@
         "name": "stoatworks-labs/cogwheel",
         "url": "https://github.com/stoatworks-labs/cogwheel",
         "kind": "stable-release",
-        "version": "v0.6.3",
-        "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.3",
-        "date": "2026-10-11T17:44:46Z",
-        "checked_at": "2026-10-26T08:19:35.198Z",
+        "version": "v0.6.4",
+        "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
+        "date": "2026-11-29T06:53:13Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Original provider evidence reviewed; review date is separate from product release date."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-10-11T17:44:46Z",
-      "activityDate": "2026-11-03T22:42:23Z",
+      "releaseDate": "2026-11-29T06:53:13Z",
+      "activityDate": "2026-11-29T06:01:11Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "stoatworks-labs/cogwheel",
+          "display_name": "cogwheel",
+          "url": "https://github.com/stoatworks-labs/cogwheel",
+          "from": "v0.6.3",
+          "to": "v0.6.4",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-29T06:53:13Z",
+          "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
+          "summary": "Fixes animation speed and straight-alpha compositing in Resolume. Lets Cogwheel Ink pick up source alpha and adds native Resolume presets.",
+          "changes": [
+            "Fixes animation speed and straight-alpha compositing in Resolume.",
+            "Lets Cogwheel Ink pick up source alpha and adds native Resolume presets."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4"
+            }
+          ]
+        },
         {
           "name": "stoatworks-labs/cogwheel",
           "url": "https://github.com/stoatworks-labs/cogwheel",
@@ -7879,6 +8059,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.28",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.28"
@@ -7948,9 +8132,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.6.6",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
+          "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -7966,18 +8150,39 @@
         "name": "ciqueira/ColorEqualizer",
         "url": "https://github.com/ciqueira/ColorEqualizer",
         "kind": "stable-release",
-        "version": "eq-v0.6.6",
-        "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.6.6",
-        "date": "2026-11-07T13:28:02Z",
-        "checked_at": "2026-11-14T07:53:12.819Z",
+        "version": "eq-v0.7.5",
+        "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5",
+        "date": "2026-11-27T04:10:37Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
         "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-07T13:28:02Z",
-      "activityDate": "2026-11-20T14:37:33Z",
+      "releaseDate": "2026-11-27T04:10:37Z",
+      "activityDate": "2026-11-27T04:10:36Z",
       "stars": 9,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "ciqueira/ColorEqualizer",
+          "display_name": "ColorEqualizer",
+          "url": "https://github.com/ciqueira/ColorEqualizer",
+          "from": "eq-v0.6.6",
+          "to": "eq-v0.7.5",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-27T04:10:37Z",
+          "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5",
+          "summary": "The provider labels this release as a fix without specifying what changed.",
+          "changes": [
+            "The provider labels this release as a fix without specifying what changed."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5"
+            }
+          ]
+        },
         {
           "name": "ciqueira/ColorEqualizer",
           "url": "https://github.com/ciqueira/ColorEqualizer",
@@ -8060,6 +8265,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.30",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.30"
@@ -8310,7 +8519,7 @@
       "releaseDate": null,
       "activityDate": "2024-06-21T05:43:04Z",
       "stars": 50,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -8412,7 +8621,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-11T20:51:48Z",
       "stars": 11,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -8504,9 +8713,9 @@
         "date_kind": "release"
       },
       "releaseDate": "2026-10-04T03:39:49Z",
-      "activityDate": "2026-11-03T22:42:29Z",
+      "activityDate": "2026-11-28T13:18:04Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "stoatworks-labs/compander",
@@ -8638,7 +8847,7 @@
       "releaseDate": null,
       "activityDate": "2024-06-18T15:11:27Z",
       "stars": 8,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -8839,8 +9048,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-10-15T18:09:53Z",
-      "stars": 2245,
-      "metadataChecked": "2026-11-21",
+      "stars": 2295,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -8930,8 +9139,8 @@
       },
       "releaseDate": "2026-04-02T19:14:12Z",
       "activityDate": "2026-08-05T20:48:46Z",
-      "stars": 787,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 790,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -9079,9 +9288,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://nablast.com/release-notes/",
-          "checked_at": "2026-11-21",
-          "note": "Explicit provider version; no date is inferred when absent."
+          "source": "https://nablast.com/release-notes/#v1-2-1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [],
@@ -9092,18 +9301,41 @@
         "name": "CrossFlow",
         "url": "https://nablast.com/",
         "kind": "vendor-version",
-        "version": "1.2",
-        "source": "https://nablast.com/release-notes/",
-        "date": null,
-        "date_kind": null,
-        "checked_at": "2026-11-21",
-        "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+        "version": "1.2.1",
+        "source": "https://nablast.com/release-notes/#v1-2-1",
+        "date": "2026-11-19",
+        "date_kind": "release",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": null,
+      "releaseDate": "2026-11-19",
       "activityDate": null,
       "stars": null,
       "metadataChecked": null,
       "history": [
+        {
+          "name": "CrossFlow",
+          "display_name": "CrossFlow",
+          "url": "https://nablast.com/",
+          "from": "1.2",
+          "to": "1.2.1",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-19",
+          "source": "https://nablast.com/release-notes/#v1-2-1",
+          "summary": "Keeps missing or unreadable media as offline placeholders so their timeline positions survive. Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery. Fixes an audio trim error on non-30 fps timelines.",
+          "changes": [
+            "Keeps missing or unreadable media as offline placeholders so their timeline positions survive.",
+            "Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery.",
+            "Fixes an audio trim error on non-30 fps timelines."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://nablast.com/release-notes/#v1-2-1"
+            }
+          ]
+        },
         {
           "name": "CrossFlow",
           "url": "https://nablast.com/",
@@ -9129,6 +9361,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.31",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"
@@ -9395,7 +9631,7 @@
       "releaseDate": "2026-05-26T21:04:28Z",
       "activityDate": "2026-07-20T22:14:51Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -9546,7 +9782,7 @@
       "releaseDate": null,
       "activityDate": "2021-02-26T21:15:34Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -9628,7 +9864,7 @@
       "releaseDate": null,
       "activityDate": "2025-12-24T13:15:38Z",
       "stars": 8,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -9806,7 +10042,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-14T05:43:27Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -9975,7 +10211,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-08T18:17:42Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -10058,7 +10294,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-16T11:14:14Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -10158,7 +10394,7 @@
       "releaseDate": null,
       "activityDate": "2026-05-27T17:46:20Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -10245,7 +10481,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-03T18:39:37Z",
       "stars": 10,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -10327,7 +10563,7 @@
       "releaseDate": "2025-05-08T19:09:26Z",
       "activityDate": "2025-07-29T10:48:25Z",
       "stars": 315,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -10477,8 +10713,8 @@
       },
       "releaseDate": "2025-08-13T00:19:02Z",
       "activityDate": "2025-08-13T00:19:02Z",
-      "stars": 122,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 123,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -10566,7 +10802,7 @@
       "releaseDate": "2026-10-31T19:36:09Z",
       "activityDate": "2026-11-14T17:26:22Z",
       "stars": 26,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "hoyt-harness/davinci-mcp-professional",
@@ -11172,7 +11408,7 @@
       "releaseDate": null,
       "activityDate": "2019-03-12T19:11:24Z",
       "stars": 98,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -11253,8 +11489,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-03-13T08:03:56Z",
-      "stars": 173,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 172,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -11339,8 +11575,8 @@
       },
       "releaseDate": "2026-06-03T06:56:46Z",
       "activityDate": "2026-05-22T03:59:59Z",
-      "stars": 54,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 55,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -11456,7 +11692,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-16T16:49:45Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "M45-Software/DaVinci-Resolve-Container",
@@ -11593,7 +11829,7 @@
       "releaseDate": null,
       "activityDate": "2025-01-15T13:09:31Z",
       "stars": 38,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -11672,7 +11908,7 @@
       "releaseDate": "2024-11-11T21:06:33Z",
       "activityDate": "2025-03-02T19:07:16Z",
       "stars": 11,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -11747,7 +11983,7 @@
       "releaseDate": null,
       "activityDate": "2026-06-05T08:11:06Z",
       "stars": 5,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -11918,7 +12154,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-13T17:04:34Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -12000,8 +12236,8 @@
       },
       "releaseDate": null,
       "activityDate": "2025-03-31T16:09:05Z",
-      "stars": 272,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 273,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -12085,7 +12321,7 @@
       "releaseDate": null,
       "activityDate": "2021-12-16T01:11:48Z",
       "stars": 18,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -12163,7 +12399,7 @@
       "releaseDate": null,
       "activityDate": "2026-10-22T20:44:08Z",
       "stars": 81,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "apvlv/davinci-resolve-mcp",
@@ -12249,16 +12485,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.2.8",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.4.0",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
+          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -12274,18 +12503,40 @@
         "name": "samuelgursky/davinci-resolve-mcp",
         "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
         "kind": "stable-release",
-        "version": "v5.4.0",
-        "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.4.0",
-        "date": "2026-11-20T03:33:05Z",
-        "checked_at": "2026-11-21",
+        "version": "v5.7.4",
+        "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
+        "date": "2026-11-28T20:54:22Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Original provider release notes reviewed; not independently installation-tested."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-20T03:33:05Z",
-      "activityDate": "2026-11-20T03:32:48Z",
-      "stars": 4258,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "releaseDate": "2026-11-28T20:54:22Z",
+      "activityDate": "2026-11-28T20:54:12Z",
+      "stars": 4484,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "samuelgursky/davinci-resolve-mcp",
+          "display_name": "davinci-resolve-mcp",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+          "from": "v5.4.0",
+          "to": "v5.7.4",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-28T20:54:22Z",
+          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
+          "summary": "Corrects Windows file-name extraction across advanced Resolve tools. Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations.",
+          "changes": [
+            "Corrects Windows file-name extraction across advanced Resolve tools.",
+            "Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4"
+            }
+          ]
+        },
         {
           "name": "samuelgursky/davinci-resolve-mcp",
           "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
@@ -12555,6 +12806,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.31",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"
@@ -13271,7 +13526,7 @@
       "releaseDate": "2023-03-16T23:06:19Z",
       "activityDate": "2023-03-16T23:06:19Z",
       "stars": 104,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -13432,8 +13687,8 @@
       },
       "releaseDate": null,
       "activityDate": "2025-10-13T15:39:40Z",
-      "stars": 101,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 102,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -13612,7 +13867,7 @@
       "releaseDate": "2026-09-13T07:04:23Z",
       "activityDate": "2026-09-13T07:08:04Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -13695,7 +13950,7 @@
       "releaseDate": null,
       "activityDate": "2022-11-05T12:58:35Z",
       "stars": 22,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -13855,7 +14110,7 @@
       "releaseDate": null,
       "activityDate": "2025-09-01T03:02:38Z",
       "stars": 23,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -13940,7 +14195,7 @@
       "releaseDate": null,
       "activityDate": "2025-02-14T23:10:32Z",
       "stars": 44,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -14022,7 +14277,7 @@
       "releaseDate": null,
       "activityDate": "2025-06-16T21:06:09Z",
       "stars": 23,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -14112,7 +14367,7 @@
       "releaseDate": null,
       "activityDate": "2025-09-03T06:33:04Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -14287,8 +14542,8 @@
       },
       "releaseDate": "2026-10-28T19:18:35Z",
       "activityDate": "2026-10-28T19:18:35Z",
-      "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 14,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "Creative-Crafter/davinci-shortform-overlays",
@@ -14622,7 +14877,7 @@
       "releaseDate": null,
       "activityDate": "2025-03-14T21:51:49Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -14705,8 +14960,8 @@
       },
       "releaseDate": "2026-05-14T01:26:16Z",
       "activityDate": "2026-11-09T22:42:55Z",
-      "stars": 1044,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 1050,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -14782,7 +15037,7 @@
       "releaseDate": null,
       "activityDate": "2018-09-14T05:38:40Z",
       "stars": 32,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -14856,7 +15111,7 @@
       "releaseDate": null,
       "activityDate": "2020-07-05T22:13:01Z",
       "stars": 25,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -14931,7 +15186,7 @@
       "releaseDate": null,
       "activityDate": "2022-02-02T23:17:10Z",
       "stars": 19,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15016,8 +15271,8 @@
       },
       "releaseDate": "2023-11-28T08:52:37Z",
       "activityDate": "2025-10-13T08:04:47Z",
-      "stars": 71,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 72,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15092,7 +15347,7 @@
       "releaseDate": null,
       "activityDate": "2023-11-05T18:41:13Z",
       "stars": 9,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15168,7 +15423,7 @@
       "releaseDate": null,
       "activityDate": "2022-01-16T16:59:46Z",
       "stars": 14,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15243,7 +15498,7 @@
       "releaseDate": null,
       "activityDate": "2023-11-05T18:42:00Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15342,7 +15597,7 @@
       "releaseDate": "2026-06-06T11:16:28Z",
       "activityDate": "2026-06-06T11:45:00Z",
       "stars": 5,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15425,7 +15680,7 @@
       "releaseDate": "2025-04-07T05:38:58Z",
       "activityDate": "2026-04-02T06:58:11Z",
       "stars": 57,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15507,8 +15762,8 @@
       },
       "releaseDate": "2023-12-22T21:03:25Z",
       "activityDate": "2026-01-27T23:33:13Z",
-      "stars": 24,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 23,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15663,7 +15918,7 @@
       "releaseDate": null,
       "activityDate": "2023-07-22T14:11:18Z",
       "stars": 37,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15746,8 +16001,8 @@
       },
       "releaseDate": null,
       "activityDate": "2025-11-06T20:39:32Z",
-      "stars": 341,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 343,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15825,7 +16080,7 @@
       "releaseDate": null,
       "activityDate": "2024-07-26T17:11:12Z",
       "stars": 21,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15909,7 +16164,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-06T04:28:59Z",
       "stars": 15,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -15987,7 +16242,7 @@
       "releaseDate": null,
       "activityDate": "2025-07-23T03:01:06Z",
       "stars": 11,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16064,7 +16319,7 @@
       "releaseDate": null,
       "activityDate": "2025-08-04T21:19:58Z",
       "stars": 29,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16140,7 +16395,7 @@
       "releaseDate": null,
       "activityDate": "2023-12-20T15:57:13Z",
       "stars": 23,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16214,7 +16469,7 @@
       "releaseDate": null,
       "activityDate": "2025-01-15T04:53:47Z",
       "stars": 31,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16289,8 +16544,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-05-22T14:27:14Z",
-      "stars": 165,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 166,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16376,8 +16631,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-09-28T07:15:03Z",
-      "stars": 71,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 72,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "MoazElgabry/DCTLs",
@@ -16476,7 +16731,7 @@
       "releaseDate": null,
       "activityDate": "2024-10-05T06:39:53Z",
       "stars": 22,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16551,7 +16806,7 @@
       "releaseDate": null,
       "activityDate": "2024-03-03T00:23:47Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16627,7 +16882,7 @@
       "releaseDate": null,
       "activityDate": "2024-01-26T18:30:12Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16702,8 +16957,8 @@
       },
       "releaseDate": null,
       "activityDate": "2023-12-06T00:59:40Z",
-      "stars": 367,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 369,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16777,7 +17032,7 @@
       "releaseDate": null,
       "activityDate": "2020-12-02T09:17:35Z",
       "stars": 38,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -16862,7 +17117,7 @@
       "releaseDate": "2026-09-14T14:23:48Z",
       "activityDate": "2026-11-21T01:31:53Z",
       "stars": 9,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "Dec18studios/Dec18-Plugin-Manager",
@@ -17146,6 +17401,96 @@
         {
           "version": "v1.8",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.8"
+        }
+      ]
+    },
+    {
+      "id": "design2fusion",
+      "name": "design2fusion",
+      "creator": "TulunLK",
+      "url": "https://github.com/TulunLK/design2fusion",
+      "origin": "github",
+      "official": false,
+      "reference": false,
+      "category": "Fusion, motion graphics, visual effects, and package management",
+      "kind": "workflow-app",
+      "tasks": [
+        "fusion"
+      ],
+      "tags": [
+        "figma",
+        "penpot",
+        "figcraft",
+        "fusion",
+        "text plus",
+        "design import",
+        "loader"
+      ],
+      "description": "Converts Figma, Penpot and FigCraft designs into positioned Fusion nodes. Text becomes editable Text+ and images and shapes become Loader layers. The provider lists Resolve 18+ for importing the output and reports testing on Resolve 21.",
+      "access": "Public source code",
+      "accessGroup": "public",
+      "platforms": [],
+      "platformNotes": "Platform compatibility is not explicitly documented.",
+      "requirements": {
+        "editions": [],
+        "resolve": [
+          {
+            "min": "18"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "unknown",
+        "account": "unknown",
+        "dependencies": "Python 3.10+, ImageMagick, and FigCraft CLI or figma2fusion depending on input.",
+        "installation": null
+      },
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://github.com/TulunLK/design2fusion#readme",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Platform compatibility is not explicitly documented."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/TulunLK/design2fusion#readme",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
+        }
+      ],
+      "unknownFields": [
+        "platforms",
+        "Resolve edition",
+        "architecture",
+        "processing"
+      ],
+      "recommended": false,
+      "recommendation": null,
+      "previousUrls": [],
+      "version": {
+        "name": "TulunLK/design2fusion",
+        "url": "https://github.com/TulunLK/design2fusion",
+        "kind": "vendor-version",
+        "version": "0.2.0",
+        "source": "https://github.com/TulunLK/design2fusion#readme",
+        "date": null,
+        "date_kind": null,
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider documentation reviewed."
+      },
+      "releaseDate": null,
+      "activityDate": "2026-11-29T01:20:00Z",
+      "stars": 0,
+      "metadataChecked": "2026-11-29T19:53:20.063Z",
+      "history": [],
+      "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
         }
       ]
     },
@@ -17523,8 +17868,8 @@
       },
       "releaseDate": "2022-09-24T19:45:23Z",
       "activityDate": "2023-02-08T18:16:03Z",
-      "stars": 62,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 63,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -17692,8 +18037,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-09-08T19:18:15Z",
-      "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 17,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -17776,7 +18121,7 @@
       "releaseDate": null,
       "activityDate": "2026-05-28T12:27:53Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -17860,8 +18205,8 @@
       },
       "releaseDate": "2025-11-22T14:05:21Z",
       "activityDate": "2026-11-20T05:04:35Z",
-      "stars": 328,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 329,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -18039,7 +18384,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-21T20:53:08Z",
       "stars": 27,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -18121,7 +18466,7 @@
       "releaseDate": "2025-05-18T13:44:02Z",
       "activityDate": "2025-05-18T08:57:44Z",
       "stars": 47,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -18220,7 +18565,7 @@
       "releaseDate": "2026-09-19T00:00:00Z",
       "activityDate": "2026-10-21T15:16:40Z",
       "stars": 15,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "from": "v1.6.4",
@@ -18331,8 +18676,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-11-21T08:47:21Z",
-      "stars": 114,
-      "metadataChecked": "2026-11-23T12:33:58.729Z",
+      "stars": 115,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "thatcherfreeman/dwg-transforms",
@@ -18510,7 +18855,7 @@
       "releaseDate": null,
       "activityDate": "2024-10-02T03:05:25Z",
       "stars": 4,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -18744,9 +19089,9 @@
         "checked_at": "2026-09-15T05:06:04.860Z"
       },
       "releaseDate": "2026-08-06T23:33:40Z",
-      "activityDate": "2026-11-16T23:05:40Z",
+      "activityDate": "2026-11-27T06:09:36Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -19068,7 +19413,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-12T04:47:06Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -19628,7 +19973,7 @@
       "releaseDate": "2026-07-11T17:18:25Z",
       "activityDate": "2026-11-20T22:05:56Z",
       "stars": 25,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -19946,7 +20291,7 @@
       "releaseDate": "2026-07-05T09:29:23Z",
       "activityDate": "2026-07-05T09:29:23Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -20124,18 +20469,19 @@
         "markers",
         "handoff"
       ],
-      "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
+      "description": "Converts Final Cut FCPXML to audio AAF for Resolve/Fairlight and other audio applications. Runs locally on Apple Silicon and Intel with macOS 14+. Free conversions are limited to five minutes; paid licenses periodically need an online check. Recent releases improve excluded-track ordering, negative timeline starts and stereo waveform display.",
       "access": "🆓 Up to 5 minutes; 💰 paid passes or perpetual license",
       "accessGroup": "paid",
       "platforms": [
         "macOS"
       ],
-      "platformNotes": "🍎 macOS",
+      "platformNotes": "macOS 14+ on Apple Silicon and Intel",
       "requirements": {
         "editions": [],
         "resolve": [],
         "architectures": [
-          "arm64"
+          "arm64",
+          "x64"
         ],
         "gpu": null,
         "processing": "local",
@@ -20179,6 +20525,13 @@
           "source": "https://fcp2aaf.com/changelog/",
           "checked_at": "2026-11-21",
           "note": "Explicit provider version; no date is inferred when absent."
+        },
+        {
+          "field": "architecture",
+          "level": "documented",
+          "source": "https://fcp2aaf.com/changelog/",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider published an Intel build of 26.11.03 on November 22, 2026."
         }
       ],
       "unknownFields": [
@@ -20333,6 +20686,10 @@
       ],
       "catalogueReleases": [
         {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
+        {
           "version": "v1.31",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"
         },
@@ -20435,7 +20792,7 @@
       "releaseDate": null,
       "activityDate": "2026-08-08T05:46:40Z",
       "stars": 25,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -20573,25 +20930,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.4.0",
-          "checked_at": "2026-09-15T05:06:04.860Z",
-          "note": "Recorded version evidence, not installation testing."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.0",
-          "checked_at": "2026-11-23",
-          "note": "Reviewed the original provider release notes."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin#readme",
           "checked_at": "2026-11-23",
           "note": "DaVinci Resolve Studio is required for the encoder plug-in."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -20606,18 +20956,39 @@
         "name": "EdvinNilsson/ffmpeg_encoder_plugin",
         "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
         "kind": "stable-release",
-        "version": "v1.5.0",
-        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.0",
-        "date": "2026-11-21T18:22:32Z",
-        "checked_at": "2026-11-23",
+        "version": "v1.5.1",
+        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+        "date": "2026-11-23T16:59:06Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Reviewed the original provider release notes."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-21T18:22:32Z",
-      "activityDate": "2026-11-21T18:22:31Z",
-      "stars": 273,
-      "metadataChecked": "2026-11-23T12:33:58.729Z",
+      "releaseDate": "2026-11-23T16:59:06Z",
+      "activityDate": "2026-11-23T16:59:06Z",
+      "stars": 279,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "EdvinNilsson/ffmpeg_encoder_plugin",
+          "display_name": "ffmpeg_encoder_plugin",
+          "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
+          "from": "v1.5.0",
+          "to": "v1.5.1",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-23T16:59:06Z",
+          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+          "summary": "Fixes setting the AAC audio profile.",
+          "changes": [
+            "Fixes setting the AAC audio profile."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1"
+            }
+          ]
+        },
         {
           "name": "EdvinNilsson/ffmpeg_encoder_plugin",
           "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
@@ -20646,6 +21017,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.32",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.32"
@@ -20722,7 +21097,7 @@
       "releaseDate": null,
       "activityDate": "2024-12-04T18:38:22Z",
       "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -21068,8 +21443,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-05-22T18:34:21Z",
-      "stars": 31,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 32,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -21591,9 +21966,9 @@
         "date_kind": "release"
       },
       "releaseDate": "2026-10-04T03:57:18Z",
-      "activityDate": "2026-11-03T22:42:55Z",
+      "activityDate": "2026-11-28T13:18:02Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "stoatworks-labs/flenser",
@@ -21910,7 +22285,7 @@
       "releaseDate": "2026-08-04T08:34:36Z",
       "activityDate": "2026-08-04T08:34:36Z",
       "stars": 4,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -21995,7 +22370,7 @@
       "releaseDate": null,
       "activityDate": "2025-05-21T13:34:11Z",
       "stars": 6,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -22079,7 +22454,7 @@
       "releaseDate": "2020-03-08T11:46:21Z",
       "activityDate": "2020-03-09T07:55:01Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -22181,8 +22556,8 @@
       },
       "releaseDate": "2026-11-16T00:07:15Z",
       "activityDate": "2026-11-16T00:07:15Z",
-      "stars": 218,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 231,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "DhaliwalX/fotufilm-engine",
@@ -22840,7 +23215,7 @@
       "releaseDate": null,
       "activityDate": "2024-12-11T05:44:56Z",
       "stars": 19,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -23085,7 +23460,7 @@
       "releaseDate": "2022-08-22T20:16:51Z",
       "activityDate": "2022-08-22T20:18:15Z",
       "stars": 35,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -23246,7 +23621,7 @@
       "releaseDate": null,
       "activityDate": "2023-11-09T15:14:43Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -23579,7 +23954,7 @@
       "releaseDate": null,
       "activityDate": "2025-06-17T15:09:55Z",
       "stars": 7,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -23766,9 +24141,9 @@
         "note": "Reviewed source revision, not a published software release."
       },
       "releaseDate": null,
-      "activityDate": "2026-10-27T15:53:30Z",
+      "activityDate": "2026-11-27T15:48:27Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "postflows/Fusion-MediaIn-ID-Update-",
@@ -23887,7 +24262,7 @@
       "releaseDate": "2018-09-04T22:14:12Z",
       "activityDate": "2026-10-15T16:02:01Z",
       "stars": 9,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24200,7 +24575,7 @@
       "releaseDate": null,
       "activityDate": "2020-12-09T09:04:10Z",
       "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24283,7 +24658,7 @@
       "releaseDate": "2020-03-30T20:37:44Z",
       "activityDate": "2020-03-30T20:37:44Z",
       "stars": 9,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24358,7 +24733,7 @@
       "releaseDate": "2020-04-06T12:31:05Z",
       "activityDate": "2020-04-06T12:31:05Z",
       "stars": 7,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24434,7 +24809,7 @@
       "releaseDate": "2020-03-30T21:40:59Z",
       "activityDate": "2020-11-24T23:50:52Z",
       "stars": 6,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24512,7 +24887,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-07T08:48:44Z",
       "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24587,7 +24962,7 @@
       "releaseDate": "2020-04-06T17:22:34Z",
       "activityDate": "2021-03-10T22:29:53Z",
       "stars": 11,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24669,7 +25044,7 @@
       "releaseDate": "2020-03-30T21:27:29Z",
       "activityDate": "2020-03-30T21:27:29Z",
       "stars": 4,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24744,7 +25119,7 @@
       "releaseDate": null,
       "activityDate": "2025-12-21T18:01:00Z",
       "stars": 4,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24841,7 +25216,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-08T20:47:56Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -24937,7 +25312,7 @@
       "releaseDate": "2026-09-18T00:00:00Z",
       "activityDate": "2026-09-18T18:28:02Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "from": "v0.1.0",
@@ -25035,7 +25410,7 @@
       "releaseDate": "2021-04-11T20:44:35Z",
       "activityDate": "2022-05-27T17:07:00Z",
       "stars": 112,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -25221,7 +25596,7 @@
       "releaseDate": "2026-11-21T22:46:10Z",
       "activityDate": "2026-11-21T22:48:24Z",
       "stars": 1,
-      "metadataChecked": "2026-11-23T12:33:58.729Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "gordasgdc/gdc-plugin-manager",
@@ -25465,7 +25840,7 @@
       "releaseDate": null,
       "activityDate": "2021-02-27T10:20:22Z",
       "stars": 18,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -25575,7 +25950,7 @@
       "releaseDate": "2026-11-08T10:23:45Z",
       "activityDate": "2026-11-11T14:53:56Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -25669,7 +26044,7 @@
       "releaseDate": null,
       "activityDate": "2025-03-12T19:34:07Z",
       "stars": 15,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -25881,18 +26256,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/gyroflow/docs.gyroflow.xyz/blob/main/video-editor-plugins/davinci-resolve-openfx.md",
           "checked_at": "2026-11-23",
           "note": "Provider documents loading a saved Gyroflow project in Resolve Free. Automatic loading for the current clip requires Studio with external scripting enabled."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -25907,18 +26282,39 @@
         "name": "gyroflow/gyroflow-plugins",
         "url": "https://github.com/gyroflow/gyroflow-plugins",
         "kind": "stable-release",
-        "version": "v3.0.0",
-        "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.0",
-        "date": "2026-11-07T01:55:35Z",
-        "checked_at": "2026-11-14T07:53:12.819Z",
+        "version": "v3.0.1",
+        "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+        "date": "2026-11-27T02:24:26Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
         "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-07T01:55:35Z",
-      "activityDate": "2026-11-20T03:52:34Z",
-      "stars": 150,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "releaseDate": "2026-11-27T02:24:26Z",
+      "activityDate": "2026-11-27T01:40:53Z",
+      "stars": 153,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "gyroflow/gyroflow-plugins",
+          "display_name": "gyroflow-plugins",
+          "url": "https://github.com/gyroflow/gyroflow-plugins",
+          "from": "v3.0.0",
+          "to": "v3.0.1",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-27T02:24:26Z",
+          "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+          "summary": "The provider published v3.0.1 without detailed release notes.",
+          "changes": [
+            "The provider published v3.0.1 without detailed release notes."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1"
+            }
+          ]
+        },
         {
           "name": "gyroflow/gyroflow-plugins",
           "url": "https://github.com/gyroflow/gyroflow-plugins",
@@ -25941,6 +26337,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.30",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.30"
@@ -26018,7 +26418,7 @@
       "releaseDate": null,
       "activityDate": "2023-01-05T11:39:24Z",
       "stars": 18,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -26093,8 +26493,8 @@
       },
       "releaseDate": null,
       "activityDate": "2023-10-19T06:22:04Z",
-      "stars": 106,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 107,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -26264,7 +26664,7 @@
       "releaseDate": null,
       "activityDate": "2020-03-08T09:52:25Z",
       "stars": 9,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -26360,7 +26760,7 @@
       "releaseDate": "2026-11-10T23:04:45Z",
       "activityDate": "2026-11-10T22:56:57Z",
       "stars": 21,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "oliwoli/HushCut",
@@ -26531,15 +26931,8 @@
           "field": "version",
           "level": "documented",
           "source": "https://docs.getjumper.io/release-notes/macos",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://docs.getjumper.io/release-notes/macos",
-          "checked_at": "2026-11-21",
-          "note": "Explicit provider version; no date is inferred when absent."
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -26555,18 +26948,44 @@
         "name": "Jumper",
         "url": "https://getjumper.io/",
         "kind": "vendor-version",
-        "version": "macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637",
+        "version": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
         "source": "https://docs.getjumper.io/release-notes/macos",
-        "date": "2026-11-20",
+        "date": "2026-11-22",
         "date_kind": "release",
-        "checked_at": "2026-11-21",
-        "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-20",
+      "releaseDate": "2026-11-22",
       "activityDate": null,
       "stars": null,
       "metadataChecked": null,
       "history": [
+        {
+          "name": "Jumper",
+          "display_name": "Jumper",
+          "url": "https://getjumper.io/",
+          "from": "macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637",
+          "to": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-22",
+          "source": "https://docs.getjumper.io/release-notes/macos",
+          "summary": "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support. The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19.",
+          "changes": [
+            "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support.",
+            "The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19."
+          ],
+          "changelogs": [
+            {
+              "label": "macOS release notes",
+              "url": "https://docs.getjumper.io/release-notes/macos"
+            },
+            {
+              "label": "Windows release notes",
+              "url": "https://docs.getjumper.io/release-notes/windows"
+            }
+          ]
+        },
         {
           "name": "Jumper",
           "url": "https://getjumper.io/",
@@ -26891,7 +27310,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-08T14:10:33Z",
       "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -26986,8 +27405,8 @@
       },
       "releaseDate": "2026-10-20T08:19:13Z",
       "activityDate": "2026-10-20T10:36:40Z",
-      "stars": 72,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 73,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "KeibiSoft/KeibiDrop",
@@ -27537,6 +27956,98 @@
       ]
     },
     {
+      "id": "layer-ai",
+      "name": "Layer AI for DaVinci Resolve",
+      "creator": "Layer",
+      "url": "https://layer.ai/integrations/davinci-resolve",
+      "origin": "external",
+      "official": false,
+      "reference": false,
+      "category": "Community discoveries",
+      "kind": "workflow-app",
+      "tasks": [
+        "editing"
+      ],
+      "tags": [
+        "generative video",
+        "image generation",
+        "sound generation",
+        "reframing",
+        "upscaling",
+        "workflow integration"
+      ],
+      "description": "Workflow Integration for Resolve Studio 19+ that generates video, stills and audio, then imports the results into the Media Pool and timeline. Also edits, reframes and upscales viewer frames. Requires a Layer account and uses workspace Creative Units.",
+      "access": "Free installer with any Layer plan. Generation uses workspace credits.",
+      "accessGroup": "mixed",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "platformNotes": "Resolve Studio 19+ and administrator rights for installation.",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "min": "19.0",
+            "edition": "Studio"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "cloud",
+        "pricing": "mixed",
+        "account": "required",
+        "dependencies": null,
+        "installation": null
+      },
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://layer.ai/integrations/davinci-resolve",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Resolve Studio 19+ and administrator rights for installation."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://layer.ai/integrations/davinci-resolve",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
+        }
+      ],
+      "unknownFields": [
+        "architecture"
+      ],
+      "recommended": false,
+      "recommendation": null,
+      "previousUrls": [],
+      "version": {
+        "name": "Layer AI for DaVinci Resolve",
+        "url": "https://layer.ai/integrations/davinci-resolve",
+        "kind": "vendor-version",
+        "version": "0.1.11",
+        "source": "https://layer.ai/integrations/davinci-resolve",
+        "date": null,
+        "date_kind": null,
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider documentation reviewed."
+      },
+      "releaseDate": null,
+      "activityDate": null,
+      "stars": null,
+      "metadataChecked": null,
+      "history": [],
+      "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        }
+      ]
+    },
+    {
       "id": "lcs-dctls",
       "name": "LCS-DCTLs",
       "creator": "LCS-VSP",
@@ -27601,7 +28112,7 @@
       "releaseDate": null,
       "activityDate": "2023-11-26T14:05:38Z",
       "stars": 24,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -27686,7 +28197,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-21T20:43:14Z",
       "stars": 11,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -27982,7 +28493,7 @@
       "releaseDate": "2026-08-28T10:36:04Z",
       "activityDate": "2026-09-03T12:23:50Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -28375,9 +28886,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.4",
-          "checked_at": "2026-09-26T00:00:00Z",
-          "note": "Recorded provider release evidence, not installation testing."
+          "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -28392,16 +28903,40 @@
         "name": "stoatworks-labs/macroblock",
         "url": "https://github.com/stoatworks-labs/macroblock",
         "kind": "stable-release",
-        "version": "v0.1.4",
-        "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.4",
-        "date": "2026-09-22T18:01:35Z",
-        "checked_at": "2026-09-26T00:00:00Z"
+        "version": "v0.1.5",
+        "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
+        "date": "2026-11-29T02:37:09Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "date_kind": "release",
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-09-22T18:01:35Z",
-      "activityDate": "2026-11-03T22:43:38Z",
+      "releaseDate": "2026-11-29T02:37:09Z",
+      "activityDate": "2026-11-29T04:29:49Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "stoatworks-labs/macroblock",
+          "display_name": "macroblock",
+          "url": "https://github.com/stoatworks-labs/macroblock",
+          "from": "v0.1.4",
+          "to": "v0.1.5",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-29T02:37:09Z",
+          "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
+          "summary": "Keeps audio envelope timing consistent when Resolume draws a frame more than once. Reuses GPU buffers and adds sampling-format presets to Resolume.",
+          "changes": [
+            "Keeps audio envelope timing consistent when Resolume draws a frame more than once.",
+            "Reuses GPU buffers and adds sampling-format presets to Resolume."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5"
+            }
+          ]
+        },
         {
           "name": "stoatworks-labs/macroblock",
           "url": "https://github.com/stoatworks-labs/macroblock",
@@ -28424,6 +28959,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.25",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.25"
@@ -28738,7 +29277,7 @@
       "releaseDate": null,
       "activityDate": "2026-10-29T16:37:20Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "h9d6hrbzyn-debug/Marker-Madness-Suite-for-Davinci-Resolve",
@@ -28870,7 +29409,7 @@
       "releaseDate": "2026-04-21T10:13:36Z",
       "activityDate": "2026-07-10T16:29:19Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -29292,7 +29831,7 @@
       "releaseDate": "2026-07-12T07:06:45Z",
       "activityDate": "2026-10-14T18:33:33Z",
       "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -29389,7 +29928,7 @@
       "releaseDate": null,
       "activityDate": "2026-04-21T09:15:36Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -29746,7 +30285,7 @@
       "releaseDate": "2026-01-08T23:57:56Z",
       "activityDate": "2026-01-15T22:38:03Z",
       "stars": 5,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -29830,7 +30369,7 @@
       "releaseDate": null,
       "activityDate": "2025-11-01T21:57:06Z",
       "stars": 14,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -29992,7 +30531,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-22T22:52:12Z",
       "stars": 7,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -30933,7 +31472,7 @@
       "releaseDate": null,
       "activityDate": "2022-12-11T05:16:33Z",
       "stars": 39,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -31026,7 +31565,7 @@
       "releaseDate": "2024-05-12T19:05:36Z",
       "activityDate": "2024-05-12T19:05:36Z",
       "stars": 125,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -31589,8 +32128,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-11-16T18:35:25Z",
-      "stars": 14,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 15,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "nikita-petrovich/np-public-dctl",
@@ -31708,8 +32247,8 @@
       },
       "releaseDate": "2026-10-15T02:12:09Z",
       "activityDate": "2026-10-15T01:45:48Z",
-      "stars": 2737,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 2756,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "ntsc-rs/ntsc-rs",
@@ -31987,7 +32526,7 @@
       "releaseDate": "2025-06-20T19:02:39Z",
       "activityDate": "2025-07-07T21:07:51Z",
       "stars": 7,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -32185,9 +32724,9 @@
         "checked_at": "2026-09-15T05:06:04.860Z"
       },
       "releaseDate": "2026-01-22T04:47:43Z",
-      "activityDate": "2026-02-09T21:40:50Z",
-      "stars": 547,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "activityDate": "2026-11-24T02:35:17Z",
+      "stars": 553,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -32272,7 +32811,7 @@
       "releaseDate": null,
       "activityDate": "2026-01-25T08:51:46Z",
       "stars": 10,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -32357,7 +32896,7 @@
       "releaseDate": null,
       "activityDate": "2021-08-10T21:40:48Z",
       "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -32457,7 +32996,7 @@
       "releaseDate": "2026-11-01T04:34:32Z",
       "activityDate": "2026-11-09T23:10:50Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "OSideMedia/oside-resolve-mcp",
@@ -32720,7 +33259,7 @@
       "releaseDate": null,
       "activityDate": "2024-05-30T10:51:19Z",
       "stars": 7,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -32883,8 +33422,8 @@
       },
       "releaseDate": "2024-11-30T19:30:16Z",
       "activityDate": "2026-10-05T19:45:37Z",
-      "stars": 81,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 83,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -33289,8 +33828,8 @@
       },
       "releaseDate": "2024-09-26T07:16:10Z",
       "activityDate": "2026-11-10T12:41:32Z",
-      "stars": 10,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 11,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -33483,7 +34022,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-08T14:08:11Z",
       "stars": 4,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "NishadDeulkar/PolyaMath-Vonk-Ultra-Fuses",
@@ -33974,7 +34513,7 @@
       "releaseDate": null,
       "activityDate": "2026-10-30T02:26:59Z",
       "stars": 27,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "Kemerd/premiere-agent",
@@ -34076,7 +34615,7 @@
       "releaseDate": "2026-07-30T17:10:26Z",
       "activityDate": "2026-08-28T18:40:03Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -34402,7 +34941,7 @@
       "releaseDate": "2026-05-24T01:22:53Z",
       "activityDate": "2026-05-24T01:22:53Z",
       "stars": 181,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -34485,9 +35024,9 @@
         "checked_at": "2026-09-15T05:06:04.860Z"
       },
       "releaseDate": "2023-09-14T02:20:52Z",
-      "activityDate": "2026-11-16T20:19:10Z",
+      "activityDate": "2026-11-23T20:42:11Z",
       "stars": 75,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -34673,8 +35212,8 @@
       },
       "releaseDate": "2026-07-10T14:53:18Z",
       "activityDate": "2026-07-10T16:44:57Z",
-      "stars": 36,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 37,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -34762,7 +35301,7 @@
       "releaseDate": "2026-11-08T07:47:00Z",
       "activityDate": "2026-11-08T07:46:51Z",
       "stars": 37,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "WheheoHu/pybmd",
@@ -34910,7 +35449,7 @@
       "releaseDate": "2022-05-15T19:01:07Z",
       "activityDate": "2026-04-01T19:33:03Z",
       "stars": 183,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -34987,7 +35526,7 @@
       "releaseDate": "2023-02-21T21:44:50Z",
       "activityDate": "2023-09-18T14:19:50Z",
       "stars": 26,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -35305,8 +35844,8 @@
       },
       "releaseDate": "2025-11-07T14:46:09Z",
       "activityDate": "2026-11-02T15:01:22Z",
-      "stars": 124,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 128,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -35859,7 +36398,7 @@
       "releaseDate": null,
       "activityDate": "2025-01-05T07:59:12Z",
       "stars": 14,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36017,8 +36556,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-11-14T07:06:14Z",
-      "stars": 230,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 232,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "Akascape/Rembg-Fuse",
@@ -36134,8 +36673,8 @@
       },
       "releaseDate": "2026-07-05T08:13:03Z",
       "activityDate": "2026-11-12T07:30:52Z",
-      "stars": 23,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 24,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36217,9 +36756,9 @@
         "checked_at": "2026-09-15T05:06:04.860Z"
       },
       "releaseDate": "2026-08-31T05:02:02Z",
-      "activityDate": "2026-09-14T05:27:01Z",
-      "stars": 26,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "activityDate": "2026-11-28T12:39:27Z",
+      "stars": 27,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36333,9 +36872,9 @@
         "note": "Provider release tag v21.2.6-adts is a package label, not evidence of a Resolve 21.2.6 host release."
       },
       "releaseDate": "2026-11-15T22:59:44Z",
-      "activityDate": "2026-11-15T23:01:28Z",
-      "stars": 3,
-      "metadataChecked": "2026-11-21",
+      "activityDate": "2026-11-22T19:39:13Z",
+      "stars": 4,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36421,7 +36960,7 @@
       "releaseDate": null,
       "activityDate": "2023-10-25T03:29:30Z",
       "stars": 22,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36496,7 +37035,7 @@
       "releaseDate": "2022-01-01T12:59:22Z",
       "activityDate": "2022-01-11T05:23:26Z",
       "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36647,7 +37186,7 @@
       "releaseDate": null,
       "activityDate": "2026-06-13T18:33:45Z",
       "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36732,7 +37271,7 @@
       "releaseDate": null,
       "activityDate": "2018-02-06T21:13:43Z",
       "stars": 25,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36827,7 +37366,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-11T17:55:54Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36910,7 +37449,7 @@
       "releaseDate": null,
       "activityDate": "2021-02-28T02:21:23Z",
       "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -36993,8 +37532,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-05-14T13:24:14Z",
-      "stars": 399,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 404,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -37089,7 +37628,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-11T17:58:19Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -37186,7 +37725,7 @@
       "releaseDate": "2026-09-12T19:44:36Z",
       "activityDate": "2026-09-12T19:50:05Z",
       "stars": 3,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -37281,7 +37820,7 @@
       "releaseDate": "2026-09-17T00:00:00Z",
       "activityDate": "2026-11-03T22:33:03Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "from": "v0.1.5",
@@ -37389,7 +37928,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-19T15:19:34Z",
       "stars": 16,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "Pinionist/Resolve-Conform-tools",
@@ -37530,7 +38069,7 @@
       "releaseDate": null,
       "activityDate": "2026-04-10T07:30:35Z",
       "stars": 169,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -37607,7 +38146,7 @@
       "releaseDate": null,
       "activityDate": "2025-07-20T20:16:51Z",
       "stars": 23,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -37787,7 +38326,7 @@
       "releaseDate": null,
       "activityDate": "2026-10-02T09:19:39Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "postflows/resolve-find-clip-on-timelines",
@@ -37908,7 +38447,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-11T17:56:17Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -37984,7 +38523,7 @@
       "releaseDate": null,
       "activityDate": "2022-05-01T06:08:52Z",
       "stars": 4,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -38080,7 +38619,7 @@
       "releaseDate": "2026-04-14T15:38:56Z",
       "activityDate": "2026-04-14T15:38:56Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -38323,7 +38862,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-13T03:14:20Z",
       "stars": 29,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "hexitnz/Resolve-Linux-Studio-AAC-FDK-Encoder-plugin",
@@ -38456,7 +38995,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-19T12:24:27Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -38556,7 +39095,7 @@
       "releaseDate": null,
       "activityDate": "2026-10-15T17:23:06Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "postflows/resolve-markers-to-render-queue",
@@ -38699,7 +39238,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-11T17:58:39Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -38774,6 +39313,13 @@
           "source": "https://github.com/postflows/resolve-multicam-angle-colorizer#readme",
           "checked_at": "2026-09-06",
           "note": "Structured from the existing source-backed catalogue description; no new installation test: Color-code multicam clips by camera-angle names on audio/video tracks. Resolve Studio 20+."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -38787,16 +39333,43 @@
         "name": "postflows/resolve-multicam-angle-colorizer",
         "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
         "kind": "commit",
-        "version": "e696dc7a5d966374510b26557707a7305a1af453",
-        "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/e696dc7a5d966374510b26557707a7305a1af453",
-        "date": "2026-09-13T05:51:53Z",
-        "checked_at": "2026-09-15T05:06:04.860Z"
+        "version": "cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+        "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+        "date": "2026-11-26T21:01:33Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "date_kind": "commit",
+        "note": "Verified source revision."
       },
       "releaseDate": null,
-      "activityDate": "2026-09-13T05:51:54Z",
+      "activityDate": "2026-11-26T21:01:34Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "postflows/resolve-multicam-angle-colorizer",
+          "display_name": "resolve-multicam-angle-colorizer",
+          "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
+          "from": "e696dc7a5d966374510b26557707a7305a1af453",
+          "to": "cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-26T21:01:33Z",
+          "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+          "summary": "Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media.",
+          "changes": [
+            "Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media."
+          ],
+          "changelogs": [
+            {
+              "label": "Compare source revisions",
+              "url": "https://github.com/postflows/resolve-multicam-angle-colorizer/compare/e696dc7a5d966374510b26557707a7305a1af453...cdefaef547aeaa8987cddd13b5ffc4af5268a7fb"
+            },
+            {
+              "label": "Source commit",
+              "url": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb"
+            }
+          ]
+        },
         {
           "name": "postflows/resolve-multicam-angle-colorizer",
           "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
@@ -38819,6 +39392,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.22",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.22"
@@ -38913,8 +39490,8 @@
       },
       "releaseDate": "2026-08-10T17:42:47Z",
       "activityDate": "2026-08-10T17:42:46Z",
-      "stars": 44,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 45,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -38999,7 +39576,7 @@
       "releaseDate": null,
       "activityDate": "2022-01-01T20:25:00Z",
       "stars": 27,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -39095,7 +39672,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-08T15:56:28Z",
       "stars": 18,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "thatcherfreeman/resolve-scripts",
@@ -39422,7 +39999,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-11T17:57:56Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -39499,7 +40076,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-19T16:51:41Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "worksTogether": [
         {
@@ -39604,7 +40181,7 @@
       "releaseDate": null,
       "activityDate": "2026-02-19T07:48:52Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -39696,7 +40273,7 @@
       "releaseDate": null,
       "activityDate": "2026-08-27T21:04:44Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -39937,8 +40514,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-09-22T22:24:24Z",
-      "stars": 7,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 8,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "jdanna/Resolve_Tools_Public",
@@ -40045,8 +40622,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-08-03T06:27:34Z",
-      "stars": 20,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 21,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -40142,7 +40719,7 @@
       "releaseDate": null,
       "activityDate": "2026-03-11T17:58:57Z",
       "stars": 1,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -40224,7 +40801,7 @@
       "releaseDate": null,
       "activityDate": "2025-08-30T23:31:06Z",
       "stars": 302,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -40299,7 +40876,7 @@
       "releaseDate": null,
       "activityDate": "2024-05-23T18:28:26Z",
       "stars": 20,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -40386,7 +40963,7 @@
       "releaseDate": "2021-05-21T19:57:29Z",
       "activityDate": "2022-04-20T18:07:13Z",
       "stars": 36,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -40471,7 +41048,7 @@
       "releaseDate": null,
       "activityDate": "2020-10-01T09:02:48Z",
       "stars": 14,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -40558,7 +41135,7 @@
       "releaseDate": "2026-10-29T16:19:59Z",
       "activityDate": "2026-11-02T20:30:19Z",
       "stars": 11,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "lightsailvr/ResolveOFX_NDIOutput",
@@ -40696,7 +41273,7 @@
       "releaseDate": "2026-10-24T21:33:21Z",
       "activityDate": "2026-10-24T21:30:58Z",
       "stars": 6,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "DMiradakis/resolver",
@@ -41241,9 +41818,9 @@
         "checked_at": "2026-09-15T05:06:04.860Z"
       },
       "releaseDate": "2024-07-15T19:15:48Z",
-      "activityDate": "2026-11-18T19:56:09Z",
+      "activityDate": "2026-11-28T19:17:47Z",
       "stars": 80,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -41325,7 +41902,7 @@
       "releaseDate": "2021-02-12T22:28:40Z",
       "activityDate": "2022-11-09T08:10:28Z",
       "stars": 4,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -41592,7 +42169,7 @@
       "releaseDate": "2026-06-02T22:53:39Z",
       "activityDate": "2026-06-02T22:53:39Z",
       "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -41650,25 +42227,18 @@
           "note": "Docker Compose or npm deployment; PostgreSQL with pgvector required for npm setup. Optional AI services have separate requirements."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.6.6",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.0",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.0",
           "checked_at": "2026-11-21",
           "note": "Self-hosted creative asset review and collaboration server with video previews, timestamped feedback and project management. Version 0.4.5 adds comment export for Resolve and other NLEs, space-key previews and comment-count badges. Hosting and optional AI services have separate requirements."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -41685,18 +42255,40 @@
         "name": "shumaiOne/shumai",
         "url": "https://github.com/shumaiOne/shumai",
         "kind": "stable-release",
-        "version": "v0.7.0",
-        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.0",
-        "date": "2026-11-18T13:25:32Z",
-        "checked_at": "2026-11-21",
+        "version": "v0.7.2",
+        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
+        "date": "2026-11-27T12:16:16Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Original provider release notes reviewed; not independently installation-tested."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-18T13:25:32Z",
-      "activityDate": "2026-11-21T02:32:48Z",
-      "stars": 271,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "releaseDate": "2026-11-27T12:16:16Z",
+      "activityDate": "2026-11-29T04:56:15Z",
+      "stars": 285,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "shumaiOne/shumai",
+          "display_name": "shumai",
+          "url": "https://github.com/shumaiOne/shumai",
+          "from": "v0.7.0",
+          "to": "v0.7.2",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-27T12:16:16Z",
+          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
+          "summary": "Adds internal and public comments, inline editing and a print view. Adds public share activity and view counts.",
+          "changes": [
+            "Adds internal and public comments, inline editing and a print view.",
+            "Adds public share activity and view counts."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2"
+            }
+          ]
+        },
         {
           "name": "shumaiOne/shumai",
           "url": "https://github.com/shumaiOne/shumai",
@@ -41893,6 +42485,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.31",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"
@@ -42181,7 +42777,7 @@
       "releaseDate": "2026-05-29T20:50:09Z",
       "activityDate": "2026-10-18T17:24:04Z",
       "stars": 6,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -42265,6 +42861,99 @@
       ]
     },
     {
+      "id": "smoothyapp",
+      "name": "smoothyapp",
+      "creator": "alibahrawy",
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "origin": "github",
+      "official": false,
+      "reference": false,
+      "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+      "kind": "workflow-app",
+      "tasks": [
+        "editing",
+        "captions",
+        "audio"
+      ],
+      "tags": [
+        "captions",
+        "multicam",
+        "silence removal",
+        "audio cleanup",
+        "resolve free",
+        "lua connector"
+      ],
+      "description": "Editing toolkit with multicam switching, silence removal, captions and audio cleanup. The provider documents a Lua connector for Resolve Free. Core processing is local and free with optional cloud features.",
+      "access": "Free local tools (MIT). Optional cloud Studio features use credits.",
+      "accessGroup": "mixed",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "platformNotes": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental.",
+      "requirements": {
+        "editions": [
+          "Free"
+        ],
+        "resolve": [],
+        "architectures": [
+          "arm64",
+          "x64"
+        ],
+        "gpu": null,
+        "processing": "hybrid",
+        "pricing": "mixed",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://github.com/alibahrawy/smoothyapp",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
+        }
+      ],
+      "unknownFields": [
+        "Resolve version"
+      ],
+      "recommended": false,
+      "recommendation": null,
+      "previousUrls": [],
+      "version": {
+        "name": "alibahrawy/smoothyapp",
+        "url": "https://github.com/alibahrawy/smoothyapp",
+        "kind": "stable-release",
+        "version": "v3.6.0",
+        "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
+        "date": "2026-11-24T23:08:24Z",
+        "date_kind": "release",
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider documentation reviewed."
+      },
+      "releaseDate": "2026-11-24T23:08:24Z",
+      "activityDate": "2026-11-28T21:54:53Z",
+      "stars": 0,
+      "metadataChecked": "2026-11-29T19:53:20.063Z",
+      "history": [],
+      "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        }
+      ]
+    },
+    {
       "id": "snap-captions",
       "name": "snap-captions",
       "creator": "cutbypham",
@@ -42330,7 +43019,7 @@
       "releaseDate": null,
       "activityDate": "2025-03-22T05:18:27Z",
       "stars": 28,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -42402,9 +43091,9 @@
         "checked_at": "2026-09-15T05:06:04.860Z"
       },
       "releaseDate": "2023-04-13T04:33:28Z",
-      "activityDate": "2026-11-16T20:18:54Z",
+      "activityDate": "2026-11-23T20:41:51Z",
       "stars": 8,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -42715,7 +43404,7 @@
       "releaseDate": null,
       "activityDate": "2026-04-10T13:14:22Z",
       "stars": 12,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -42789,8 +43478,8 @@
       },
       "releaseDate": null,
       "activityDate": "2024-01-09T00:33:46Z",
-      "stars": 49,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 50,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -42954,7 +43643,7 @@
       "releaseDate": null,
       "activityDate": "2022-08-11T15:05:21Z",
       "stars": 8,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -43030,7 +43719,7 @@
       "releaseDate": null,
       "activityDate": "2024-11-01T21:53:30Z",
       "stars": 40,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -43107,7 +43796,7 @@
       "releaseDate": null,
       "activityDate": "2020-09-10T23:11:31Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -43192,7 +43881,7 @@
       "releaseDate": null,
       "activityDate": "2022-08-11T22:57:03Z",
       "stars": 11,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -43401,8 +44090,8 @@
       },
       "releaseDate": "2025-02-20T11:20:24Z",
       "activityDate": "2026-07-28T06:37:10Z",
-      "stars": 1082,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 1086,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -43493,7 +44182,7 @@
       "releaseDate": null,
       "activityDate": "2026-09-18T08:27:23Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "from": "130e3850b01a7840d739b60e10e5add7c2323dda",
@@ -43583,20 +44272,6 @@
           "note": "Apple Silicon subtitle utility using local Qwen speech recognition and alignment, batch processing, Chinese text correction, translation and simplified/traditional conversion. Includes an unsigned macOS installer; initial model downloads are required. Exact Resolve edition compatibility and repository reuse license are not established."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
-        },
-        {
           "field": "processing",
           "level": "documented",
           "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
@@ -43616,6 +44291,13 @@
           "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
           "checked_at": "2026-11-21",
           "note": "Apple Silicon subtitle utility with local Qwen recognition/alignment and optional Doubao cloud captions, plus batch processing, Chinese correction and translation. Cloud captions no longer require local Qwen models; local modes still need downloads. The full macOS package is unsigned. Exact Resolve edition compatibility and repository reuse license are not established."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -43629,18 +44311,39 @@
         "name": "HooperH/SubFix",
         "url": "https://github.com/HooperH/SubFix",
         "kind": "stable-release",
-        "version": "v3.4.1",
-        "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.1",
-        "date": "2026-11-16T10:20:27Z",
-        "checked_at": "2026-11-21",
+        "version": "v3.4.4",
+        "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+        "date": "2026-11-28T03:44:45Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Original provider release notes reviewed; not independently installation-tested."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-16T10:20:27Z",
-      "activityDate": "2026-11-16T10:19:46Z",
-      "stars": 42,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "releaseDate": "2026-11-28T03:44:45Z",
+      "activityDate": "2026-11-28T03:44:56Z",
+      "stars": 44,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "HooperH/SubFix",
+          "display_name": "SubFix",
+          "url": "https://github.com/HooperH/SubFix",
+          "from": "v3.4.1",
+          "to": "v3.4.4",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-28T03:44:45Z",
+          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+          "summary": "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles.",
+          "changes": [
+            "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4"
+            }
+          ]
+        },
         {
           "name": "HooperH/SubFix",
           "url": "https://github.com/HooperH/SubFix",
@@ -43754,6 +44457,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.31",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"
@@ -43885,8 +44592,8 @@
       },
       "releaseDate": "2026-11-21T07:32:07Z",
       "activityDate": "2026-11-21T07:10:36Z",
-      "stars": 11,
-      "metadataChecked": "2026-11-23T12:33:58.729Z",
+      "stars": 12,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "BambooYC123/SubtitleYC",
@@ -44282,8 +44989,8 @@
       },
       "releaseDate": "2026-08-23T07:37:56Z",
       "activityDate": "2026-08-23T17:06:54Z",
-      "stars": 8,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 9,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -46066,7 +46773,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-21T02:26:06Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -46505,8 +47212,8 @@
       },
       "releaseDate": null,
       "activityDate": "2021-03-13T19:39:17Z",
-      "stars": 202,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 204,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -46581,7 +47288,7 @@
       "releaseDate": null,
       "activityDate": "2021-01-10T18:24:26Z",
       "stars": 17,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -46672,7 +47379,7 @@
       "releaseDate": null,
       "activityDate": "2021-04-19T11:58:51Z",
       "stars": 32,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -46745,8 +47452,8 @@
       },
       "releaseDate": null,
       "activityDate": "2024-08-23T02:02:36Z",
-      "stars": 83,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 85,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -46923,7 +47630,7 @@
       "releaseDate": null,
       "activityDate": "2026-11-19T06:40:08Z",
       "stars": 6,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "ming-qiu/theia",
@@ -47070,9 +47777,9 @@
         "checked_at": "2026-09-26T00:00:00Z"
       },
       "releaseDate": "2026-09-20T19:43:07Z",
-      "activityDate": "2026-11-03T22:45:02Z",
+      "activityDate": "2026-11-28T12:23:36Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "stoatworks-labs/tilter",
@@ -47322,7 +48029,7 @@
       "releaseDate": "2023-05-06T21:59:35Z",
       "activityDate": "2024-09-27T22:45:55Z",
       "stars": 59,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -47552,9 +48259,9 @@
         "note": "Original provider release notes reviewed; not independently installation-tested."
       },
       "releaseDate": "2026-11-21T02:01:32Z",
-      "activityDate": "2026-11-21T03:40:31Z",
-      "stars": 123,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "activityDate": "2026-11-21T15:41:14Z",
+      "stars": 136,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "francozanardi/tscaps",
@@ -47827,7 +48534,7 @@
       "releaseDate": null,
       "activityDate": "2025-04-10T00:37:52Z",
       "stars": 0,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -47912,7 +48619,7 @@
       "releaseDate": "2026-04-25T16:43:20Z",
       "activityDate": "2026-10-25T18:27:27Z",
       "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -47995,8 +48702,8 @@
       },
       "releaseDate": "2026-03-15T20:34:07Z",
       "activityDate": "2026-04-01T20:36:56Z",
-      "stars": 56,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 57,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -48083,7 +48790,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-20T08:12:15Z",
       "stars": 38,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -48236,7 +48943,7 @@
       "releaseDate": null,
       "activityDate": "2022-01-22T19:04:15Z",
       "stars": 23,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -48336,8 +49043,8 @@
       },
       "releaseDate": null,
       "activityDate": "2026-10-28T13:58:59Z",
-      "stars": 446,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 450,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
         {
           "name": "thatcherfreeman/utility-dctls",
@@ -48491,8 +49198,8 @@
       },
       "releaseDate": "2026-08-17T17:29:05Z",
       "activityDate": "2026-08-17T15:20:06Z",
-      "stars": 444,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 451,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -48583,6 +49290,94 @@
         {
           "version": "v1.5",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.5"
+        }
+      ]
+    },
+    {
+      "id": "valmera-browser-lut-exporter",
+      "name": "Valmera Browser LUT Exporter",
+      "creator": "Valmera",
+      "url": "https://valmera.io/tools/color-grade-video#use-lut",
+      "origin": "external",
+      "official": false,
+      "reference": false,
+      "category": "Color / Film",
+      "kind": "workflow-app",
+      "tasks": [
+        "color"
+      ],
+      "tags": [
+        "3d lut",
+        "cube lut",
+        "test chart",
+        "color grading",
+        "display-referred",
+        "sdr",
+        "monochrome",
+        "ffmpeg"
+      ],
+      "description": "Free local browser grade preview and 33-point display-referred .cube LUT export. Includes RGB test charts, a sample monochrome LUT and provider measurements from FFmpeg. Log and HDR footage need an appropriate input transform before applying the LUT. Resolve import and playback were not tested.",
+      "access": "Free local preview and LUT export",
+      "accessGroup": "free",
+      "platforms": [],
+      "platformNotes": "Browser with Canvas filter support.",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "local",
+        "pricing": "free",
+        "account": "not-required",
+        "dependencies": "Browser with Canvas filter support.",
+        "installation": null
+      },
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://valmera.io/tools/color-grade-video#use-lut",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Browser with Canvas filter support."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://valmera.io/tools/color-grade-video#use-lut",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Provider version evidence."
+        }
+      ],
+      "unknownFields": [
+        "platforms",
+        "Resolve edition",
+        "Resolve version",
+        "architecture",
+        "tool version"
+      ],
+      "recommended": false,
+      "recommendation": null,
+      "previousUrls": [],
+      "version": {
+        "name": "Valmera Browser LUT Exporter",
+        "url": "https://valmera.io/tools/color-grade-video#use-lut",
+        "kind": "unverified",
+        "version": null,
+        "source": "https://valmera.io/tools/color-grade-video#use-lut",
+        "date": null,
+        "date_kind": null,
+        "checked_at": "2026-11-29T19:53:20.063Z",
+        "note": "Original provider documentation reviewed."
+      },
+      "releaseDate": null,
+      "activityDate": null,
+      "stars": null,
+      "metadataChecked": null,
+      "history": [],
+      "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
         }
       ]
     },
@@ -48912,7 +49707,7 @@
       "releaseDate": null,
       "activityDate": "2026-10-09T04:03:38Z",
       "stars": 96,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -49097,8 +49892,8 @@
       },
       "releaseDate": "2026-08-21T14:41:13Z",
       "activityDate": "2026-09-10T06:52:44Z",
-      "stars": 2,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "stars": 3,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -49421,7 +50216,7 @@
       "releaseDate": null,
       "activityDate": "2026-07-27T22:05:11Z",
       "stars": 13,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -49581,7 +50376,7 @@
       "releaseDate": null,
       "activityDate": "2023-11-02T08:09:27Z",
       "stars": 32,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -49640,9 +50435,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.1",
-          "checked_at": "2026-11-06T08:18:50.375Z",
-          "note": "Recorded version evidence, not installation testing."
+          "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+          "checked_at": "2026-11-29T19:53:20.063Z",
+          "note": "Original provider evidence."
         }
       ],
       "unknownFields": [
@@ -49658,18 +50453,40 @@
         "name": "JaySNL/VSTForResolveLinux",
         "url": "https://github.com/JaySNL/VSTForResolveLinux",
         "kind": "stable-release",
-        "version": "v0.3.1",
-        "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.1",
-        "date": "2026-11-03T13:24:47Z",
-        "checked_at": "2026-11-06T08:18:50.375Z",
+        "version": "v0.3.2",
+        "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+        "date": "2026-11-24T01:57:46Z",
+        "checked_at": "2026-11-29T19:53:20.063Z",
         "date_kind": "release",
-        "note": "Original source reviewed; catalogue review date is separate from the release date."
+        "note": "Original provider source reviewed."
       },
-      "releaseDate": "2026-11-03T13:24:47Z",
-      "activityDate": "2026-11-03T14:15:20Z",
-      "stars": 14,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "releaseDate": "2026-11-24T01:57:46Z",
+      "activityDate": "2026-11-24T01:57:37Z",
+      "stars": 15,
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [
+        {
+          "name": "JaySNL/VSTForResolveLinux",
+          "display_name": "VSTForResolveLinux",
+          "url": "https://github.com/JaySNL/VSTForResolveLinux",
+          "from": "v0.3.1",
+          "to": "v0.3.2",
+          "release": "v1.33",
+          "catalogue_date": "2026-11-30",
+          "upstream_date": "2026-11-24T01:57:46Z",
+          "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+          "summary": "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication. Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin.",
+          "changes": [
+            "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication.",
+            "Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin."
+          ],
+          "changelogs": [
+            {
+              "label": "Provider release notes",
+              "url": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2"
+            }
+          ]
+        },
         {
           "name": "JaySNL/VSTForResolveLinux",
           "url": "https://github.com/JaySNL/VSTForResolveLinux",
@@ -49714,6 +50531,10 @@
         }
       ],
       "catalogueReleases": [
+        {
+          "version": "v1.33",
+          "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"
+        },
         {
           "version": "v1.29",
           "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.29"
@@ -50300,7 +51121,7 @@
       "releaseDate": "2021-02-07T17:13:08Z",
       "activityDate": "2021-02-14T19:52:23Z",
       "stars": 30,
-      "metadataChecked": "2026-11-21T06:10:41.855Z",
+      "metadataChecked": "2026-11-29T08:10:35.742Z",
       "history": [],
       "catalogueReleases": [
         {
@@ -50463,6 +51284,13 @@
     }
   ],
   "releases": [
+    {
+      "version": "v1.33",
+      "title": "v1.33 - Provider updates and four new tools",
+      "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33",
+      "date": "2026-11-29T19:53:20.063Z",
+      "body": "## Verified provider updates\n\n### Auto-Editor\n\n31.10.0 → 31.11.0\n\n- Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts.\n- Supports additional Parakeet models and improves partial-lossless and layered rendering performance.\n\n[Provider release notes](https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0)\n\n### AYON Resolve\n\n0.6.7 → 0.7.0\n\n- Lets editorial packages temporarily clear and restore timeline in/out marks when rendering.\n- Accepts arbitrary tags for extracted product resources.\n\n[Provider release notes](https://github.com/ynput/ayon-resolve/releases/tag/0.7.0)\n\n### BadWords\n\n4.0.1 → 4.1.2\n\n- Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling.\n- Makes pop-up controls draggable and replaces enlarged raster icons with vector icons.\n\n[Provider release notes](https://github.com/veritus-git/BadWords/releases/tag/4.1.2)\n\n### cogwheel\n\nv0.6.3 → v0.6.4\n\n- Fixes animation speed and straight-alpha compositing in Resolume.\n- Lets Cogwheel Ink pick up source alpha and adds native Resolume presets.\n\n[Provider release notes](https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4)\n\n### ColorEqualizer\n\neq-v0.6.6 → eq-v0.7.5\n\n- The provider labels this release as a fix without specifying what changed.\n\n[Provider release notes](https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5)\n\n### DaVinci Resolve MCP\n\nv5.4.0 → v5.7.4\n\n- Corrects Windows file-name extraction across advanced Resolve tools.\n- Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations.\n\n[Provider release notes](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4)\n\n### FFmpeg Encoder Plugin\n\nv1.5.0 → v1.5.1\n\n- Fixes setting the AAC audio profile.\n\n[Provider release notes](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1)\n\n### Gyroflow Plugins\n\nv3.0.0 → v3.0.1\n\n- The provider published v3.0.1 without detailed release notes.\n\n[Provider release notes](https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1)\n\n### macroblock\n\nv0.1.4 → v0.1.5\n\n- Keeps audio envelope timing consistent when Resolume draws a frame more than once.\n- Reuses GPU buffers and adds sampling-format presets to Resolume.\n\n[Provider release notes](https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5)\n\n### shumai\n\nv0.7.0 → v0.7.2\n\n- Adds internal and public comments, inline editing and a print view.\n- Adds public share activity and view counts.\n\n[Provider release notes](https://github.com/shumaiOne/shumai/releases/tag/v0.7.2)\n\n### SubFix\n\nv3.4.1 → v3.4.4\n\n- Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles.\n\n[Provider release notes](https://github.com/HooperH/SubFix/releases/tag/v3.4.4)\n\n### VST for Resolve Linux\n\nv0.3.1 → v0.3.2\n\n- Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication.\n- Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin.\n\n[Provider release notes](https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2)\n\n### awesome-davinci-resolve\n\nSource update · 2026-11-28\n\n- The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings.\n\n[Compare source revisions](https://github.com/Greenysmac/awesome-davinci-resolve/compare/6cfd3d5d99d9603b6d6e77536225b461df7ea45c...7d22cee58fa66f48cf442554dd9c473237035b80) · [Source commit](https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80)\n\n### BMD-MicroColorPanel-Tools\n\nSource update · 2026-11-26\n\n- Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls.\n\n[Provider change history](https://github.com/Bipedal/BMD-MicroColorPanel-Tools/blob/main/CHANGES.md) · [Compare source revisions](https://github.com/Bipedal/BMD-MicroColorPanel-Tools/compare/f044256c15ad024b92b401687ace3d106c67e41a...47be096949d0720e066fa26ee5b08bad9bf193b1) · [Source commit](https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1)\n\n### resolve-multicam-angle-colorizer\n\nSource update · 2026-11-26\n\n- Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media.\n\n[Compare source revisions](https://github.com/postflows/resolve-multicam-angle-colorizer/compare/e696dc7a5d966374510b26557707a7305a1af453...cdefaef547aeaa8987cddd13b5ffc4af5268a7fb) · [Source commit](https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb)\n\n### CrossFlow\n\n1.2 → 1.2.1\n\n- Keeps missing or unreadable media as offline placeholders so their timeline positions survive.\n- Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery.\n- Fixes an audio trim error on non-30 fps timelines.\n\n[Provider release notes](https://nablast.com/release-notes/#v1-2-1)\n\n### Jumper\n\nmacOS 3658 (Apple silicon), 3659 (Intel); Windows 1637 → macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637\n\n- Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support.\n- The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19.\n\n[macOS release notes](https://docs.getjumper.io/release-notes/macos) · [Windows release notes](https://docs.getjumper.io/release-notes/windows)\n\n## Compatibility correction\n\n- fcp2aaf 26.11.03 also supports Intel Macs as of the November 22 build. [Provider changelog](https://fcp2aaf.com/changelog/)\n\n## Added resources\n\n- [Layer AI for DaVinci Resolve](https://layer.ai/integrations/davinci-resolve) — Workflow Integration for Resolve Studio 19+ that generates video, stills and audio, then imports the results into the Media Pool and timeline. Also edits, reframes and upscales viewer frames. Requires a Layer account and uses workspace Creative Units. Free installer with any Layer plan. Generation uses workspace credits.\n- [smoothyapp](https://github.com/alibahrawy/smoothyapp) — Editing toolkit with multicam switching, silence removal, captions and audio cleanup. The provider documents a Lua connector for Resolve Free. Core processing is local and free with optional cloud features. Free local tools (MIT). Optional cloud Studio features use credits.\n- [design2fusion](https://github.com/TulunLK/design2fusion) — Converts Figma, Penpot and FigCraft designs into positioned Fusion nodes. Text becomes editable Text+ and images and shapes become Loader layers. The provider lists Resolve 18+ for importing the output and reports testing on Resolve 21. Public source code.\n- [Valmera Browser LUT Exporter](https://valmera.io/tools/color-grade-video#use-lut) — Free local browser grade preview and 33-point display-referred .cube LUT export. Includes RGB test charts, a sample monochrome LUT and provider measurements from FFmpeg. Log and HDR footage need an appropriate input transform before applying the LUT. Resolve import and playback were not tested. Free local preview and LUT export."
+    },
     {
       "version": "v1.32",
       "title": "v1.32 - Six verified listing updates",
@@ -50746,6 +51574,28 @@
         {
           "label": "Provider version history",
           "url": "https://github.com/vulture-s/arkiv/blob/main/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "name": "WyattBlue/auto-editor",
+      "display_name": "auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "from": "31.10.0",
+      "to": "31.11.0",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T20:31:47Z",
+      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
+      "summary": "Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts. Supports additional Parakeet models and improves partial-lossless and layered rendering performance.",
+      "changes": [
+        "Adds weight and face selection for text and burned-in captions, including collections containing multiple fonts.",
+        "Supports additional Parakeet models and improves partial-lossless and layered rendering performance."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0"
         }
       ]
     },
@@ -51039,6 +51889,53 @@
       ]
     },
     {
+      "name": "Greenysmac/awesome-davinci-resolve",
+      "display_name": "awesome-davinci-resolve",
+      "url": "https://github.com/Greenysmac/awesome-davinci-resolve",
+      "from": "6cfd3d5d99d9603b6d6e77536225b461df7ea45c",
+      "to": "7d22cee58fa66f48cf442554dd9c473237035b80",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T22:09:37Z",
+      "source": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80",
+      "summary": "The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings.",
+      "changes": [
+        "The November directory update adds 24 entries, removes seven dead links and reorganizes developer listings."
+      ],
+      "changelogs": [
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/Greenysmac/awesome-davinci-resolve/compare/6cfd3d5d99d9603b6d6e77536225b461df7ea45c...7d22cee58fa66f48cf442554dd9c473237035b80"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/Greenysmac/awesome-davinci-resolve/commit/7d22cee58fa66f48cf442554dd9c473237035b80"
+        }
+      ]
+    },
+    {
+      "name": "ynput/ayon-resolve",
+      "display_name": "ayon-resolve",
+      "url": "https://github.com/ynput/ayon-resolve",
+      "from": "0.6.7",
+      "to": "0.7.0",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T15:10:15Z",
+      "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
+      "summary": "Lets editorial packages temporarily clear and restore timeline in/out marks when rendering. Accepts arbitrary tags for extracted product resources.",
+      "changes": [
+        "Lets editorial packages temporarily clear and restore timeline in/out marks when rendering.",
+        "Accepts arbitrary tags for extracted product resources."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0"
+        }
+      ]
+    },
+    {
       "name": "ynput/ayon-resolve",
       "url": "https://github.com/ynput/ayon-resolve",
       "from": "0.6.6",
@@ -51095,6 +51992,28 @@
         {
           "label": "Full source changelog",
           "url": "https://github.com/ynput/ayon-resolve/releases/tag/0.6.4"
+        }
+      ]
+    },
+    {
+      "name": "veritus-git/BadWords",
+      "display_name": "BadWords",
+      "url": "https://github.com/veritus-git/BadWords",
+      "from": "4.0.1",
+      "to": "4.1.2",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-26T20:45:09Z",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
+      "summary": "Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling. Makes pop-up controls draggable and replaces enlarged raster icons with vector icons.",
+      "changes": [
+        "Improves macOS window sizing, state restoration, Settings dismissal and fullscreen scaling.",
+        "Makes pop-up controls draggable and replaces enlarged raster icons with vector icons."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2"
         }
       ]
     },
@@ -51182,6 +52101,35 @@
       "display_name": "BlobTrackingFuse"
     },
     {
+      "name": "Bipedal/BMD-MicroColorPanel-Tools",
+      "display_name": "BMD-MicroColorPanel-Tools",
+      "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools",
+      "from": "f044256c15ad024b92b401687ace3d106c67e41a",
+      "to": "47be096949d0720e066fa26ee5b08bad9bf193b1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-26T17:56:29Z",
+      "source": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1",
+      "summary": "Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls.",
+      "changes": [
+        "Adds a Windows helper for mapping panel controls and a Lightroom Classic plugin. The 0.2.0 changes add drag-and-drop bindings and let layers override only selected controls."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider change history",
+          "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/blob/main/CHANGES.md"
+        },
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/compare/f044256c15ad024b92b401687ace3d106c67e41a...47be096949d0720e066fa26ee5b08bad9bf193b1"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/Bipedal/BMD-MicroColorPanel-Tools/commit/47be096949d0720e066fa26ee5b08bad9bf193b1"
+        }
+      ]
+    },
+    {
       "name": "laurentchicoine/braw-pack",
       "url": "https://github.com/laurentchicoine/braw-pack",
       "from": "v0.4.0",
@@ -51244,6 +52192,28 @@
     },
     {
       "name": "stoatworks-labs/cogwheel",
+      "display_name": "cogwheel",
+      "url": "https://github.com/stoatworks-labs/cogwheel",
+      "from": "v0.6.3",
+      "to": "v0.6.4",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-29T06:53:13Z",
+      "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
+      "summary": "Fixes animation speed and straight-alpha compositing in Resolume. Lets Cogwheel Ink pick up source alpha and adds native Resolume presets.",
+      "changes": [
+        "Fixes animation speed and straight-alpha compositing in Resolume.",
+        "Lets Cogwheel Ink pick up source alpha and adds native Resolume presets."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4"
+        }
+      ]
+    },
+    {
+      "name": "stoatworks-labs/cogwheel",
       "url": "https://github.com/stoatworks-labs/cogwheel",
       "from": "v0.6.2",
       "to": "v0.6.3",
@@ -51299,6 +52269,27 @@
         {
           "label": "Full source changelog",
           "url": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.1"
+        }
+      ]
+    },
+    {
+      "name": "ciqueira/ColorEqualizer",
+      "display_name": "ColorEqualizer",
+      "url": "https://github.com/ciqueira/ColorEqualizer",
+      "from": "eq-v0.6.6",
+      "to": "eq-v0.7.5",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T04:10:37Z",
+      "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5",
+      "summary": "The provider labels this release as a fix without specifying what changed.",
+      "changes": [
+        "The provider labels this release as a fix without specifying what changed."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.5"
         }
       ]
     },
@@ -51424,6 +52415,29 @@
     },
     {
       "name": "CrossFlow",
+      "display_name": "CrossFlow",
+      "url": "https://nablast.com/",
+      "from": "1.2",
+      "to": "1.2.1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-19",
+      "source": "https://nablast.com/release-notes/#v1-2-1",
+      "summary": "Keeps missing or unreadable media as offline placeholders so their timeline positions survive. Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery. Fixes an audio trim error on non-30 fps timelines.",
+      "changes": [
+        "Keeps missing or unreadable media as offline placeholders so their timeline positions survive.",
+        "Adds a relink action for media that arrives later and improves Adobe Media Encoder recovery.",
+        "Fixes an audio trim error on non-30 fps timelines."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://nablast.com/release-notes/#v1-2-1"
+        }
+      ]
+    },
+    {
+      "name": "CrossFlow",
       "url": "https://nablast.com/",
       "from": "Not established",
       "to": "1.2",
@@ -51529,6 +52543,28 @@
         {
           "label": "Verified source comparison",
           "url": "https://github.com/apvlv/davinci-resolve-mcp/compare/d025e4ecaf46f9ba7bcc1a814201791821c8f281...33678a6c44849ef0026d8ba95aa59d86943c41a6"
+        }
+      ]
+    },
+    {
+      "name": "samuelgursky/davinci-resolve-mcp",
+      "display_name": "davinci-resolve-mcp",
+      "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "from": "v5.4.0",
+      "to": "v5.7.4",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T20:54:22Z",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
+      "summary": "Corrects Windows file-name extraction across advanced Resolve tools. Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations.",
+      "changes": [
+        "Corrects Windows file-name extraction across advanced Resolve tools.",
+        "Fixes reference clip lookup and shared path handling for conform, round-trip and provenance operations."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4"
         }
       ]
     },
@@ -52305,6 +53341,27 @@
     },
     {
       "name": "EdvinNilsson/ffmpeg_encoder_plugin",
+      "display_name": "ffmpeg_encoder_plugin",
+      "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
+      "from": "v1.5.0",
+      "to": "v1.5.1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-23T16:59:06Z",
+      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
+      "summary": "Fixes setting the AAC audio profile.",
+      "changes": [
+        "Fixes setting the AAC audio profile."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1"
+        }
+      ]
+    },
+    {
+      "name": "EdvinNilsson/ffmpeg_encoder_plugin",
       "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
       "from": "v1.4.0",
       "to": "v1.5.0",
@@ -52907,6 +53964,27 @@
     },
     {
       "name": "gyroflow/gyroflow-plugins",
+      "display_name": "gyroflow-plugins",
+      "url": "https://github.com/gyroflow/gyroflow-plugins",
+      "from": "v3.0.0",
+      "to": "v3.0.1",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T02:24:26Z",
+      "source": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1",
+      "summary": "The provider published v3.0.1 without detailed release notes.",
+      "changes": [
+        "The provider published v3.0.1 without detailed release notes."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/gyroflow/gyroflow-plugins/releases/tag/v3.0.1"
+        }
+      ]
+    },
+    {
+      "name": "gyroflow/gyroflow-plugins",
       "url": "https://github.com/gyroflow/gyroflow-plugins",
       "from": "v2.1.1",
       "to": "v3.0.0",
@@ -52951,6 +54029,32 @@
         }
       ],
       "display_name": "HushCut"
+    },
+    {
+      "name": "Jumper",
+      "display_name": "Jumper",
+      "url": "https://getjumper.io/",
+      "from": "macOS 3658 (Apple silicon), 3659 (Intel); Windows 1637",
+      "to": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-22",
+      "source": "https://docs.getjumper.io/release-notes/macos",
+      "summary": "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support. The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19.",
+      "changes": [
+        "Speeds up Face Collections and adds a scrubbable Summary Analysis timeline with Watch Folder support.",
+        "The November 22 Mac hotfix recognizes Premiere Pro 2027. Windows build 1637 is dated November 19."
+      ],
+      "changelogs": [
+        {
+          "label": "macOS release notes",
+          "url": "https://docs.getjumper.io/release-notes/macos"
+        },
+        {
+          "label": "Windows release notes",
+          "url": "https://docs.getjumper.io/release-notes/windows"
+        }
+      ]
     },
     {
       "name": "Jumper",
@@ -53093,6 +54197,28 @@
       ],
       "name": "KeibiDrop",
       "url": "https://github.com/KeibiSoft/KeibiDrop"
+    },
+    {
+      "name": "stoatworks-labs/macroblock",
+      "display_name": "macroblock",
+      "url": "https://github.com/stoatworks-labs/macroblock",
+      "from": "v0.1.4",
+      "to": "v0.1.5",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-29T02:37:09Z",
+      "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
+      "summary": "Keeps audio envelope timing consistent when Resolume draws a frame more than once. Reuses GPU buffers and adds sampling-format presets to Resolume.",
+      "changes": [
+        "Keeps audio envelope timing consistent when Resolume draws a frame more than once.",
+        "Reuses GPU buffers and adds sampling-format presets to Resolume."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5"
+        }
+      ]
     },
     {
       "name": "stoatworks-labs/macroblock",
@@ -53663,6 +54789,31 @@
     },
     {
       "name": "postflows/resolve-multicam-angle-colorizer",
+      "display_name": "resolve-multicam-angle-colorizer",
+      "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
+      "from": "e696dc7a5d966374510b26557707a7305a1af453",
+      "to": "cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-26T21:01:33Z",
+      "source": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb",
+      "summary": "Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media.",
+      "changes": [
+        "Script version 1.4 limits clip coloring and angle detection to multicam sources, skipping titles, overlays and other timeline media."
+      ],
+      "changelogs": [
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/postflows/resolve-multicam-angle-colorizer/compare/e696dc7a5d966374510b26557707a7305a1af453...cdefaef547aeaa8987cddd13b5ffc4af5268a7fb"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/postflows/resolve-multicam-angle-colorizer/commit/cdefaef547aeaa8987cddd13b5ffc4af5268a7fb"
+        }
+      ]
+    },
+    {
+      "name": "postflows/resolve-multicam-angle-colorizer",
       "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
       "from": "d3888d671b415b53f0a609eedd693a2398638dbd",
       "to": "e696dc7a5d966374510b26557707a7305a1af453",
@@ -53867,6 +55018,28 @@
         {
           "label": "Full source changelog",
           "url": "https://github.com/DMiradakis/resolver/releases/tag/v0.1.0"
+        }
+      ]
+    },
+    {
+      "name": "shumaiOne/shumai",
+      "display_name": "shumai",
+      "url": "https://github.com/shumaiOne/shumai",
+      "from": "v0.7.0",
+      "to": "v0.7.2",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-27T12:16:16Z",
+      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
+      "summary": "Adds internal and public comments, inline editing and a print view. Adds public share activity and view counts.",
+      "changes": [
+        "Adds internal and public comments, inline editing and a print view.",
+        "Adds public share activity and view counts."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2"
         }
       ]
     },
@@ -54107,6 +55280,27 @@
       ],
       "name": "sub-translator",
       "url": "https://github.com/vkastrup/sub-translator"
+    },
+    {
+      "name": "HooperH/SubFix",
+      "display_name": "SubFix",
+      "url": "https://github.com/HooperH/SubFix",
+      "from": "v3.4.1",
+      "to": "v3.4.4",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-28T03:44:45Z",
+      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
+      "summary": "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles.",
+      "changes": [
+        "Opens the compact interface sooner and speeds up loading and refreshing projects with many subtitles."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4"
+        }
+      ]
     },
     {
       "name": "HooperH/SubFix",
@@ -54566,6 +55760,28 @@
         {
           "label": "Full source changelog",
           "url": "https://vocalslice.com/changelog.html"
+        }
+      ]
+    },
+    {
+      "name": "JaySNL/VSTForResolveLinux",
+      "display_name": "VSTForResolveLinux",
+      "url": "https://github.com/JaySNL/VSTForResolveLinux",
+      "from": "v0.3.1",
+      "to": "v0.3.2",
+      "release": "v1.33",
+      "catalogue_date": "2026-11-30",
+      "upstream_date": "2026-11-24T01:57:46Z",
+      "source": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2",
+      "summary": "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication. Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin.",
+      "changes": [
+        "Reports provider verification on Resolve 21.2 and improves plugin windows and VST3 editor communication.",
+        "Adds lib64 plugin folders and limits how long a project save waits for an unresponsive plugin."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/JaySNL/VSTForResolveLinux/releases/tag/v0.3.2"
         }
       ]
     },

@@ -61,8 +61,12 @@ test('collection import validates fully before returning a merge and never alter
  assert.equal(JSON.stringify(current),snapshot);assert.deepEqual(validateCollection(merged,ids),merged);
 });
 test('private plans and reports are excluded from the public site artifact',()=>{
- const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(d=>d.isDirectory()?walk(dir+'/'+d.name):[dir+'/'+d.name]);
- assert.ok(!walk(fileURLToPath(new URL('../site',import.meta.url))).some(p=>/\.research|audience-report|media-kit|sponsorship-plan|pasted.text/i.test(p)));
+ const site=new URL('../site/',import.meta.url);
+ const walk=(dir,prefix='')=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(entry=>{
+  const relative=prefix+entry.name;
+  return entry.isDirectory()?[relative,...walk(new URL(entry.name+'/',dir),relative+'/')]:[relative];
+ });
+ assert.deepEqual(walk(site).filter(relative=>/\.research|audience-report|media-kit|sponsorship-plan|pasted.text/i.test(relative)),[]);
 });
 
 test('partial OS and build lists do not establish incompatibility; verdicts require citations',()=>{
