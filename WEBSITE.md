@@ -88,6 +88,7 @@ An update run follows this order:
 8. Write `data/latest-update.json`, using an empty `added_urls` array when there are no new resources.
 9. Run `node scripts/rebuild.mjs` and the full serial test suite.
 10. Push the reviewed commit and confirm the Pages deployment.
+11. Verify the live listings for fulfilled submissions, reply to their catalogue issues with the listing links, and close the issues as completed.
 
 Keep research captures and local paths out of the repository and release notes.
 
@@ -112,6 +113,7 @@ For every new item, generate and review descriptive search tags from its title, 
 ### GitHub issues review
 
 - Review [Open Resolve List issues](https://github.com/subtlesayak/open-resolve-list/issues) for new resource submissions and listing corrections. Check open and unresolved submissions, plus issues created, updated or closed since the last review. Verify the original provider link, check for duplicates and review tags before adding a resource. Retain the public issue permalink as discovery evidence when safe to share.
+- After deployment, open each fulfilled submission's public resource page and confirm it matches the submitted item. Reply on the catalogue issue with the direct live listing link, then close the issue as completed after the reply is posted. On a retry, check for an existing reply with the live link before posting again. Keep the issue open while its listing or reply is pending.
 - Review each maintained upstream GitHub issue tracker for reports updated since the last review, including newly closed issues and earlier unresolved leads. For a claimed fix, follow the link to provider release notes, a merged pull request or a commit. Confirm which published version contains the fix before recording it as released. If the change is only verified in source, use the existing **Source update** convention where it qualifies. Keep the original release or source link in the changelog and resource history. Issue closure alone is insufficient evidence of a fix.
 - Record the review window, inaccessible or disabled trackers, unresolved reports and next actions in the local research notes. Retain the issue and provider links for follow-up. Keep raw issue text, logs and personal details out of published materials.
 
