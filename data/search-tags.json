@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy": "Generated from data/resources/*.json. Edit canonical records, then run npm run build.",
-  "reviewed_at": "2026-11-30",
+  "reviewed_at": "2026-12-10",
   "entries": [
     {
       "url": "https://tikastudio.gumroad.com/l/filmtitlepack",
@@ -1013,6 +1013,23 @@
       ]
     },
     {
+      "url": "https://ciaro.pro/davinci-resolve",
+      "name": "Ciaro Pro for DaVinci Resolve",
+      "tags": [
+        "workflow integration",
+        "sequence sync",
+        "storyboard",
+        "media generation",
+        "voiceover",
+        "sound effects"
+      ],
+      "sources": [
+        "https://ciaro.pro/davinci-resolve",
+        "https://ciaro.pro/pricing",
+        "https://github.com/subtlesayak/open-resolve-list/issues/6"
+      ]
+    },
+    {
       "url": "https://github.com/silverqsy/cine-immersive-stabilizer",
       "name": "cine-immersive-stabilizer",
       "tags": [
@@ -1974,7 +1991,7 @@
         "manual"
       ],
       "sources": [
-        "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1726642810000"
+        "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000"
       ]
     },
     {
@@ -2891,7 +2908,10 @@
         "renaming",
         "scripts",
         "stills",
-        "workflow"
+        "workflow",
+        "time tracker",
+        "timesheets",
+        "csv export"
       ],
       "sources": [
         "https://github.com/oliwiergesla/editorscripts"
@@ -4661,6 +4681,66 @@
       ]
     },
     {
+      "url": "https://mononodes.com/dctl-finder/",
+      "name": "MONO DCTL Finder",
+      "tags": [
+        "dctl",
+        "missing lut",
+        "missing plugin",
+        "timeline scan",
+        "lua"
+      ],
+      "sources": [
+        "https://mononodes.com/dctl-finder/",
+        "https://mononodes.com/"
+      ]
+    },
+    {
+      "url": "https://mononodes.com/mono-render-monitor/",
+      "name": "MONO Render Monitor",
+      "tags": [
+        "render queue",
+        "render status",
+        "remote monitor",
+        "lua",
+        "browser"
+      ],
+      "sources": [
+        "https://mononodes.com/mono-render-monitor/",
+        "https://mononodes.com/"
+      ]
+    },
+    {
+      "url": "https://mononodes.com/split-screen/",
+      "name": "MONO Split Screen",
+      "tags": [
+        "split screen",
+        "stacked clips",
+        "layout presets",
+        "motion",
+        "lua"
+      ],
+      "sources": [
+        "https://mononodes.com/split-screen/",
+        "https://mononodes.com/"
+      ]
+    },
+    {
+      "url": "https://mononodes.com/face-off/",
+      "name": "MONONODES Face-Off",
+      "tags": [
+        "skin tone",
+        "face detection",
+        "shot matching",
+        "vectorscope",
+        "false color"
+      ],
+      "sources": [
+        "https://mononodes.com/face-off/",
+        "https://mononodes.com/"
+      ]
+    },
+    {
       "url": "https://mononodes.com/look-lab-print-ofx/",
       "name": "MONONODES LOOK / LAB / PRINT OFX",
       "tags": [
@@ -5882,6 +5962,25 @@
       ],
       "sources": [
         "https://github.com/postflows/resolve-font-fallback"
+      ]
+    },
+    {
+      "url": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "name": "Resolve Free MCP Compatibility Guide",
+      "tags": [
+        "resolve free",
+        "mcp",
+        "lua bridge",
+        "compatibility matrix",
+        "timeline editing",
+        "scripting"
+      ],
+      "sources": [
+        "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+        "https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp",
+        "https://github.com/samuelgursky/davinci-resolve-mcp",
+        "https://www.blackmagicdesign.com/media/release/20260908-03",
+        "https://github.com/subtlesayak/open-resolve-list/issues/5"
       ]
     },
     {
@@ -7681,6 +7780,22 @@
       "sources": [
         "https://player.vimeo.com/video/1224498809?dnt=1",
         "https://www.blackmagicdesign.com/support/"
+      ]
+    },
+    {
+      "url": "https://anukalpwip.com/plugins/cine-lens/",
+      "name": "WIP Cine Lens",
+      "tags": [
+        "cinema lens emulation",
+        "lens flare",
+        "bokeh",
+        "halation",
+        "film grain",
+        "anamorphic",
+        "gpu"
+      ],
+      "sources": [
+        "https://anukalpwip.com/plugins/cine-lens/"
       ]
     },
     {

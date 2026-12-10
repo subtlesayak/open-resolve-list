@@ -21,8 +21,8 @@
     "host application",
     "official"
   ],
-  "description": "Standalone compositing application, version 21.2 release notes linked below. Adds Krokodove tools, OpenPBR and OCIO 2.5/ACES 2.0 workflows. Mac requires Apple Silicon and macOS 15+. Python 2 is no longer supported; compatible license required.",
-  "display_description": "Standalone compositing application, version 21.2 release notes linked below. Adds Krokodove tools, OpenPBR and OCIO 2.5/ACES 2.0 workflows. Mac requires Apple Silicon and macOS 15+. Python 2 is no longer supported; compatible license required.",
+  "description": "Official Fusion Studio 21.2.1 standalone compositing application. Includes expanded scripting reference material and fixes for Text+, OpenPBR materials and multilayer EXR output. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required.",
+  "display_description": "Official Fusion Studio 21.2.1 standalone compositing application. Includes expanded scripting reference material and fixes for Text+, OpenPBR materials and multilayer EXR output. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required.",
   "access": "💰 Licensed software",
   "accessGroup": "paid",
   "platforms": [
@@ -33,20 +33,15 @@
   "platform_notes": "🪟 Windows · 🍎 macOS · 🐧 Linux",
   "display_platforms": "🪟 Windows · 🍎 macOS · 🐧 Linux",
   "display_platform_notes": "",
-  "platform_source": "https://www.blackmagicdesign.com/support/readme/b9f8f52968a645a7afd796524d5afb03",
-  "platform_checked_at": "2026-11-06",
+  "platform_source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+  "platform_checked_at": "2026-12-10",
   "research_snapshot": null,
   "stars": null,
   "last_pushed_at": null,
   "metadata_checked_at": null,
   "requirements": {
     "editions": [],
-    "resolve": [
-      {
-        "min": "21.1",
-        "max": "21.1"
-      }
-    ],
+    "resolve": [],
     "architectures": [],
     "gpu": null,
     "processing": "unknown",
@@ -59,34 +54,34 @@
     "name": "Fusion Studio — official product",
     "url": "https://www.blackmagicdesign.com/products/fusion",
     "kind": "vendor-version",
-    "version": "21.2",
-    "source": "https://www.blackmagicdesign.com/support/readme/b9f8f52968a645a7afd796524d5afb03",
-    "date": "2026-11-05T07:00:10.000Z",
+    "version": "21.2.1",
+    "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+    "date": "2026-12-02",
     "date_kind": "release",
-    "checked_at": "2026-11-06T08:18:50.375Z",
-    "note": "Original source reviewed; catalogue review date is separate from the release date."
+    "checked_at": "2026-12-10T10:06:30.815Z",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
-      "field": "platforms",
-      "level": "documented",
-      "source": "https://www.blackmagicdesign.com/support/readme/7aaa03ea8f2d4a3794d1b9accb2a71d8",
-      "checked_at": "2026-10-08T09:11:00.642Z",
-      "note": "Provider-listed platforms; see limitations and exact builds."
-    },
-    {
       "field": "version",
       "level": "documented",
-      "source": "https://www.blackmagicdesign.com/support/readme/b9f8f52968a645a7afd796524d5afb03",
-      "checked_at": "2026-11-06T08:18:50.375Z",
-      "note": "Recorded version evidence, not installation testing."
+      "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+      "checked_at": "2026-12-10",
+      "note": "Version verified in the provider release notes."
+    },
+    {
+      "field": "platforms",
+      "level": "documented",
+      "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+      "checked_at": "2026-12-10",
+      "note": "Official release notes list Windows, macOS and Linux."
     },
     {
       "field": "requirements",
       "level": "documented",
-      "source": "https://www.blackmagicdesign.com/support/readme/7aaa03ea8f2d4a3794d1b9accb2a71d8",
-      "checked_at": "2026-10-08T09:11:00.642Z",
-      "note": "Current host release; does not establish third-party plugin compatibility."
+      "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+      "checked_at": "2026-12-10",
+      "note": "macOS requires Apple Silicon and macOS 15 or later. Check the official release notes for the requirements on each platform."
     }
   ],
   "unknownFields": [
@@ -97,6 +92,38 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "Fusion Studio — official product",
+      "display_name": "Fusion Studio — official product",
+      "url": "https://www.blackmagicdesign.com/products/fusion",
+      "from": "21.2",
+      "to": "21.2.1",
+      "release": "v1.34",
+      "catalogue_date": "2026-12-10",
+      "upstream_date": "2026-12-02",
+      "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+      "summary": "Fixes Text+ underlines and multithreaded rendering. Restores MultiText color controls in macros.",
+      "changes": [
+        "Fixes Text+ underlines and multithreaded rendering.",
+        "Restores MultiText color controls in macros.",
+        "Fixes black areas with some OpenPBR metal materials.",
+        "Fixes multilayer EXR export with embedded timecode.",
+        "Restores flicker when using Film Look Creator flicker presets.",
+        "Corrects selection of unconnected modifier outputs in the Macro Editor.",
+        "Stops spline visibility checkboxes from changing the current item.",
+        "Adds tool scripting reference documentation in Developer.",
+        "Improves file dialog bookmarks and category handling.",
+        "Adds font metrics to the FontManager scripting API.",
+        "Includes further scripting improvements.",
+        "Includes general performance and stability fixes."
+      ],
+      "changelogs": [
+        {
+          "label": "Official Fusion Studio release notes",
+          "url": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba"
+        }
+      ]
+    },
     {
       "name": "Fusion Studio — official product",
       "url": "https://www.blackmagicdesign.com/products/fusion",

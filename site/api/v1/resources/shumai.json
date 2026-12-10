@@ -58,9 +58,9 @@
       {
         "field": "version",
         "level": "documented",
-        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
-        "checked_at": "2026-11-29T19:53:20.063Z",
-        "note": "Original provider evidence."
+        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -77,18 +77,40 @@
       "name": "shumaiOne/shumai",
       "url": "https://github.com/shumaiOne/shumai",
       "kind": "stable-release",
-      "version": "v0.7.2",
-      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
-      "date": "2026-11-27T12:16:16Z",
-      "checked_at": "2026-11-29T19:53:20.063Z",
+      "version": "v0.7.3",
+      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
+      "date": "2026-12-06T12:18:28Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-27T12:16:16Z",
-    "activityDate": "2026-11-29T04:56:15Z",
-    "stars": 285,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "releaseDate": "2026-12-06T12:18:28Z",
+    "activityDate": "2026-12-10T03:18:02Z",
+    "stars": 298,
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "shumaiOne/shumai",
+        "display_name": "shumai",
+        "url": "https://github.com/shumaiOne/shumai",
+        "from": "v0.7.2",
+        "to": "v0.7.3",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-06T12:18:28Z",
+        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
+        "summary": "Adds timestamped video transcription with automatic language detection or a language picker. Opens projects in new tabs and shows model usage totals in session logs.",
+        "changes": [
+          "Adds timestamped video transcription with automatic language detection or a language picker.",
+          "Opens projects in new tabs and shows model usage totals in session logs."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3"
+          }
+        ]
+      },
       {
         "name": "shumaiOne/shumai",
         "display_name": "shumai",
@@ -307,6 +329,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.33",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"

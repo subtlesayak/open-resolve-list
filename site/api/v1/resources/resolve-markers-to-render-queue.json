@@ -90,8 +90,8 @@
     },
     "releaseDate": null,
     "activityDate": "2026-10-15T17:23:06Z",
-    "stars": 2,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "stars": 3,
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
       {
         "name": "postflows/resolve-markers-to-render-queue",

@@ -28,8 +28,8 @@
     "x265",
     "experimental"
   ],
-  "description": "Experimental local BRAW archive and recompression utility. Rebuilds H.265 archives into usable BRAW while retaining camera metadata. Lossy: retain original footage until rebuilt clips are checked. Supports NVIDIA acceleration on Windows/Linux and VideoToolbox on Apple Silicon. macOS builds are unnotarized beta.",
-  "display_description": "Experimental local BRAW archive and recompression utility. Rebuilds H.265 archives into usable BRAW while retaining camera metadata. Lossy: retain original footage until rebuilt clips are checked. Supports NVIDIA acceleration on Windows/Linux and VideoToolbox on Apple Silicon. macOS builds are unnotarized beta.",
+  "description": "Local BRAW archive and recompression utility. Rebuilds H.265 archives into usable BRAW while retaining camera metadata. Recompression is lossy. Verify rebuilt clips before removing original footage. Supports NVIDIA acceleration on Windows and Linux and VideoToolbox on Apple Silicon.",
+  "display_description": "Local BRAW archive and recompression utility. Rebuilds H.265 archives into usable BRAW while retaining camera metadata. Recompression is lossy. Verify rebuilt clips before removing original footage. Supports NVIDIA acceleration on Windows and Linux and VideoToolbox on Apple Silicon.",
   "access": "Free; MIT application, bundled components retain their own licenses",
   "accessGroup": "free",
   "platforms": [
@@ -40,12 +40,12 @@
   "platform_notes": "Provider documentation reviewed; no catalogue installation testing.",
   "display_platforms": "Windows;Linux;macOS",
   "display_platform_notes": "Provider documentation reviewed; no catalogue installation testing.",
-  "platform_source": "https://github.com/laurentchicoine/braw-pack",
-  "platform_checked_at": "2026-10-26",
+  "platform_source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+  "platform_checked_at": "2026-12-10",
   "research_snapshot": "2026-10-26",
-  "stars": 5,
-  "last_pushed_at": "2026-11-11T01:48:24Z",
-  "metadata_checked_at": "2026-11-29T08:10:35.742Z",
+  "stars": 6,
+  "last_pushed_at": "2026-12-04T18:27:13Z",
+  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -58,27 +58,20 @@
     "pricing": "free",
     "account": "not-required",
     "dependencies": "Bundled FFmpeg; Windows GUI needs WebView2; Linux GUI needs GTK 3 and WebKitGTK 4.1, glibc 2.38+.",
-    "installation": "Portable downloads; macOS 12+ beta builds are not notarized."
+    "installation": "Portable downloads. The provider offers signed and notarized macOS builds for Apple Silicon and Intel."
   },
   "version": {
     "name": "laurentchicoine/braw-pack",
     "url": "https://github.com/laurentchicoine/braw-pack",
     "kind": "stable-release",
-    "version": "v0.5.0",
-    "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v0.5.0",
-    "date": "2026-11-11T01:48:25Z",
+    "version": "v1.0.0",
+    "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+    "date": "2026-12-04T17:33:22Z",
     "date_kind": "release",
-    "checked_at": "2026-11-14T07:53:12.819Z",
-    "note": "Original provider source reviewed."
+    "checked_at": "2026-12-10T10:06:30.815Z",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
-    {
-      "field": "platforms",
-      "level": "documented",
-      "source": "https://github.com/laurentchicoine/braw-pack",
-      "checked_at": "2026-10-26",
-      "note": "Original provider documentation reviewed; limitations are stated in the description."
-    },
     {
       "field": "requirements",
       "level": "documented",
@@ -89,9 +82,23 @@
     {
       "field": "version",
       "level": "documented",
-      "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v0.5.0",
-      "checked_at": "2026-11-14T07:53:12.819Z",
-      "note": "Provider release evidence."
+      "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+      "checked_at": "2026-12-10",
+      "note": "Version verified in the provider release notes."
+    },
+    {
+      "field": "installation",
+      "level": "documented",
+      "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+      "checked_at": "2026-12-10",
+      "note": "The first stable release includes signed and notarized Apple Silicon and Intel builds."
+    },
+    {
+      "field": "platforms",
+      "level": "documented",
+      "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+      "checked_at": "2026-12-10",
+      "note": "Downloads are provided for Windows, Linux, Apple Silicon and Intel Macs."
     }
   ],
   "unknownFields": [
@@ -100,6 +107,29 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "laurentchicoine/braw-pack",
+      "display_name": "braw-pack",
+      "url": "https://github.com/laurentchicoine/braw-pack",
+      "from": "v0.5.0",
+      "to": "v1.0.0",
+      "release": "v1.34",
+      "catalogue_date": "2026-12-10",
+      "upstream_date": "2026-12-04T17:33:22Z",
+      "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+      "summary": "First stable release. Downloads cover Windows, Linux, Apple Silicon and Intel Macs. macOS packages and command-line binaries are signed and notarized. The earlier manual quarantine-removal step is no longer needed.",
+      "changes": [
+        "First stable release. Downloads cover Windows, Linux, Apple Silicon and Intel Macs.",
+        "macOS packages and command-line binaries are signed and notarized. The earlier manual quarantine-removal step is no longer needed.",
+        "The provider verified a full-length 17K archive on an 8 GB NVIDIA card. A full 17K rebuild remains untested."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0"
+        }
+      ]
+    },
     {
       "name": "laurentchicoine/braw-pack",
       "url": "https://github.com/laurentchicoine/braw-pack",

@@ -49,9 +49,9 @@
       {
         "field": "version",
         "level": "documented",
-        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/September-2026-Bundle",
-        "checked_at": "2026-09-15T05:06:04.860Z",
-        "note": "Recorded version evidence, not installation testing."
+        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -67,17 +67,46 @@
       "name": "Senthil360/RenderHub-DCTLs",
       "url": "https://github.com/Senthil360/RenderHub-DCTLs",
       "kind": "stable-release",
-      "version": "September-2026-Bundle",
-      "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/September-2026-Bundle",
-      "date": "2026-08-31T05:02:02Z",
-      "checked_at": "2026-09-15T05:06:04.860Z"
+      "version": "December-2026-Bundle",
+      "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
+      "date": "2026-12-03T09:41:16Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "date_kind": "release",
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-08-31T05:02:02Z",
-    "activityDate": "2026-11-28T12:39:27Z",
+    "releaseDate": "2026-12-03T09:41:16Z",
+    "activityDate": "2026-12-03T09:49:10Z",
     "stars": 27,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
-    "history": [],
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "history": [
+      {
+        "name": "Senthil360/RenderHub-DCTLs",
+        "display_name": "RenderHub-DCTLs",
+        "url": "https://github.com/Senthil360/RenderHub-DCTLs",
+        "from": "September-2026-Bundle",
+        "to": "December-2026-Bundle",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-03T09:41:16Z",
+        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
+        "summary": "Bundles ten DCTLs alongside a starter PowerGrade. Adds a display rendering transform, two hue-shaping tools and a selective color adjustment tool.",
+        "changes": [
+          "Bundles ten DCTLs alongside a starter PowerGrade.",
+          "Adds a display rendering transform, two hue-shaping tools and a selective color adjustment tool."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle"
+          }
+        ]
+      }
+    ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.0",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.0"

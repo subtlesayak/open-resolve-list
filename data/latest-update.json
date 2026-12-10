@@ -1,11 +1,14 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
-  "release": "v1.33",
+  "date": "2026-12-10",
+  "release": "v1.34",
   "added_urls": [
-    "https://layer.ai/integrations/davinci-resolve",
-    "https://github.com/alibahrawy/smoothyapp",
-    "https://github.com/TulunLK/design2fusion",
-    "https://valmera.io/tools/color-grade-video#use-lut"
+    "https://ciaro.pro/davinci-resolve",
+    "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+    "https://anukalpwip.com/plugins/cine-lens/",
+    "https://mononodes.com/dctl-finder/",
+    "https://mononodes.com/split-screen/",
+    "https://mononodes.com/face-off/",
+    "https://mononodes.com/mono-render-monitor/"
   ]
 }

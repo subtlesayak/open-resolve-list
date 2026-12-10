@@ -9,17 +9,17 @@
     {
       "id": "color",
       "label": "Color & film looks",
-      "count": 122
+      "count": 125
     },
     {
       "id": "fusion",
       "label": "Fusion & animation",
-      "count": 132
+      "count": 134
     },
     {
       "id": "workflow",
       "label": "Workflow & automation",
-      "count": 120
+      "count": 123
     },
     {
       "id": "media",
@@ -34,12 +34,12 @@
     {
       "id": "development",
       "label": "Development",
-      "count": 14
+      "count": 15
     },
     {
       "id": "learning",
       "label": "Learning & references",
-      "count": 48
+      "count": 49
     },
     {
       "id": "hardware",

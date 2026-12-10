@@ -64,12 +64,12 @@
     "name": "Resolve Telemetry Overlay",
     "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
     "kind": "vendor-version",
-    "version": "1.1.27 (build 202611191)",
+    "version": "1.1.28 (build 202611281)",
     "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
     "date": null,
     "date_kind": null,
-    "checked_at": "2026-11-21",
-    "note": "Version and build are explicit in provider history and the Windows download page; no publication date is inferred from the build number."
+    "checked_at": "2026-12-10T10:06:30.815Z",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -122,31 +122,48 @@
       "note": "One-time major-version license; seven-day trial. Paid use permits up to ten consecutive days offline between successful checks. Optional OpenWeather usage is separate."
     },
     {
-      "field": "version",
-      "level": "documented",
-      "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
-      "checked_at": "2026-11-21",
-      "note": "Provider history identifies 1.1.27, build 202611191. No date is inferred from the build label."
-    },
-    {
-      "field": "version",
-      "level": "documented",
-      "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/download-windows",
-      "checked_at": "2026-11-21",
-      "note": "Windows download page explicitly lists 1.1.27 and build 202611191 and states that the version/license are shared with macOS."
-    },
-    {
       "field": "requirements",
       "level": "documented",
       "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
       "checked_at": "2026-11-21",
       "note": "Builds editable activity-data gauges in Resolve from FIT files, including pace, speed, heart rate, power and route. Supports local FIT import on Apple Silicon macOS and Windows x64. Paid one-time major-version license with a seven-day trial. Activation and periodic license checks need internet; optional weather sends activity location/time to OpenWeather and may incur separate charges."
+    },
+    {
+      "field": "version",
+      "level": "documented",
+      "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
+      "checked_at": "2026-12-10",
+      "note": "Version verified in the provider release notes."
     }
   ],
   "unknownFields": [],
   "recommended": false,
   "recommendation": null,
-  "history": [],
+  "history": [
+    {
+      "name": "Resolve Telemetry Overlay",
+      "display_name": "Resolve Telemetry Overlay",
+      "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
+      "from": "1.1.27 (build 202611191)",
+      "to": "1.1.28 (build 202611281)",
+      "release": "v1.34",
+      "catalogue_date": "2026-12-10",
+      "upstream_date": null,
+      "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
+      "summary": "Stops weather requests when disabled, including after reopening a project or refreshing. Corrects several FIT metrics and routes crossing the international date line.",
+      "changes": [
+        "Stops weather requests when disabled, including after reopening a project or refreshing.",
+        "Corrects several FIT metrics and routes crossing the international date line.",
+        "Fixes overlay alignment with non-square pixels."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en"
+        }
+      ]
+    }
+  ],
   "search_sources": [
     "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
     "https://github.com/subtlesayak/open-resolve-list/issues/3",

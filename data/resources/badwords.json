@@ -37,9 +37,9 @@
   "platform_source": "https://github.com/veritus-git/BadWords#readme",
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
-  "stars": 45,
-  "last_pushed_at": "2026-11-29T06:30:42Z",
-  "metadata_checked_at": "2026-11-29T08:10:35.742Z",
+  "stars": 50,
+  "last_pushed_at": "2026-12-09T21:44:19Z",
+  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -55,12 +55,12 @@
     "name": "veritus-git/BadWords",
     "url": "https://github.com/veritus-git/BadWords",
     "kind": "stable-release",
-    "version": "4.1.2",
-    "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
-    "date": "2026-11-26T20:45:09Z",
-    "checked_at": "2026-11-29T19:53:20.063Z",
+    "version": "4.2.3",
+    "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
+    "date": "2026-12-09T20:58:14Z",
+    "checked_at": "2026-12-10T10:06:30.815Z",
     "date_kind": "release",
-    "note": "Original provider source reviewed."
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -80,9 +80,9 @@
     {
       "field": "version",
       "level": "documented",
-      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider evidence."
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
+      "checked_at": "2026-12-10",
+      "note": "Version verified in the provider release notes."
     }
   ],
   "unknownFields": [
@@ -93,6 +93,41 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "veritus-git/BadWords",
+      "display_name": "BadWords",
+      "url": "https://github.com/veritus-git/BadWords",
+      "from": "4.1.2",
+      "to": "4.2.3",
+      "release": "v1.34",
+      "catalogue_date": "2026-12-10",
+      "upstream_date": "2026-12-09T20:58:14Z",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
+      "summary": "Version 4.2.1 fixes Resolve connection failures reported in issue #21. Version 4.2.2 fixes final assembly when BadWords uses its fallback Python bridge.",
+      "changes": [
+        "Version 4.2.1 fixes Resolve connection failures reported in issue #21.",
+        "Version 4.2.2 fixes final assembly when BadWords uses its fallback Python bridge.",
+        "Version 4.2.3 starts proxy generation for a single local video and shows a clear error if Resolve cancels or fails an audio render."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3"
+        },
+        {
+          "label": "Connection fix in 4.2.1",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.2.1"
+        },
+        {
+          "label": "Fallback bridge fix in 4.2.2",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.2.2"
+        },
+        {
+          "label": "Upstream issue #21",
+          "url": "https://github.com/veritus-git/BadWords/issues/21"
+        }
+      ]
+    },
     {
       "name": "veritus-git/BadWords",
       "display_name": "BadWords",

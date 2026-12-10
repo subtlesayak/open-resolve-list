@@ -215,12 +215,12 @@
       "name": "WyattBlue/auto-editor",
       "url": "https://github.com/WyattBlue/auto-editor",
       "kind": "stable-release",
-      "version": "31.11.0",
-      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
-      "date": "2026-11-28T20:31:47Z",
-      "checked_at": "2026-11-29T19:53:20.063Z",
+      "version": "31.12.0",
+      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
+      "date": "2026-12-07T22:28:45Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "neezr/Auto-Rename-for-DaVinci-Resolve",
@@ -282,12 +282,12 @@
       "name": "psygreg/autoresolvedeb",
       "url": "https://github.com/psygreg/autoresolvedeb",
       "kind": "commit",
-      "version": "a914f425e800862f3f1fbee4ba0f840a57f5be57",
-      "source": "https://github.com/psygreg/autoresolvedeb/commit/a914f425e800862f3f1fbee4ba0f840a57f5be57",
-      "date": "2026-11-23T01:44:01Z",
-      "checked_at": "2026-11-23",
+      "version": "0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+      "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+      "date": "2026-12-06T16:04:31Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed the original provider source comparison."
+      "note": "Verified source revision."
     },
     {
       "name": "ikm-san/autotitles-community",
@@ -335,12 +335,12 @@
       "name": "veritus-git/BadWords",
       "url": "https://github.com/veritus-git/BadWords",
       "kind": "stable-release",
-      "version": "4.1.2",
-      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
-      "date": "2026-11-26T20:45:09Z",
-      "checked_at": "2026-11-29T19:53:20.063Z",
+      "version": "4.2.3",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
+      "date": "2026-12-09T20:58:14Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "ciqueira/BaldavengerOFX",
@@ -555,12 +555,12 @@
       "name": "laurentchicoine/braw-pack",
       "url": "https://github.com/laurentchicoine/braw-pack",
       "kind": "stable-release",
-      "version": "v0.5.0",
-      "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v0.5.0",
-      "date": "2026-11-11T01:48:25Z",
+      "version": "v1.0.0",
+      "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+      "date": "2026-12-04T17:33:22Z",
       "date_kind": "release",
-      "checked_at": "2026-11-14T07:53:12.819Z",
-      "note": "Original provider source reviewed."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "Breathe In 35mm PowerGrades",
@@ -708,6 +708,17 @@
       "date": "2026-09-11",
       "date_kind": "Reactor manifest date",
       "checked_at": "2026-09-15"
+    },
+    {
+      "name": "Ciaro Pro for DaVinci Resolve",
+      "url": "https://ciaro.pro/davinci-resolve",
+      "kind": "unverified",
+      "version": null,
+      "source": "https://ciaro.pro/davinci-resolve",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-12-10",
+      "note": "Original provider documentation reviewed."
     },
     {
       "name": "silverqsy/cine-immersive-stabilizer",
@@ -884,11 +895,12 @@
       "name": "stoatworks-labs/compander",
       "url": "https://github.com/stoatworks-labs/compander",
       "kind": "stable-release",
-      "version": "v0.1.4",
-      "source": "https://github.com/stoatworks-labs/compander/releases/tag/v0.1.4",
-      "date": "2026-10-04T03:39:49Z",
-      "checked_at": "2026-10-08T09:11:00.642Z",
-      "date_kind": "release"
+      "version": "v0.1.5",
+      "source": "https://github.com/stoatworks-labs/compander/releases/tag/v0.1.5",
+      "date": "2026-11-29T17:53:58Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "date_kind": "release",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "FoxDanger/Control-Booster-OpenSourceCode",
@@ -945,12 +957,12 @@
       "name": "CrossFlow",
       "url": "https://nablast.com/",
       "kind": "vendor-version",
-      "version": "1.2.1",
-      "source": "https://nablast.com/release-notes/#v1-2-1",
-      "date": "2026-11-19",
+      "version": "1.2.2",
+      "source": "https://nablast.com/release-notes/#v1-2-2",
+      "date": "2026-12-01",
       "date_kind": "release",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider source reviewed."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "CutDetect",
@@ -1214,12 +1226,12 @@
       "name": "Distortions81/DaVinci-Resolve-Container",
       "url": "https://github.com/Distortions81/DaVinci-Resolve-Container",
       "kind": "commit",
-      "version": "f080b08ac1fd6f6d54b43c697a0383227c5de586",
-      "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/f080b08ac1fd6f6d54b43c697a0383227c5de586",
-      "date": "2026-11-05T15:05:20Z",
-      "checked_at": "2026-11-21",
+      "version": "7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+      "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+      "date": "2026-12-03T20:30:34Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed source revision, not a published software release."
+      "note": "Verified source revision."
     },
     {
       "name": "KaurHendrikson/DaVinci-Resolve-DCTLs",
@@ -1301,12 +1313,12 @@
       "name": "samuelgursky/davinci-resolve-mcp",
       "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
       "kind": "stable-release",
-      "version": "v5.7.4",
-      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
-      "date": "2026-11-28T20:54:22Z",
-      "checked_at": "2026-11-29T19:53:20.063Z",
+      "version": "v5.14.38",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.38",
+      "date": "2026-12-10T02:10:01Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "DaVinci Resolve Micro Color Panel Manual",
@@ -1334,12 +1346,12 @@
       "name": "DaVinci Resolve — official downloads",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",
       "kind": "vendor-version",
-      "version": "21.2",
-      "source": "https://www.blackmagicdesign.com/support/readme/801a108506a54a908ffcd497f13b60de",
-      "date": "2026-11-05T07:00:11.000Z",
+      "version": "21.2.1",
+      "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+      "date": "2026-12-02",
       "date_kind": "release",
-      "checked_at": "2026-11-06T08:18:50.375Z",
-      "note": "Original source reviewed; catalogue review date is separate from the release date."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "DaVinci Resolve Online Seminars",
@@ -1366,10 +1378,10 @@
       "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf",
       "kind": "not-applicable",
       "version": null,
-      "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1726642810000",
+      "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000",
       "date": null,
       "date_kind": null,
-      "checked_at": "2026-09-08",
+      "checked_at": "2026-12-10",
       "note": "Reference with no numbered edition established from the support listing. The listing date is not a software release date."
     },
     {
@@ -1396,10 +1408,12 @@
       "name": "tetsutaroh0/DaVinci-Resolve-TextPlus-Style-Gallery",
       "url": "https://github.com/tetsutaroh0/DaVinci-Resolve-TextPlus-Style-Gallery",
       "kind": "stable-release",
-      "version": "v1.1.0",
-      "source": "https://github.com/tetsutaroh0/DaVinci-Resolve-TextPlus-Style-Gallery/releases/tag/v1.1.0",
-      "date": "2026-09-13T07:04:23Z",
-      "checked_at": "2026-09-15T11:10:28.438Z"
+      "version": "v1.3.3",
+      "source": "https://github.com/tetsutaroh0/DaVinci-Resolve-TextPlus-Style-Gallery/releases/tag/v1.3.3",
+      "date": "2026-12-01T06:45:31Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "date_kind": "release",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "bryanrandell/DaVinci-Resolve-Timeline-Utility",
@@ -1992,10 +2006,12 @@
       "name": "oliwiergesla/editorscripts",
       "url": "https://github.com/oliwiergesla/editorscripts",
       "kind": "stable-release",
-      "version": "v1.1.1",
-      "source": "https://github.com/oliwiergesla/editorscripts/releases/tag/v1.1.1",
-      "date": "2026-08-06T23:33:40Z",
-      "checked_at": "2026-09-15T05:06:04.860Z"
+      "version": "v1.2.0",
+      "source": "https://github.com/oliwiergesla/editorscripts/releases/tag/v1.2.0",
+      "date": "2026-11-30T07:19:30Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "date_kind": "release",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "EditReady",
@@ -2170,12 +2186,12 @@
       "name": "fcp2aaf",
       "url": "https://fcp2aaf.com/",
       "kind": "vendor-version",
-      "version": "26.11.03",
+      "version": "26.12.01",
       "source": "https://fcp2aaf.com/changelog/",
-      "date": "2026-11-18",
+      "date": "2026-12-01",
       "date_kind": "release",
-      "checked_at": "2026-11-21",
-      "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "yioannides/fedora-resolve",
@@ -2312,11 +2328,12 @@
       "name": "stoatworks-labs/flenser",
       "url": "https://github.com/stoatworks-labs/flenser",
       "kind": "stable-release",
-      "version": "v0.1.6",
-      "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.6",
-      "date": "2026-10-04T03:57:18Z",
-      "checked_at": "2026-10-08T09:11:00.642Z",
-      "date_kind": "release"
+      "version": "v0.1.7",
+      "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.7",
+      "date": "2026-11-29T17:40:10Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "date_kind": "release",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "Flow Character Rigger",
@@ -2369,12 +2386,12 @@
       "name": "DhaliwalX/fotufilm-engine",
       "url": "https://github.com/DhaliwalX/fotufilm-engine",
       "kind": "stable-release",
-      "version": "v1.17",
-      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.17",
-      "date": "2026-11-16T00:07:15Z",
-      "checked_at": "2026-11-21",
+      "version": "v1.19",
+      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
+      "date": "2026-12-09T23:48:41Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider release notes reviewed; not independently installation-tested."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "framechart",
@@ -2551,12 +2568,12 @@
       "name": "Fusion Studio — official product",
       "url": "https://www.blackmagicdesign.com/products/fusion",
       "kind": "vendor-version",
-      "version": "21.2",
-      "source": "https://www.blackmagicdesign.com/support/readme/b9f8f52968a645a7afd796524d5afb03",
-      "date": "2026-11-05T07:00:10.000Z",
+      "version": "21.2.1",
+      "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+      "date": "2026-12-02",
       "date_kind": "release",
-      "checked_at": "2026-11-06T08:18:50.375Z",
-      "note": "Original source reviewed; catalogue review date is separate from the release date."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "fabiof17/Fusion-tools",
@@ -2800,12 +2817,12 @@
       "name": "Jumper",
       "url": "https://getjumper.io/",
       "kind": "vendor-version",
-      "version": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
-      "source": "https://docs.getjumper.io/release-notes/macos",
-      "date": "2026-11-22",
+      "version": "macOS 3749 (Apple silicon), 3750 (Intel), Windows 1638",
+      "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
+      "date": "2026-12-08",
       "date_kind": "release",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider source reviewed."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "Just Highlighter Plus",
@@ -2951,12 +2968,12 @@
       "name": "LogSortie",
       "url": "https://logsortie.com/",
       "kind": "vendor-version",
-      "version": "1.1.1",
+      "version": "2.1",
       "source": "https://logsortie.com/changelog/",
       "date": null,
       "date_kind": null,
-      "checked_at": "2026-11-21",
-      "note": "Provider gives November 2026 without an exact release day."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "debuxxed/lowcat",
@@ -3209,6 +3226,50 @@
       "checked_at": "2026-09-06T12:10:35.052Z"
     },
     {
+      "name": "MONO DCTL Finder",
+      "url": "https://mononodes.com/dctl-finder/",
+      "kind": "unverified",
+      "version": null,
+      "source": "https://mononodes.com/dctl-finder/",
+      "date": "2026-12-01",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Provider release date verified. The product page gives no version number."
+    },
+    {
+      "name": "MONO Render Monitor",
+      "url": "https://mononodes.com/mono-render-monitor/",
+      "kind": "vendor-version",
+      "version": "1.0",
+      "source": "https://mononodes.com/mono-render-monitor/",
+      "date": "2026-10-03",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Version label verified on the product page. Release date from the provider announcement."
+    },
+    {
+      "name": "MONO Split Screen",
+      "url": "https://mononodes.com/split-screen/",
+      "kind": "unverified",
+      "version": null,
+      "source": "https://mononodes.com/split-screen/",
+      "date": "2026-12-08",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Provider release date verified. The product page gives no version number."
+    },
+    {
+      "name": "MONONODES Face-Off",
+      "url": "https://mononodes.com/face-off/",
+      "kind": "vendor-version",
+      "version": "1.0 (demo label)",
+      "source": "https://mononodes.com/face-off/",
+      "date": "2026-11-02",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Version label verified on the product page. Release date from the provider announcement."
+    },
+    {
       "name": "MONONODES LOOK / LAB / PRINT OFX",
       "url": "https://mononodes.com/look-lab-print-ofx/",
       "kind": "vendor-version",
@@ -3362,12 +3423,12 @@
       "name": "nikita-petrovich/np-public-dctl",
       "url": "https://github.com/nikita-petrovich/np-public-dctl",
       "kind": "commit",
-      "version": "8941f3bab4af8f45bc5a7907eac747a01899e35d",
-      "source": "https://github.com/nikita-petrovich/np-public-dctl/commit/8941f3bab4af8f45bc5a7907eac747a01899e35d",
-      "date": "2026-11-16T18:35:17Z",
-      "checked_at": "2026-11-21",
+      "version": "6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+      "source": "https://github.com/nikita-petrovich/np-public-dctl/commit/6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+      "date": "2026-12-03T13:17:06Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed source revision, not a published software release."
+      "note": "Verified source revision."
     },
     {
       "name": "ntsc-rs/ntsc-rs",
@@ -3450,12 +3511,12 @@
       "name": "OSideMedia/oside-resolve-mcp",
       "url": "https://github.com/OSideMedia/oside-resolve-mcp",
       "kind": "stable-release",
-      "version": "v0.8.3",
-      "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.8.3",
-      "date": "2026-11-01T04:34:32Z",
-      "checked_at": "2026-11-06T08:18:50.375Z",
+      "version": "v0.10.0",
+      "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.10.0",
+      "date": "2026-12-06T15:32:43Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original source reviewed; catalogue review date is separate from the release date."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "Outline plugin",
@@ -3704,12 +3765,12 @@
       "name": "WheheoHu/pybmd",
       "url": "https://github.com/WheheoHu/pybmd",
       "kind": "stable-release",
-      "version": "v2026.5.0",
-      "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.5.0",
-      "date": "2026-11-08T07:47:00Z",
-      "checked_at": "2026-11-14T07:53:12.819Z",
+      "version": "v2026.6.0",
+      "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
+      "date": "2026-12-10T06:57:59Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "pedrolabonia/pydavinci",
@@ -3871,10 +3932,12 @@
       "name": "Senthil360/RenderHub-DCTLs",
       "url": "https://github.com/Senthil360/RenderHub-DCTLs",
       "kind": "stable-release",
-      "version": "September-2026-Bundle",
-      "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/September-2026-Bundle",
-      "date": "2026-08-31T05:02:02Z",
-      "checked_at": "2026-09-15T05:06:04.860Z"
+      "version": "December-2026-Bundle",
+      "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
+      "date": "2026-12-03T09:41:16Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "date_kind": "release",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "hexitnz/resolve-linux-aac-full",
@@ -4049,6 +4112,17 @@
       "checked_at": "2026-09-15T05:06:04.860Z"
     },
     {
+      "name": "Resolve Free MCP Compatibility Guide",
+      "url": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "kind": "not-applicable",
+      "version": null,
+      "source": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-12-10",
+      "note": "Original provider documentation reviewed."
+    },
+    {
       "name": "OlliV/resolve-hui-tc-updater",
       "url": "https://github.com/OlliV/resolve-hui-tc-updater",
       "kind": "commit",
@@ -4161,23 +4235,23 @@
       "name": "thatcherfreeman/resolve-scripts",
       "url": "https://github.com/thatcherfreeman/resolve-scripts",
       "kind": "commit",
-      "version": "b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee",
-      "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee",
-      "date": "2026-11-08T15:56:16Z",
-      "checked_at": "2026-11-21",
+      "version": "e3b532291c410bfe495ced71a6b195b0fab58ccd",
+      "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/e3b532291c410bfe495ced71a6b195b0fab58ccd",
+      "date": "2026-12-03T04:00:24Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed source revision, not a published software release."
+      "note": "Verified source revision."
     },
     {
       "name": "Resolve Telemetry Overlay",
       "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
       "kind": "vendor-version",
-      "version": "1.1.27 (build 202611191)",
+      "version": "1.1.28 (build 202611281)",
       "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
       "date": null,
       "date_kind": null,
-      "checked_at": "2026-11-21",
-      "note": "Version and build are explicit in provider history and the Windows download page; no publication date is inferred from the build number."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "postflows/resolve-text-index",
@@ -4416,12 +4490,12 @@
       "name": "shumaiOne/shumai",
       "url": "https://github.com/shumaiOne/shumai",
       "kind": "stable-release",
-      "version": "v0.7.2",
-      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
-      "date": "2026-11-27T12:16:16Z",
-      "checked_at": "2026-11-29T19:53:20.063Z",
+      "version": "v0.7.3",
+      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
+      "date": "2026-12-06T12:18:28Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "Shutter Encoder",
@@ -4466,12 +4540,12 @@
       "name": "alibahrawy/smoothyapp",
       "url": "https://github.com/alibahrawy/smoothyapp",
       "kind": "stable-release",
-      "version": "v3.6.0",
-      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
-      "date": "2026-11-24T23:08:24Z",
+      "version": "v3.7.0",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
+      "date": "2026-12-07T14:22:55Z",
       "date_kind": "release",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider documentation reviewed."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "cutbypham/snap-captions",
@@ -4618,12 +4692,12 @@
       "name": "HooperH/SubFix",
       "url": "https://github.com/HooperH/SubFix",
       "kind": "stable-release",
-      "version": "v3.4.4",
-      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
-      "date": "2026-11-28T03:44:45Z",
-      "checked_at": "2026-11-29T19:53:20.063Z",
+      "version": "v3.5.0",
+      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.0",
+      "date": "2026-12-03T06:14:12Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "BambooYC123/SubtitleYC",
@@ -4969,10 +5043,12 @@
       "name": "stoatworks-labs/tilter",
       "url": "https://github.com/stoatworks-labs/tilter",
       "kind": "stable-release",
-      "version": "v0.1.6",
-      "source": "https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.6",
-      "date": "2026-09-20T19:43:07Z",
-      "checked_at": "2026-09-26T00:00:00Z"
+      "version": "v0.1.7",
+      "source": "https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.7",
+      "date": "2026-12-04T05:06:02Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "date_kind": "release",
+      "note": "Original provider evidence reviewed."
     },
     {
       "name": "Timeless",
@@ -5294,6 +5370,17 @@
       "date_kind": null,
       "checked_at": "2026-09-08",
       "note": "Video subject version, not an installer release."
+    },
+    {
+      "name": "WIP Cine Lens",
+      "url": "https://anukalpwip.com/plugins/cine-lens/",
+      "kind": "vendor-version",
+      "version": "1.0.1",
+      "source": "https://anukalpwip.com/plugins/cine-lens/",
+      "date": "2026-12-10",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Original provider documentation reviewed."
     },
     {
       "name": "WippTemplates EditorCollection",

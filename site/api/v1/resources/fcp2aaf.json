@@ -66,25 +66,18 @@
         "note": "Original provider release notes for 26.9.17."
       },
       {
-        "field": "version",
-        "level": "documented",
-        "source": "https://fcp2aaf.com/changelog/",
-        "checked_at": "2026-11-14T07:53:12.819Z",
-        "note": "Provider release evidence."
-      },
-      {
-        "field": "version",
-        "level": "documented",
-        "source": "https://fcp2aaf.com/changelog/",
-        "checked_at": "2026-11-21",
-        "note": "Explicit provider version; no date is inferred when absent."
-      },
-      {
         "field": "architecture",
         "level": "documented",
         "source": "https://fcp2aaf.com/changelog/",
         "checked_at": "2026-11-29T19:53:20.063Z",
         "note": "Provider published an Intel build of 26.11.03 on November 22, 2026."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://fcp2aaf.com/changelog/",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -98,18 +91,39 @@
       "name": "fcp2aaf",
       "url": "https://fcp2aaf.com/",
       "kind": "vendor-version",
-      "version": "26.11.03",
+      "version": "26.12.01",
       "source": "https://fcp2aaf.com/changelog/",
-      "date": "2026-11-18",
+      "date": "2026-12-01",
       "date_kind": "release",
-      "checked_at": "2026-11-21",
-      "note": "Original provider source reviewed. An exact publication date is recorded only when explicit."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-18",
+    "releaseDate": "2026-12-01",
     "activityDate": null,
     "stars": null,
     "metadataChecked": null,
     "history": [
+      {
+        "name": "fcp2aaf",
+        "display_name": "fcp2aaf",
+        "url": "https://fcp2aaf.com/",
+        "from": "26.11.03",
+        "to": "26.12.01",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-01",
+        "source": "https://fcp2aaf.com/changelog/",
+        "summary": "Exports the existing marker list directly as CSV or MIDI without running the AAF conversion again.",
+        "changes": [
+          "Exports the existing marker list directly as CSV or MIDI without running the AAF conversion again."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://fcp2aaf.com/changelog/"
+          }
+        ]
+      },
       {
         "name": "fcp2aaf",
         "url": "https://fcp2aaf.com/",
@@ -238,6 +252,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.33",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"

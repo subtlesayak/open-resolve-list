@@ -642,6 +642,15 @@
       "kind": "reactor-package"
     },
     {
+      "id": "ciaro-pro",
+      "name": "Ciaro Pro for DaVinci Resolve",
+      "creator": "TaleTech Studios AG",
+      "url": "https://ciaro.pro/davinci-resolve",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "workflow-app"
+    },
+    {
       "id": "cine-immersive-stabilizer",
       "name": "cine-immersive-stabilizer",
       "creator": "silverqsy",
@@ -2928,6 +2937,42 @@
       "kind": "template"
     },
     {
+      "id": "mono-dctl-finder",
+      "name": "MONO DCTL Finder",
+      "creator": "MONONODES",
+      "url": "https://mononodes.com/dctl-finder/",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "resolve-script"
+    },
+    {
+      "id": "mono-render-monitor",
+      "name": "MONO Render Monitor",
+      "creator": "MONONODES",
+      "url": "https://mononodes.com/mono-render-monitor/",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "resolve-script"
+    },
+    {
+      "id": "mono-split-screen",
+      "name": "MONO Split Screen",
+      "creator": "MONONODES",
+      "url": "https://mononodes.com/split-screen/",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "resolve-script"
+    },
+    {
+      "id": "mononodes-face-off",
+      "name": "MONONODES Face-Off",
+      "creator": "MONONODES",
+      "url": "https://mononodes.com/face-off/",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "ofx"
+    },
+    {
       "id": "mononodes-look-lab-print-ofx",
       "name": "MONONODES LOOK / LAB / PRINT OFX",
       "creator": "MONONODES",
@@ -3700,6 +3745,15 @@
       "origin": "github",
       "category": "Productivity scripts, workflow bridges, and integrations",
       "kind": "workflow-app"
+    },
+    {
+      "id": "resolve-free-mcp-compatibility-guide",
+      "name": "Resolve Free MCP Compatibility Guide",
+      "creator": "Orkas",
+      "url": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "reference"
     },
     {
       "id": "resolve-hui-tc-updater",
@@ -4834,6 +4888,15 @@
       "origin": "external",
       "category": "Official Blackmagic Design resources",
       "kind": "reference"
+    },
+    {
+      "id": "wip-cine-lens",
+      "name": "WIP Cine Lens",
+      "creator": "anukalp.wip",
+      "url": "https://anukalpwip.com/plugins/cine-lens/",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "fuse"
     },
     {
       "id": "wipptemplates-editorcollection",

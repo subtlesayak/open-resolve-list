@@ -59,9 +59,9 @@
       {
         "field": "version",
         "level": "documented",
-        "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
-        "checked_at": "2026-11-29T19:53:20.063Z",
-        "note": "Provider version evidence."
+        "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -74,19 +74,46 @@
       "name": "alibahrawy/smoothyapp",
       "url": "https://github.com/alibahrawy/smoothyapp",
       "kind": "stable-release",
-      "version": "v3.6.0",
-      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
-      "date": "2026-11-24T23:08:24Z",
+      "version": "v3.7.0",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
+      "date": "2026-12-07T14:22:55Z",
       "date_kind": "release",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider documentation reviewed."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-24T23:08:24Z",
-    "activityDate": "2026-11-28T21:54:53Z",
+    "releaseDate": "2026-12-07T14:22:55Z",
+    "activityDate": "2026-12-07T14:22:54Z",
     "stars": 0,
-    "metadataChecked": "2026-11-29T19:53:20.063Z",
-    "history": [],
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "history": [
+      {
+        "name": "alibahrawy/smoothyapp",
+        "display_name": "smoothyapp",
+        "url": "https://github.com/alibahrawy/smoothyapp",
+        "from": "v3.6.0",
+        "to": "v3.7.0",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-07T14:22:55Z",
+        "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
+        "summary": "Fixes compressor gain in voice polishing and trims unused binaries from installers. Adds direct timeline editing in Premiere Pro. That workflow applies to Premiere.",
+        "changes": [
+          "Fixes compressor gain in voice polishing and trims unused binaries from installers.",
+          "Adds direct timeline editing in Premiere Pro. That workflow applies to Premiere."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0"
+          }
+        ]
+      }
+    ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.33",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"

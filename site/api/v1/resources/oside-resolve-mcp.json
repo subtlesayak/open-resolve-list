@@ -57,18 +57,18 @@
         "note": "Provider-listed platforms; see limitations and exact builds."
       },
       {
-        "field": "version",
-        "level": "documented",
-        "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.8.3",
-        "checked_at": "2026-11-06T08:18:50.375Z",
-        "note": "Recorded version evidence, not installation testing."
-      },
-      {
         "field": "requirements",
         "level": "documented",
         "source": "https://github.com/OSideMedia/oside-resolve-mcp#readme",
         "checked_at": "2026-09-15",
         "note": "MCP workflow that builds Resolve projects from JSON manifests and a user-supplied DRP template: bins, ordered timelines, markers, narration and CDL look data. Requires Resolve Studio; provider documents Studio 21.1 checks on macOS. Includes read-back acceptance checks, with no service account required for the local server."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.10.0",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -81,18 +81,41 @@
       "name": "OSideMedia/oside-resolve-mcp",
       "url": "https://github.com/OSideMedia/oside-resolve-mcp",
       "kind": "stable-release",
-      "version": "v0.8.3",
-      "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.8.3",
-      "date": "2026-11-01T04:34:32Z",
-      "checked_at": "2026-11-06T08:18:50.375Z",
+      "version": "v0.10.0",
+      "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.10.0",
+      "date": "2026-12-06T15:32:43Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original source reviewed; catalogue review date is separate from the release date."
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-01T04:34:32Z",
-    "activityDate": "2026-11-09T23:10:50Z",
+    "releaseDate": "2026-12-06T15:32:43Z",
+    "activityDate": "2026-12-06T15:32:42Z",
     "stars": 2,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "OSideMedia/oside-resolve-mcp",
+        "display_name": "oside-resolve-mcp",
+        "url": "https://github.com/OSideMedia/oside-resolve-mcp",
+        "from": "v0.8.3",
+        "to": "v0.10.0",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-06T15:32:43Z",
+        "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.10.0",
+        "summary": "Imports selected shot portions and provisional footage with the newer interchange formats. Reuses a single imported file across distinct timeline shots while respecting each shot’s trim and audio.",
+        "changes": [
+          "Imports selected shot portions and provisional footage with the newer interchange formats.",
+          "Reuses a single imported file across distinct timeline shots while respecting each shot’s trim and audio.",
+          "The provider reports incomplete validation for some 200 fps source trims and audio."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.10.0"
+          }
+        ]
+      },
       {
         "name": "OSideMedia/oside-resolve-mcp",
         "url": "https://github.com/OSideMedia/oside-resolve-mcp",
@@ -115,6 +138,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.29",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.29"

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "mono-dctl-finder",
+  "name": "MONO DCTL Finder",
+  "creator": "MONONODES",
+  "urls": {
+    "canonical": "https://mononodes.com/dctl-finder/",
+    "previous": []
+  },
+  "origin": "external",
+  "official": false,
+  "reference": false,
+  "category": "Community discoveries",
+  "kind": "resolve-script",
+  "tasks": [
+    "color",
+    "workflow"
+  ],
+  "tags": [
+    "dctl",
+    "missing lut",
+    "missing plugin",
+    "timeline scan",
+    "lua"
+  ],
+  "description": "Color-page Lua script that finds missing DCTLs, LUTs and OFX effects, identifies the clips and nodes that use them, and exports a text report.",
+  "display_description": "Color-page Lua script that finds missing DCTLs, LUTs and OFX effects, identifies the clips and nodes that use them, and exports a text report.",
+  "access": "Paid one-time purchase",
+  "accessGroup": "paid",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "platform_notes": "Provider reports testing on Resolve Studio 21.1.",
+  "display_platforms": "Windows, macOS",
+  "display_platform_notes": "Provider reports testing on Resolve Studio 21.1.",
+  "platform_source": "https://mononodes.com/dctl-finder/",
+  "platform_checked_at": "2026-12-10",
+  "research_snapshot": null,
+  "stars": null,
+  "last_pushed_at": null,
+  "metadata_checked_at": null,
+  "requirements": {
+    "editions": [
+      "Studio"
+    ],
+    "resolve": [
+      {
+        "min": "21.1",
+        "max": "21.1",
+        "edition": "Studio"
+      }
+    ],
+    "architectures": [],
+    "gpu": null,
+    "processing": "local",
+    "pricing": "one-time",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": "Run the included Lua installer, then open DCTL Finder from Workspace → Scripts → Color."
+  },
+  "version": {
+    "name": "MONO DCTL Finder",
+    "url": "https://mononodes.com/dctl-finder/",
+    "kind": "unverified",
+    "version": null,
+    "source": "https://mononodes.com/dctl-finder/",
+    "date": "2026-12-01",
+    "date_kind": "release",
+    "checked_at": "2026-12-10",
+    "note": "Provider release date verified. The product page gives no version number."
+  },
+  "evidence": [
+    {
+      "field": "requirements",
+      "level": "documented",
+      "source": "https://mononodes.com/dctl-finder/",
+      "checked_at": "2026-12-10",
+      "note": "Provider reports testing on Resolve Studio 21.1."
+    },
+    {
+      "field": "platforms",
+      "level": "documented",
+      "source": "https://mononodes.com/dctl-finder/",
+      "checked_at": "2026-12-10",
+      "note": "The provider lists Windows and macOS."
+    },
+    {
+      "field": "version",
+      "level": "documented",
+      "source": "https://mononodes.com/",
+      "checked_at": "2026-12-10",
+      "note": "Provider announcement confirms the release date."
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://mononodes.com/dctl-finder/",
+    "https://mononodes.com/"
+  ],
+  "tags_reviewed_at": "2026-12-10",
+  "requirements_reviewed": true
+}

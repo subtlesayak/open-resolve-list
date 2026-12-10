@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-10",
   "baseline_count": 72,
-  "added_count": 197,
-  "total_count": 269,
+  "added_count": 204,
+  "total_count": 276,
   "scope": "Search of all seven proposed source families; curated additions and a separate full Reactor folder inventory. Not an exhaustive crawl of the public web. Follow-up: official Blackmagic product, support, training, SDK and forum resources checked on 2026-09-06. Follow-up on 2026-09-07: selected unmatched Greenysmac entries and related creator products checked against primary listings; per-entry review dates are retained. Follow-up on 2026-09-07: five directory repositories scanned (118 text files); 35 selected primary-verified additions, including 18 Akascape listings. The scan is not a claim that every outgoing link is verified. Follow-up on 2026-09-08: Reddit comments and leftover creator sources reviewed; 16 additions. DaSauce remained inaccessible; uncertain leads stay local. Follow-up 2026-09-08: official support feeds inspected; 19 selected document destinations and two support contact pages added. Follow-up 2026-09-08: targeted deeper search across eleven Reddit communities, accessible comments and highlighted threads; eleven external additions verified against original sources. This is not a complete archive or all-comments crawl. Follow-up 2026-09-15: accumulated sources revisited, including five GitHub directories, creator stores, Reactor and eleven Reddit communities. Direct Reddit feeds and some forums were inaccessible; indexed and selected rendered checks are partial. Only verified additions and provider changes are published.",
   "additions": [
     {
@@ -577,7 +577,7 @@
       "category": "Official resources and community references",
       "access": "🆓 Free edition; 💰 Studio license",
       "platforms": "🪟 Windows · 🍎 macOS · 🐧 Linux",
-      "description": "Official Resolve and Studio 21.2 downloads, release notes linked below. Python/advanced scripting now requires Studio. Mac requires Apple Silicon and macOS 15+. Back up projects before upgrading; 21.2 projects cannot reopen in 20.3.2.",
+      "description": "Official Resolve and Studio 21.2.1 downloads and release notes. Adds support for up to 2,048 audio bus channels, Panasonic V-Gamut and V-Log in RW2 photos, and multiple audio and effects fixes. Advanced scripting requires Studio. Mac builds require Apple Silicon and macOS 15 or later.",
       "version": "21.1",
       "updated": "2026-09-08",
       "date_kind": "release",
@@ -595,7 +595,7 @@
       "category": "Official resources and community references",
       "access": "💰 Licensed software",
       "platforms": "🪟 Windows · 🍎 macOS · 🐧 Linux",
-      "description": "Standalone compositing application, version 21.2 release notes linked below. Adds Krokodove tools, OpenPBR and OCIO 2.5/ACES 2.0 workflows. Mac requires Apple Silicon and macOS 15+. Python 2 is no longer supported; compatible license required.",
+      "description": "Official Fusion Studio 21.2.1 standalone compositing application. Includes expanded scripting reference material and fixes for Text+, OpenPBR materials and multilayer EXR output. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required.",
       "version": "21.1",
       "updated": "2026-09-08",
       "date_kind": "release",
@@ -2778,7 +2778,7 @@
       "name": "DaVinci Resolve Replay Editor Operation Manual",
       "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf",
       "category": "Official Blackmagic Design resources",
-      "description": "Operation reference for the Resolve Replay Editor control surface and replay workflows. Support listing dated 2024-09-18.",
+      "description": "Official operating manual for the DaVinci Resolve Replay Editor control surface and replay workflows. The Blackmagic support listing was updated on December 8, 2026.",
       "access": "🆓 Public reference; original terms apply",
       "platforms": "📖 Reference",
       "version": null,
@@ -3900,6 +3900,135 @@
         "https://github.com/subtlesayak/open-resolve-list/issues/4"
       ],
       "checked_at": "2026-11-30"
+    },
+    {
+      "creator": "TaleTech Studios AG",
+      "name": "Ciaro Pro for DaVinci Resolve",
+      "url": "https://ciaro.pro/davinci-resolve",
+      "access": "Account and workspace credits required for generation",
+      "platforms": "Windows, macOS",
+      "description": "Connects a Ciaro workspace to Resolve Studio to browse story media, import or sync paired sequences and generate images, video and audio from the Edit workflow. Requires a Ciaro account. Generation uses workspace credits.",
+      "category": "Community discoveries",
+      "version": null,
+      "updated": null,
+      "date_kind": null,
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://ciaro.pro/davinci-resolve",
+        "https://ciaro.pro/pricing",
+        "https://github.com/subtlesayak/open-resolve-list/issues/6"
+      ],
+      "checked_at": "2026-12-10"
+    },
+    {
+      "creator": "Orkas",
+      "name": "Resolve Free MCP Compatibility Guide",
+      "url": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "access": "Free to read",
+      "platforms": "📖 Reference",
+      "description": "Free reference comparing community MCP bridges for Resolve Free. Shows how to read compatibility by exact host version, operating system and connection method, with separate evidence for startup, status queries and timeline editing.",
+      "category": "Community discoveries",
+      "version": null,
+      "updated": null,
+      "date_kind": null,
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+        "https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp",
+        "https://github.com/samuelgursky/davinci-resolve-mcp",
+        "https://www.blackmagicdesign.com/media/release/20260908-03",
+        "https://github.com/subtlesayak/open-resolve-list/issues/5"
+      ],
+      "checked_at": "2026-12-10"
+    },
+    {
+      "creator": "anukalp.wip",
+      "name": "WIP Cine Lens",
+      "url": "https://anukalpwip.com/plugins/cine-lens/",
+      "access": "Paid one-time purchase for the listed version",
+      "platforms": "macOS, Windows",
+      "description": "GPU-based Edit-page effect with six cinema lens looks, shaped bokeh, flare, halation and grain. Uses a Fusion Fuse and a DRFX package. The provider documents Resolve 21 Free and Studio, with testing reported on macOS.",
+      "category": "Community discoveries",
+      "version": "1.0.1",
+      "updated": "2026-12-10",
+      "date_kind": "release",
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://anukalpwip.com/plugins/cine-lens/"
+      ],
+      "checked_at": "2026-12-10"
+    },
+    {
+      "creator": "MONONODES",
+      "name": "MONO DCTL Finder",
+      "url": "https://mononodes.com/dctl-finder/",
+      "access": "Paid one-time purchase",
+      "platforms": "Windows, macOS",
+      "description": "Color-page Lua script that finds missing DCTLs, LUTs and OFX effects, identifies the clips and nodes that use them, and exports a text report.",
+      "category": "Community discoveries",
+      "version": null,
+      "updated": "2026-12-01",
+      "date_kind": "release",
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://mononodes.com/dctl-finder/",
+        "https://mononodes.com/"
+      ],
+      "checked_at": "2026-12-10"
+    },
+    {
+      "creator": "MONONODES",
+      "name": "MONO Split Screen",
+      "url": "https://mononodes.com/split-screen/",
+      "access": "Paid one-time purchase",
+      "platforms": "Windows, macOS",
+      "description": "Edit-page Lua script that lays stacked clips out as an animated split screen. Includes grid and organic presets and applies a Fusion composition to each clip.",
+      "category": "Community discoveries",
+      "version": null,
+      "updated": "2026-12-08",
+      "date_kind": "release",
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://mononodes.com/split-screen/",
+        "https://mononodes.com/"
+      ],
+      "checked_at": "2026-12-10"
+    },
+    {
+      "creator": "MONONODES",
+      "name": "MONONODES Face-Off",
+      "url": "https://mononodes.com/face-off/",
+      "access": "Time-limited demo and paid full version",
+      "platforms": "Windows, macOS",
+      "description": "OFX plugin that detects faces and lines them up at similar sizes for skin-tone comparisons. Includes face-only scopes and heatmaps. Requires an NVIDIA RTX GPU on Windows or Apple Silicon on macOS.",
+      "category": "Community discoveries",
+      "version": "1.0 (demo label)",
+      "updated": "2026-11-02",
+      "date_kind": "release",
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://mononodes.com/face-off/",
+        "https://mononodes.com/"
+      ],
+      "checked_at": "2026-12-10"
+    },
+    {
+      "creator": "MONONODES",
+      "name": "MONO Render Monitor",
+      "url": "https://mononodes.com/mono-render-monitor/",
+      "access": "Free. No account required.",
+      "platforms": "Windows, macOS",
+      "description": "Lua script that shares Resolve render progress and queue estimates with a browser via an optional status link. Requires an internet connection on the Resolve machine. Keep the script window open while rendering.",
+      "category": "Community discoveries",
+      "version": "1.0",
+      "updated": "2026-10-03",
+      "date_kind": "release",
+      "evidence_mode": "Reviewed original provider documentation",
+      "sources": [
+        "https://mononodes.com/mono-render-monitor/",
+        "https://mononodes.com/"
+      ],
+      "checked_at": "2026-12-10"
     }
   ],
   "held_candidates": [

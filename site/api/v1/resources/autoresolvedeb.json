@@ -66,6 +66,13 @@
         "source": "https://github.com/psygreg/autoresolvedeb/commit/a914f425e800862f3f1fbee4ba0f840a57f5be57",
         "checked_at": "2026-11-23",
         "note": "Reviewed the original provider source comparison."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+        "checked_at": "2026-12-10",
+        "note": "Source change reviewed on the provider repository."
       }
     ],
     "unknownFields": [
@@ -81,18 +88,43 @@
       "name": "psygreg/autoresolvedeb",
       "url": "https://github.com/psygreg/autoresolvedeb",
       "kind": "commit",
-      "version": "a914f425e800862f3f1fbee4ba0f840a57f5be57",
-      "source": "https://github.com/psygreg/autoresolvedeb/commit/a914f425e800862f3f1fbee4ba0f840a57f5be57",
-      "date": "2026-11-23T01:44:01Z",
-      "checked_at": "2026-11-23",
+      "version": "0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+      "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+      "date": "2026-12-06T16:04:31Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed the original provider source comparison."
+      "note": "Verified source revision."
     },
     "releaseDate": null,
-    "activityDate": "2026-11-23T01:44:03Z",
+    "activityDate": "2026-12-06T16:04:34Z",
     "stars": 31,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "psygreg/autoresolvedeb",
+        "display_name": "autoresolvedeb",
+        "url": "https://github.com/psygreg/autoresolvedeb",
+        "from": "a914f425e800862f3f1fbee4ba0f840a57f5be57",
+        "to": "0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-06T16:04:31Z",
+        "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+        "summary": "Removes the unused xorriso dependency and aligns LinuxToys packaging scripts with the upstream installer.",
+        "changes": [
+          "Removes the unused xorriso dependency and aligns LinuxToys packaging scripts with the upstream installer."
+        ],
+        "changelogs": [
+          {
+            "label": "Compare source revisions",
+            "url": "https://github.com/psygreg/autoresolvedeb/compare/a914f425e800862f3f1fbee4ba0f840a57f5be57...0d1392a253e85a75f6a03d2654547ec0e24bd6a6"
+          },
+          {
+            "label": "Source commit",
+            "url": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6"
+          }
+        ]
+      },
       {
         "name": "psygreg/autoresolvedeb",
         "url": "https://github.com/psygreg/autoresolvedeb",
@@ -186,6 +218,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.32",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.32"

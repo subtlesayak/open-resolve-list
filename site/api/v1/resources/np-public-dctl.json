@@ -98,6 +98,13 @@
         "source": "https://github.com/nikita-petrovich/np-public-dctl#readme",
         "checked_at": "2026-11-21",
         "note": "Provider documents Studio 19.1+ and NVIDIA or Apple Silicon."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/nikita-petrovich/np-public-dctl/commit/6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+        "checked_at": "2026-12-10",
+        "note": "Source change reviewed on the provider repository."
       }
     ],
     "unknownFields": [
@@ -111,18 +118,43 @@
       "name": "nikita-petrovich/np-public-dctl",
       "url": "https://github.com/nikita-petrovich/np-public-dctl",
       "kind": "commit",
-      "version": "8941f3bab4af8f45bc5a7907eac747a01899e35d",
-      "source": "https://github.com/nikita-petrovich/np-public-dctl/commit/8941f3bab4af8f45bc5a7907eac747a01899e35d",
-      "date": "2026-11-16T18:35:17Z",
-      "checked_at": "2026-11-21",
+      "version": "6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+      "source": "https://github.com/nikita-petrovich/np-public-dctl/commit/6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+      "date": "2026-12-03T13:17:06Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed source revision, not a published software release."
+      "note": "Verified source revision."
     },
     "releaseDate": null,
-    "activityDate": "2026-11-16T18:35:25Z",
-    "stars": 15,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "activityDate": "2026-12-03T13:17:11Z",
+    "stars": 16,
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "nikita-petrovich/np-public-dctl",
+        "display_name": "np-public-dctl",
+        "url": "https://github.com/nikita-petrovich/np-public-dctl",
+        "from": "8941f3bab4af8f45bc5a7907eac747a01899e35d",
+        "to": "6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-03T13:17:06Z",
+        "source": "https://github.com/nikita-petrovich/np-public-dctl/commit/6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+        "summary": "Adds the NP Pinch Color DCTL.",
+        "changes": [
+          "Adds the NP Pinch Color DCTL."
+        ],
+        "changelogs": [
+          {
+            "label": "Compare source revisions",
+            "url": "https://github.com/nikita-petrovich/np-public-dctl/compare/8941f3bab4af8f45bc5a7907eac747a01899e35d...6c79172dbaff25f71d3b441f9bc06427d36b0a00"
+          },
+          {
+            "label": "Source commit",
+            "url": "https://github.com/nikita-petrovich/np-public-dctl/commit/6c79172dbaff25f71d3b441f9bc06427d36b0a00"
+          }
+        ]
+      },
       {
         "name": "nikita-petrovich/np-public-dctl",
         "url": "https://github.com/nikita-petrovich/np-public-dctl",
@@ -151,6 +183,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.31",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"

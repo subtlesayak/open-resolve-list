@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "mono-split-screen",
+  "name": "MONO Split Screen",
+  "creator": "MONONODES",
+  "urls": {
+    "canonical": "https://mononodes.com/split-screen/",
+    "previous": []
+  },
+  "origin": "external",
+  "official": false,
+  "reference": false,
+  "category": "Community discoveries",
+  "kind": "resolve-script",
+  "tasks": [
+    "editing",
+    "fusion"
+  ],
+  "tags": [
+    "split screen",
+    "stacked clips",
+    "layout presets",
+    "motion",
+    "lua"
+  ],
+  "description": "Edit-page Lua script that lays stacked clips out as an animated split screen. Includes grid and organic presets and applies a Fusion composition to each clip.",
+  "display_description": "Edit-page Lua script that lays stacked clips out as an animated split screen. Includes grid and organic presets and applies a Fusion composition to each clip.",
+  "access": "Paid one-time purchase",
+  "accessGroup": "paid",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "platform_notes": "Provider reports testing on Resolve Studio 21.1.",
+  "display_platforms": "Windows, macOS",
+  "display_platform_notes": "Provider reports testing on Resolve Studio 21.1.",
+  "platform_source": "https://mononodes.com/split-screen/",
+  "platform_checked_at": "2026-12-10",
+  "research_snapshot": null,
+  "stars": null,
+  "last_pushed_at": null,
+  "metadata_checked_at": null,
+  "requirements": {
+    "editions": [
+      "Studio"
+    ],
+    "resolve": [
+      {
+        "min": "21.1",
+        "max": "21.1",
+        "edition": "Studio"
+      }
+    ],
+    "architectures": [],
+    "gpu": null,
+    "processing": "local",
+    "pricing": "one-time",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": "Run the included Lua installer, then open MONO Split Screen from Workspace → Scripts."
+  },
+  "version": {
+    "name": "MONO Split Screen",
+    "url": "https://mononodes.com/split-screen/",
+    "kind": "unverified",
+    "version": null,
+    "source": "https://mononodes.com/split-screen/",
+    "date": "2026-12-08",
+    "date_kind": "release",
+    "checked_at": "2026-12-10",
+    "note": "Provider release date verified. The product page gives no version number."
+  },
+  "evidence": [
+    {
+      "field": "requirements",
+      "level": "documented",
+      "source": "https://mononodes.com/split-screen/",
+      "checked_at": "2026-12-10",
+      "note": "Provider reports testing on Resolve Studio 21.1."
+    },
+    {
+      "field": "platforms",
+      "level": "documented",
+      "source": "https://mononodes.com/split-screen/",
+      "checked_at": "2026-12-10",
+      "note": "The provider lists Windows and macOS."
+    },
+    {
+      "field": "version",
+      "level": "documented",
+      "source": "https://mononodes.com/",
+      "checked_at": "2026-12-10",
+      "note": "Provider announcement confirms the release date."
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://mononodes.com/split-screen/",
+    "https://mononodes.com/"
+  ],
+  "tags_reviewed_at": "2026-12-10",
+  "requirements_reviewed": true
+}

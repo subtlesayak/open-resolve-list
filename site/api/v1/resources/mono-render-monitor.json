@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "mono-render-monitor",
+    "name": "MONO Render Monitor",
+    "creator": "MONONODES",
+    "url": "https://mononodes.com/mono-render-monitor/",
+    "origin": "external",
+    "official": false,
+    "reference": false,
+    "category": "Community discoveries",
+    "kind": "resolve-script",
+    "tasks": [
+      "workflow",
+      "delivery"
+    ],
+    "tags": [
+      "render queue",
+      "render status",
+      "remote monitor",
+      "lua",
+      "browser"
+    ],
+    "description": "Lua script that shares Resolve render progress and queue estimates with a browser via an optional status link. Requires an internet connection on the Resolve machine. Keep the script window open while rendering.",
+    "access": "Free. No account required.",
+    "accessGroup": "free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "platformNotes": "Provider requires Resolve Studio 18 or later.",
+    "requirements": {
+      "editions": [
+        "Studio"
+      ],
+      "resolve": [
+        {
+          "min": "18",
+          "edition": "Studio"
+        }
+      ],
+      "architectures": [],
+      "gpu": null,
+      "processing": "hybrid",
+      "pricing": "free",
+      "account": "not-required",
+      "dependencies": null,
+      "installation": "Install the Lua script and launch it from Workspace → Scripts."
+    },
+    "evidence": [
+      {
+        "field": "requirements",
+        "level": "documented",
+        "source": "https://mononodes.com/mono-render-monitor/",
+        "checked_at": "2026-12-10",
+        "note": "Provider requires Resolve Studio 18 or later."
+      },
+      {
+        "field": "platforms",
+        "level": "documented",
+        "source": "https://mononodes.com/mono-render-monitor/",
+        "checked_at": "2026-12-10",
+        "note": "The provider lists Windows and macOS."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://mononodes.com/",
+        "checked_at": "2026-12-10",
+        "note": "Provider announcement confirms the release date."
+      },
+      {
+        "field": "processing",
+        "level": "documented",
+        "source": "https://mononodes.com/mono-render-monitor/",
+        "checked_at": "2026-12-10",
+        "note": "The render runs in Resolve. Monitoring sends render progress to Firebase. The script has an option to omit output filenames."
+      }
+    ],
+    "unknownFields": [
+      "architecture"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "MONO Render Monitor",
+      "url": "https://mononodes.com/mono-render-monitor/",
+      "kind": "vendor-version",
+      "version": "1.0",
+      "source": "https://mononodes.com/mono-render-monitor/",
+      "date": "2026-10-03",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Version label verified on the product page. Release date from the provider announcement."
+    },
+    "releaseDate": "2026-10-03",
+    "activityDate": null,
+    "stars": null,
+    "metadataChecked": null,
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      }
+    ]
+  }
+}

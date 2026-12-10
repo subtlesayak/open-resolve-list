@@ -21,8 +21,8 @@
     "spoken content",
     "visual search"
   ],
-  "description": "Local visual and spoken-content search for editors, with Resolve integration. Vendor states processing stays on device. Confirm current host/version requirements for the chosen installer.",
-  "display_description": "Local visual and spoken-content search for editors, with Resolve integration. Vendor states processing stays on device. Confirm current host/version requirements for the chosen installer.",
+  "description": "Visual and spoken-content search for editors with Resolve integration and local analysis. Optional Remote View lets collaborators search, tag, comment on and download selected footage from a browser.",
+  "display_description": "Visual and spoken-content search for editors with Resolve integration and local analysis. Optional Remote View lets collaborators search, tag, comment on and download selected footage from a browser.",
   "access": "💳 Commercial; free trial",
   "accessGroup": "public",
   "platforms": [
@@ -43,7 +43,7 @@
     "resolve": [],
     "architectures": [],
     "gpu": null,
-    "processing": "unknown",
+    "processing": "hybrid",
     "pricing": "unknown",
     "account": "unknown",
     "dependencies": null,
@@ -53,12 +53,12 @@
     "name": "Jumper",
     "url": "https://getjumper.io/",
     "kind": "vendor-version",
-    "version": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
-    "source": "https://docs.getjumper.io/release-notes/macos",
-    "date": "2026-11-22",
+    "version": "macOS 3749 (Apple silicon), 3750 (Intel), Windows 1638",
+    "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
+    "date": "2026-12-08",
     "date_kind": "release",
-    "checked_at": "2026-11-29T19:53:20.063Z",
-    "note": "Original provider source reviewed."
+    "checked_at": "2026-12-10T10:06:30.815Z",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -71,9 +71,16 @@
     {
       "field": "version",
       "level": "documented",
-      "source": "https://docs.getjumper.io/release-notes/macos",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider evidence."
+      "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
+      "checked_at": "2026-12-10",
+      "note": "Version verified in the provider release notes."
+    },
+    {
+      "field": "processing",
+      "level": "documented",
+      "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
+      "checked_at": "2026-12-10",
+      "note": "Analysis runs locally. Remote View optionally shares footage and search through a browser link."
     }
   ],
   "unknownFields": [
@@ -85,6 +92,33 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "Jumper",
+      "display_name": "Jumper",
+      "url": "https://getjumper.io/",
+      "from": "macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637",
+      "to": "macOS 3749 (Apple silicon), 3750 (Intel), Windows 1638",
+      "release": "v1.34",
+      "catalogue_date": "2026-12-10",
+      "upstream_date": "2026-12-08",
+      "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
+      "summary": "Remote View lets invited collaborators search, tag, comment on and download subclips in a browser. Groups visual search hits by clip and lets macOS and Windows share analysis results through mapped mounts.",
+      "changes": [
+        "Remote View lets invited collaborators search, tag, comment on and download subclips in a browser.",
+        "Groups visual search hits by clip and lets macOS and Windows share analysis results through mapped mounts.",
+        "Fixes long transcript failures and improves shared analysis folders on network drives."
+      ],
+      "changelogs": [
+        {
+          "label": "macOS release notes",
+          "url": "https://docs.getjumper.io/release-notes/macos#2026-12-08"
+        },
+        {
+          "label": "Windows release notes",
+          "url": "https://docs.getjumper.io/release-notes/windows#2026-12-08"
+        }
+      ]
+    },
     {
       "name": "Jumper",
       "display_name": "Jumper",

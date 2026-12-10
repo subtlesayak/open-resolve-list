@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "mononodes-face-off",
+  "name": "MONONODES Face-Off",
+  "creator": "MONONODES",
+  "urls": {
+    "canonical": "https://mononodes.com/face-off/",
+    "previous": []
+  },
+  "origin": "external",
+  "official": false,
+  "reference": false,
+  "category": "Community discoveries",
+  "kind": "ofx",
+  "tasks": [
+    "color"
+  ],
+  "tags": [
+    "skin tone",
+    "face detection",
+    "shot matching",
+    "vectorscope",
+    "false color"
+  ],
+  "description": "OFX plugin that detects faces and lines them up at similar sizes for skin-tone comparisons. Includes face-only scopes and heatmaps. Requires an NVIDIA RTX GPU on Windows or Apple Silicon on macOS.",
+  "display_description": "OFX plugin that detects faces and lines them up at similar sizes for skin-tone comparisons. Includes face-only scopes and heatmaps. Requires an NVIDIA RTX GPU on Windows or Apple Silicon on macOS.",
+  "access": "Time-limited demo and paid full version",
+  "accessGroup": "mixed",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "platform_notes": "Resolve Studio 20 or later. Windows requires NVIDIA RTX. macOS requires Apple Silicon.",
+  "display_platforms": "Windows, macOS",
+  "display_platform_notes": "Resolve Studio 20 or later. Windows requires NVIDIA RTX. macOS requires Apple Silicon.",
+  "platform_source": "https://mononodes.com/face-off/",
+  "platform_checked_at": "2026-12-10",
+  "research_snapshot": null,
+  "stars": null,
+  "last_pushed_at": null,
+  "metadata_checked_at": null,
+  "requirements": {
+    "editions": [
+      "Studio"
+    ],
+    "resolve": [
+      {
+        "min": "20",
+        "edition": "Studio"
+      }
+    ],
+    "architectures": [
+      "arm64",
+      "x64"
+    ],
+    "gpu": "Windows requires an NVIDIA RTX GPU. macOS requires Apple Silicon.",
+    "processing": "local",
+    "pricing": "one-time",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "MONONODES Face-Off",
+    "url": "https://mononodes.com/face-off/",
+    "kind": "vendor-version",
+    "version": "1.0 (demo label)",
+    "source": "https://mononodes.com/face-off/",
+    "date": "2026-11-02",
+    "date_kind": "release",
+    "checked_at": "2026-12-10",
+    "note": "Version label verified on the product page. Release date from the provider announcement."
+  },
+  "evidence": [
+    {
+      "field": "requirements",
+      "level": "documented",
+      "source": "https://mononodes.com/face-off/",
+      "checked_at": "2026-12-10",
+      "note": "Resolve Studio 20 or later. Windows requires NVIDIA RTX. macOS requires Apple Silicon."
+    },
+    {
+      "field": "platforms",
+      "level": "documented",
+      "source": "https://mononodes.com/face-off/",
+      "checked_at": "2026-12-10",
+      "note": "The provider lists Windows and macOS."
+    },
+    {
+      "field": "version",
+      "level": "documented",
+      "source": "https://mononodes.com/",
+      "checked_at": "2026-12-10",
+      "note": "Provider announcement confirms the release date."
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://mononodes.com/face-off/",
+    "https://mononodes.com/"
+  ],
+  "tags_reviewed_at": "2026-12-10",
+  "requirements_reviewed": true
+}

@@ -69,7 +69,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 Blackmagic Design
 
-| [DaVinci Resolve — official downloads](https://www.blackmagicdesign.com/products/davinciresolve) | 🆓 Free edition; 💰 Studio license | 🪟 Windows · 🍎 macOS · 🐧 Linux | Official Resolve and Studio 21.2 downloads, release notes linked below. Python/advanced scripting now requires Studio. Mac requires Apple Silicon and macOS 15+. Back up projects before upgrading; 21.2 projects cannot reopen in 20.3.2. |
+| [DaVinci Resolve — official downloads](https://www.blackmagicdesign.com/products/davinciresolve) | 🆓 Free edition; 💰 Studio license | 🪟 Windows · 🍎 macOS · 🐧 Linux | Official Resolve and Studio 21.2.1 downloads and release notes. Adds support for up to 2,048 audio bus channels, Panasonic V-Gamut and V-Log in RW2 photos, and multiple audio and effects fixes. Advanced scripting requires Studio. Mac builds require Apple Silicon and macOS 15 or later. |
 
 #### 👤 Blackmagic Design
 
@@ -77,7 +77,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 Blackmagic Design
 
-| [DaVinci Resolve Replay Editor Operation Manual](https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf) | 🆓 Public reference; original terms apply | 📖 Reference | Operation reference for the Resolve Replay Editor control surface and replay workflows. Support listing dated 2024-09-18. |
+| [DaVinci Resolve Replay Editor Operation Manual](https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf) | 🆓 Public reference; original terms apply | 📖 Reference | Official operating manual for the DaVinci Resolve Replay Editor control surface and replay workflows. The Blackmagic support listing was updated on December 8, 2026. |
 
 #### 👤 Blackmagic Design
 
@@ -125,7 +125,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 Blackmagic Design
 
-| [Fusion Studio — official product](https://www.blackmagicdesign.com/products/fusion) | 💰 Licensed software | 🪟 Windows · 🍎 macOS · 🐧 Linux | Standalone compositing application, version 21.2 release notes linked below. Adds Krokodove tools, OpenPBR and OCIO 2.5/ACES 2.0 workflows. Mac requires Apple Silicon and macOS 15+. Python 2 is no longer supported; compatible license required. |
+| [Fusion Studio — official product](https://www.blackmagicdesign.com/products/fusion) | 💰 Licensed software | 🪟 Windows · 🍎 macOS · 🐧 Linux | Official Fusion Studio 21.2.1 standalone compositing application. Includes expanded scripting reference material and fixes for Text+, OpenPBR materials and multilayer EXR output. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required. |
 
 #### 👤 Blackmagic Design
 
@@ -392,6 +392,10 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 | [Chroma Compress](https://gitlab.com/WeSuckLess/Reactor/-/blob/master/Atoms/com.JacobDanell.ChromaCompress/com.JacobDanell.ChromaCompress.atom) | 📦 Public Reactor package; check package license | ❔ Not established | Fusion Fuse for soft-knee chroma compression with directional targets, per-channel strength and a matte view. Reactor declares package version 1.1, while the embedded changelog mentions 1.2; that discrepancy is unresolved. |
 
+#### 👤 TaleTech Studios AG
+
+| [Ciaro Pro for DaVinci Resolve](https://ciaro.pro/davinci-resolve) | Account and workspace credits required for generation | Windows, macOS | Connects a Ciaro workspace to Resolve Studio to browse story media, import or sync paired sequences and generate images, video and audio from the Edit workflow. Requires a Ciaro account. Generation uses workspace credits. |
+
 #### 👤 illKoncept
 
 | [Cinematic Reality Powergrade](https://www.illkoncept.com/shop/powergrade) | 💰 Paid PowerGrade | ❓ Unverified | Native Resolve node workflow with camera conversions, Kodak 2383 print emulation, halation, bloom and grain, plus an installation tutorial. Designed for Studio; Free can open it but several effects do not work. No third-party plugins required. |
@@ -644,6 +648,22 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 | [Mixing Light Resolve training](https://mixinglight.com/) | 💰 Membership and standalone courses | 📖 Browser reference; lesson requirements vary | Color-grading and finishing tutorials, Resolve courses and practice projects. Tutorial-library membership and standalone course access are separate products; check each course’s host version and access period. |
 
+#### 👤 MONONODES
+
+| [MONO DCTL Finder](https://mononodes.com/dctl-finder/) | Paid one-time purchase | Windows, macOS | Color-page Lua script that finds missing DCTLs, LUTs and OFX effects, identifies the clips and nodes that use them, and exports a text report. |
+
+#### 👤 MONONODES
+
+| [MONO Render Monitor](https://mononodes.com/mono-render-monitor/) | Free. No account required. | Windows, macOS | Lua script that shares Resolve render progress and queue estimates with a browser via an optional status link. Requires an internet connection on the Resolve machine. Keep the script window open while rendering. |
+
+#### 👤 MONONODES
+
+| [MONO Split Screen](https://mononodes.com/split-screen/) | Paid one-time purchase | Windows, macOS | Edit-page Lua script that lays stacked clips out as an animated split screen. Includes grid and organic presets and applies a Fusion composition to each clip. |
+
+#### 👤 MONONODES
+
+| [MONONODES Face-Off](https://mononodes.com/face-off/) | Time-limited demo and paid full version | Windows, macOS | OFX plugin that detects faces and lines them up at similar sizes for skin-tone comparisons. Includes face-only scopes and heatmaps. Requires an NVIDIA RTX GPU on Windows or Apple Silicon on macOS. |
+
 #### 👤 MotionCam
 
 | [MotionCam Tools](https://www.motioncamapp.com/tools) | 🆓 Free | 🪟 Windows · 🍎 macOS | Mounts .mcraw footage as DNG sequences for Resolve, with GPU preview, proxy mode, per-clip settings and saved sessions. Version 2.0 beta. Windows needs NTFS, ProjectedFS and a Vulkan GPU; macOS uses fuse-t. Companion desktop utility. |
@@ -740,6 +760,10 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 | [Resolve Directory](https://resolve.directory/) | 🆓 Free directory | 📖 Reference | Directory linking free PowerGrades, LUTs, camera log transforms and guides. Product availability and licenses belong to the linked creators; dynamic listings were not fully enumerated in this review. |
 
+#### 👤 Orkas
+
+| [Resolve Free MCP Compatibility Guide](https://orkas.ai/blog/davinci-resolve-mcp/?lang=en) | Free to read | 📖 Reference | Free reference comparing community MCP bridges for Resolve Free. Shows how to read compatibility by exact host version, operating system and connection method, with separate evidence for startup, status queries and timeline editing. |
+
 #### 👤 HKeys
 
 | [Resolve keyboard shortcuts and drills](https://hkeys.app/apps/davinci-resolve/macos) | 📖 Public shortcut reference | 📖 Browser reference; lesson requirements vary | Community shortcut reference with printable PDFs and practice drills. Includes links to Windows, macOS and Linux variants; custom keyboard mappings and Resolve versions can differ. |
@@ -827,6 +851,10 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 #### 👤 Formosa Soundworks Studio
 
 | [WAVScribe](https://wavscribe.com/) | Paid one-time 1.x license; seven-day trial | Windows | Windows audio-post metadata editor for WAV/BWF, iXML, XMP and ID3, with batch/spreadsheet tools. Resolve field visibility is not established. |
+
+#### 👤 anukalp.wip
+
+| [WIP Cine Lens](https://anukalpwip.com/plugins/cine-lens/) | Paid one-time purchase for the listed version | macOS, Windows | GPU-based Edit-page effect with six cinema lens looks, shaped bokeh, flare, halation and grain. Uses a Fusion Fuse and a DRFX package. The provider documents Resolve 21 Free and Studio, with testing reported on macOS. |
 
 #### 👤 Stefan Ihringer
 
@@ -1143,7 +1171,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 Jumper
 
-| [Jumper](https://getjumper.io/) | 💳 Commercial; free trial | 🪟 Windows · 🍎 macOS | Local visual and spoken-content search for editors, with Resolve integration. Vendor states processing stays on device. Confirm current host/version requirements for the chosen installer. |
+| [Jumper](https://getjumper.io/) | 💳 Commercial; free trial | 🪟 Windows · 🍎 macOS | Visual and spoken-content search for editors with Resolve integration and local analysis. Optional Remote View lets collaborators search, tag, comment on and download selected footage from a browser. |
 
 #### 👤 CStudio.ao
 

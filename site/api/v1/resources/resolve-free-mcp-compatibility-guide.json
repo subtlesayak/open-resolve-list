@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "resolve-free-mcp-compatibility-guide",
+    "name": "Resolve Free MCP Compatibility Guide",
+    "creator": "Orkas",
+    "url": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+    "origin": "external",
+    "official": false,
+    "reference": true,
+    "category": "Community discoveries",
+    "kind": "reference",
+    "tasks": [
+      "learning",
+      "development"
+    ],
+    "tags": [
+      "resolve free",
+      "mcp",
+      "lua bridge",
+      "compatibility matrix",
+      "timeline editing",
+      "scripting"
+    ],
+    "description": "Free reference comparing community MCP bridges for Resolve Free. Shows how to read compatibility by exact host version, operating system and connection method, with separate evidence for startup, status queries and timeline editing.",
+    "access": "Free to read",
+    "accessGroup": "free",
+    "platforms": [],
+    "platformNotes": "",
+    "requirements": {
+      "editions": [],
+      "resolve": [],
+      "architectures": [],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "free",
+      "account": "unknown",
+      "dependencies": null,
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "reference scope",
+        "level": "documented",
+        "source": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+        "checked_at": "2026-12-10",
+        "note": "The guide summarizes maintainer records. Exact support depends on the individual bridge and Resolve setup."
+      }
+    ],
+    "unknownFields": [
+      "platforms",
+      "Resolve edition",
+      "Resolve version",
+      "architecture",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "Resolve Free MCP Compatibility Guide",
+      "url": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "kind": "not-applicable",
+      "version": null,
+      "source": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-12-10",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": null,
+    "activityDate": null,
+    "stars": null,
+    "metadataChecked": null,
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      }
+    ]
+  }
+}

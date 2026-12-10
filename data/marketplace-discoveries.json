@@ -322,7 +322,7 @@
       "category": "🛠️ Workflow and pipeline",
       "access": "💳 Commercial; free trial",
       "platforms": "🪟 Windows · 🍎 macOS",
-      "description": "Local visual and spoken-content search for editors, with Resolve integration. Vendor states processing stays on device. Confirm current host/version requirements for the chosen installer.",
+      "description": "Visual and spoken-content search for editors with Resolve integration and local analysis. Optional Remote View lets collaborators search, tag, comment on and download selected footage from a browser.",
       "evidence_mode": "page",
       "sources": [
         "https://getjumper.io/"

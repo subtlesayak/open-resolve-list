@@ -21,8 +21,8 @@
     "editing",
     "manual"
   ],
-  "description": "Operation reference for the Resolve Replay Editor control surface and replay workflows. Support listing dated 2024-09-18.",
-  "display_description": "Operation reference for the Resolve Replay Editor control surface and replay workflows. Support listing dated 2024-09-18.",
+  "description": "Official operating manual for the DaVinci Resolve Replay Editor control surface and replay workflows. The Blackmagic support listing was updated on December 8, 2026.",
+  "display_description": "Official operating manual for the DaVinci Resolve Replay Editor control surface and replay workflows. The Blackmagic support listing was updated on December 8, 2026.",
   "access": "🆓 Public reference; original terms apply",
   "accessGroup": "public",
   "platforms": [],
@@ -51,19 +51,19 @@
     "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf",
     "kind": "not-applicable",
     "version": null,
-    "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1726642810000",
+    "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000",
     "date": null,
     "date_kind": null,
-    "checked_at": "2026-09-08",
+    "checked_at": "2026-12-10",
     "note": "Reference with no numbered edition established from the support listing. The listing date is not a software release date."
   },
   "evidence": [
     {
       "field": "reference scope",
       "level": "documented",
-      "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1726642810000",
-      "checked_at": "2026-09-08",
-      "note": "Official support feed title and description reviewed; destination returned successfully. Reference documentation, not installation testing or current software compatibility."
+      "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000",
+      "checked_at": "2026-12-10",
+      "note": "Official support listing reviewed. The listing date describes the reference, with no numbered edition recorded."
     }
   ],
   "unknownFields": [
@@ -78,7 +78,7 @@
   "history": [],
   "legacy_id": "8402f59a96aa",
   "search_sources": [
-    "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1726642810000"
+    "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000"
   ],
   "tags_reviewed_at": "2026-09-08",
   "requirements_reviewed": true

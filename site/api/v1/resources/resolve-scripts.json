@@ -62,6 +62,13 @@
         "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee",
         "checked_at": "2026-11-21",
         "note": "Reviewed source revision, not a published software release."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/e3b532291c410bfe495ced71a6b195b0fab58ccd",
+        "checked_at": "2026-12-10",
+        "note": "Source change reviewed on the provider repository."
       }
     ],
     "unknownFields": [
@@ -77,18 +84,43 @@
       "name": "thatcherfreeman/resolve-scripts",
       "url": "https://github.com/thatcherfreeman/resolve-scripts",
       "kind": "commit",
-      "version": "b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee",
-      "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee",
-      "date": "2026-11-08T15:56:16Z",
-      "checked_at": "2026-11-21",
+      "version": "e3b532291c410bfe495ced71a6b195b0fab58ccd",
+      "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/e3b532291c410bfe495ced71a6b195b0fab58ccd",
+      "date": "2026-12-03T04:00:24Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed source revision, not a published software release."
+      "note": "Verified source revision."
     },
     "releaseDate": null,
-    "activityDate": "2026-11-08T15:56:28Z",
+    "activityDate": "2026-12-03T04:00:32Z",
     "stars": 18,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "thatcherfreeman/resolve-scripts",
+        "display_name": "resolve-scripts",
+        "url": "https://github.com/thatcherfreeman/resolve-scripts",
+        "from": "b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee",
+        "to": "e3b532291c410bfe495ced71a6b195b0fab58ccd",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-03T04:00:24Z",
+        "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/e3b532291c410bfe495ced71a6b195b0fab58ccd",
+        "summary": "Updates the Resolve and Fusion scripting type references for Resolve 21.2.1.",
+        "changes": [
+          "Updates the Resolve and Fusion scripting type references for Resolve 21.2.1."
+        ],
+        "changelogs": [
+          {
+            "label": "Compare source revisions",
+            "url": "https://github.com/thatcherfreeman/resolve-scripts/compare/b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee...e3b532291c410bfe495ced71a6b195b0fab58ccd"
+          },
+          {
+            "label": "Source commit",
+            "url": "https://github.com/thatcherfreeman/resolve-scripts/commit/e3b532291c410bfe495ced71a6b195b0fab58ccd"
+          }
+        ]
+      },
       {
         "name": "thatcherfreeman/resolve-scripts",
         "url": "https://github.com/thatcherfreeman/resolve-scripts",
@@ -157,6 +189,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.31",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"

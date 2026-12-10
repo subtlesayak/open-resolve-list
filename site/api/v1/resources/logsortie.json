@@ -58,18 +58,18 @@
         "note": "Sorts original DJI Osmo Pocket 4P, 4 and 3 footage into folders by documented Log/HLG/Normal profile, resolution, frame rate and slow motion before grading. Moves files without re-encoding and can undo sorting. Sort before editing: existing projects need relinking afterward. Edited clips without DJI metadata remain unknown."
       },
       {
-        "field": "version",
-        "level": "documented",
-        "source": "https://logsortie.com/changelog/",
-        "checked_at": "2026-11-21",
-        "note": "Provider gives November 2026 without an exact release day."
-      },
-      {
         "field": "requirements",
         "level": "documented",
         "source": "https://logsortie.com/",
         "checked_at": "2026-11-21",
         "note": "Sorts original DJI Osmo Pocket 4P, 4 and 3 footage into folders by documented Log/HLG/Normal profile, resolution, frame rate and slow motion before grading. Moves files without re-encoding and can undo sorting. Sort before editing: existing projects need relinking afterward. Edited clips without DJI metadata remain unknown."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://logsortie.com/changelog/",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -83,19 +83,45 @@
       "name": "LogSortie",
       "url": "https://logsortie.com/",
       "kind": "vendor-version",
-      "version": "1.1.1",
+      "version": "2.1",
       "source": "https://logsortie.com/changelog/",
       "date": null,
       "date_kind": null,
-      "checked_at": "2026-11-21",
-      "note": "Provider gives November 2026 without an exact release day."
+      "checked_at": "2026-12-10T10:06:30.815Z",
+      "note": "Original provider evidence reviewed."
     },
     "releaseDate": null,
     "activityDate": null,
     "stars": null,
     "metadataChecked": null,
-    "history": [],
+    "history": [
+      {
+        "name": "LogSortie",
+        "display_name": "LogSortie",
+        "url": "https://logsortie.com/",
+        "from": "1.1.1",
+        "to": "2.1",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": null,
+        "source": "https://logsortie.com/changelog/",
+        "summary": "Drags clips into Resolve or other apps with their LRF, SRT and AAC sidecar files.",
+        "changes": [
+          "Drags clips into Resolve or other apps with their LRF, SRT and AAC sidecar files."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://logsortie.com/changelog/"
+          }
+        ]
+      }
+    ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.31",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"

@@ -84,6 +84,13 @@
         "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/f080b08ac1fd6f6d54b43c697a0383227c5de586",
         "checked_at": "2026-11-21",
         "note": "Current setup targets Resolve 21.2 build 6. This is the container target, not a promise about all earlier installers."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+        "checked_at": "2026-12-10",
+        "note": "Source change reviewed on the provider repository."
       }
     ],
     "unknownFields": [
@@ -97,18 +104,43 @@
       "name": "Distortions81/DaVinci-Resolve-Container",
       "url": "https://github.com/Distortions81/DaVinci-Resolve-Container",
       "kind": "commit",
-      "version": "f080b08ac1fd6f6d54b43c697a0383227c5de586",
-      "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/f080b08ac1fd6f6d54b43c697a0383227c5de586",
-      "date": "2026-11-05T15:05:20Z",
-      "checked_at": "2026-11-21",
+      "version": "7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+      "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+      "date": "2026-12-03T20:30:34Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "commit",
-      "note": "Reviewed source revision, not a published software release."
+      "note": "Verified source revision."
     },
     "releaseDate": null,
-    "activityDate": "2026-11-16T16:49:45Z",
+    "activityDate": "2026-12-03T20:31:53Z",
     "stars": 3,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "Distortions81/DaVinci-Resolve-Container",
+        "display_name": "DaVinci-Resolve-Container",
+        "url": "https://github.com/Distortions81/DaVinci-Resolve-Container",
+        "from": "f080b08ac1fd6f6d54b43c697a0383227c5de586",
+        "to": "7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-03T20:30:34Z",
+        "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+        "summary": "Updates the container setup and installation documentation to Resolve 21.2.1 build 7.",
+        "changes": [
+          "Updates the container setup and installation documentation to Resolve 21.2.1 build 7."
+        ],
+        "changelogs": [
+          {
+            "label": "Compare source revisions",
+            "url": "https://github.com/Distortions81/DaVinci-Resolve-Container/compare/f080b08ac1fd6f6d54b43c697a0383227c5de586...7f451f6de8403d642ec2cda70317bc13cee2ffb0"
+          },
+          {
+            "label": "Source commit",
+            "url": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/7f451f6de8403d642ec2cda70317bc13cee2ffb0"
+          }
+        ]
+      },
       {
         "name": "M45-Software/DaVinci-Resolve-Container",
         "url": "https://github.com/Distortions81/DaVinci-Resolve-Container",
@@ -158,6 +190,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.28",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.28"

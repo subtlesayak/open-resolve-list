@@ -51,9 +51,9 @@
       {
         "field": "version",
         "level": "documented",
-        "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.5.0",
-        "checked_at": "2026-11-14T07:53:12.819Z",
-        "note": "Provider release evidence."
+        "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -69,18 +69,40 @@
       "name": "WheheoHu/pybmd",
       "url": "https://github.com/WheheoHu/pybmd",
       "kind": "stable-release",
-      "version": "v2026.5.0",
-      "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.5.0",
-      "date": "2026-11-08T07:47:00Z",
-      "checked_at": "2026-11-14T07:53:12.819Z",
+      "version": "v2026.6.0",
+      "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
+      "date": "2026-12-10T06:57:59Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-08T07:47:00Z",
-    "activityDate": "2026-11-08T07:46:51Z",
+    "releaseDate": "2026-12-10T06:57:59Z",
+    "activityDate": "2026-12-10T06:57:41Z",
     "stars": 37,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "WheheoHu/pybmd",
+        "display_name": "pybmd",
+        "url": "https://github.com/WheheoHu/pybmd",
+        "from": "v2026.5.0",
+        "to": "v2026.6.0",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-10T06:57:59Z",
+        "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
+        "summary": "Adds Resolve 21.2.1 methods for remote rendering, timeline lookup and folder renaming. Render job listings now return typed objects. Code that indexes the old dictionaries needs updating.",
+        "changes": [
+          "Adds Resolve 21.2.1 methods for remote rendering, timeline lookup and folder renaming.",
+          "Render job listings now return typed objects. Code that indexes the old dictionaries needs updating."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0"
+          }
+        ]
+      },
       {
         "name": "WheheoHu/pybmd",
         "url": "https://github.com/WheheoHu/pybmd",
@@ -141,6 +163,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.30",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.30"

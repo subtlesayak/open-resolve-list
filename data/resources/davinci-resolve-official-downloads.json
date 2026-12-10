@@ -21,8 +21,8 @@
     "official",
     "video editor"
   ],
-  "description": "Official Resolve and Studio 21.2 downloads, release notes linked below. Python/advanced scripting now requires Studio. Mac requires Apple Silicon and macOS 15+. Back up projects before upgrading; 21.2 projects cannot reopen in 20.3.2.",
-  "display_description": "Official Resolve and Studio 21.2 downloads, release notes linked below. Python/advanced scripting now requires Studio. Mac requires Apple Silicon and macOS 15+. Back up projects before upgrading; 21.2 projects cannot reopen in 20.3.2.",
+  "description": "Official Resolve and Studio 21.2.1 downloads and release notes. Adds support for up to 2,048 audio bus channels, Panasonic V-Gamut and V-Log in RW2 photos, and multiple audio and effects fixes. Advanced scripting requires Studio. Mac builds require Apple Silicon and macOS 15 or later.",
+  "display_description": "Official Resolve and Studio 21.2.1 downloads and release notes. Adds support for up to 2,048 audio bus channels, Panasonic V-Gamut and V-Log in RW2 photos, and multiple audio and effects fixes. Advanced scripting requires Studio. Mac builds require Apple Silicon and macOS 15 or later.",
   "access": "🆓 Free edition; 💰 Studio license",
   "accessGroup": "mixed",
   "platforms": [
@@ -33,8 +33,8 @@
   "platform_notes": "🪟 Windows · 🍎 macOS · 🐧 Linux",
   "display_platforms": "🪟 Windows · 🍎 macOS · 🐧 Linux",
   "display_platform_notes": "",
-  "platform_source": "https://www.blackmagicdesign.com/support/readme/801a108506a54a908ffcd497f13b60de",
-  "platform_checked_at": "2026-11-06",
+  "platform_source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+  "platform_checked_at": "2026-12-10",
   "research_snapshot": null,
   "stars": null,
   "last_pushed_at": null,
@@ -46,8 +46,8 @@
     ],
     "resolve": [
       {
-        "min": "21.2",
-        "max": "21.2"
+        "min": "21.2.1",
+        "max": "21.2.1"
       }
     ],
     "architectures": [],
@@ -62,34 +62,34 @@
     "name": "DaVinci Resolve — official downloads",
     "url": "https://www.blackmagicdesign.com/products/davinciresolve",
     "kind": "vendor-version",
-    "version": "21.2",
-    "source": "https://www.blackmagicdesign.com/support/readme/801a108506a54a908ffcd497f13b60de",
-    "date": "2026-11-05T07:00:11.000Z",
+    "version": "21.2.1",
+    "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+    "date": "2026-12-02",
     "date_kind": "release",
-    "checked_at": "2026-11-06T08:18:50.375Z",
-    "note": "Original source reviewed; catalogue review date is separate from the release date."
+    "checked_at": "2026-12-10T10:06:30.815Z",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
-      "field": "platforms",
-      "level": "documented",
-      "source": "https://www.blackmagicdesign.com/support/readme/62817b75bdf744718e93909ca6d58f0d",
-      "checked_at": "2026-10-08T09:11:00.642Z",
-      "note": "Provider-listed platforms; see limitations and exact builds."
-    },
-    {
       "field": "version",
       "level": "documented",
-      "source": "https://www.blackmagicdesign.com/support/readme/801a108506a54a908ffcd497f13b60de",
-      "checked_at": "2026-11-06T08:18:50.375Z",
-      "note": "Recorded version evidence, not installation testing."
+      "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+      "checked_at": "2026-12-10",
+      "note": "Version verified in the provider release notes."
+    },
+    {
+      "field": "platforms",
+      "level": "documented",
+      "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+      "checked_at": "2026-12-10",
+      "note": "Official release notes list Windows, macOS and Linux."
     },
     {
       "field": "requirements",
       "level": "documented",
-      "source": "https://www.blackmagicdesign.com/support/readme/62817b75bdf744718e93909ca6d58f0d",
-      "checked_at": "2026-10-08T09:11:00.642Z",
-      "note": "Current host release; does not establish third-party plugin compatibility."
+      "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+      "checked_at": "2026-12-10",
+      "note": "macOS requires Apple Silicon and macOS 15 or later. Check the official release notes for the requirements on each platform."
     }
   ],
   "unknownFields": [
@@ -99,6 +99,75 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "DaVinci Resolve — official downloads",
+      "display_name": "DaVinci Resolve — official downloads",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "from": "21.2",
+      "to": "21.2.1",
+      "release": "v1.34",
+      "catalogue_date": "2026-12-10",
+      "upstream_date": "2026-12-02",
+      "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+      "summary": "Adds Blackmagic Ambisonic Microphone support in Studio. Supports sixth- and seventh-order ambisonics in Studio.",
+      "changes": [
+        "Adds Blackmagic Ambisonic Microphone support in Studio.",
+        "Supports sixth- and seventh-order ambisonics in Studio.",
+        "Raises the audio bus limit to 2,048 channels.",
+        "Uses the omnidirectional channel when previewing ambisonic sources from the media pool in Studio.",
+        "Reads higher-order ambisonics from CAF files in Studio.",
+        "Reads Panasonic V-Gamut and V-Log from RW2 photos.",
+        "Adds Smart Bin criteria and filters for Super Scale clips.",
+        "Enables vertical Dolby Vision timelines for Studio IMF workflows.",
+        "Expands the Studio AI Assistant MCP with skills and deeper integration.",
+        "Improves playback of spanned clips.",
+        "Refreshes the project media location when switching projects.",
+        "Adds an application menu command to create an audio keyframe.",
+        "Fixes automatic audio sync for paired left and right mono files.",
+        "Fixes interactions between clip EQ and other clip effects.",
+        "Fixes Studio Music Editor retiming on very short clips.",
+        "Fixes ripple deletion of silence that overlaps a transition.",
+        "Preserves iPhone spatial audio instead of importing it as four mono tracks in Studio.",
+        "Corrects muting on Studio tracks containing iPhone spatial audio.",
+        "Corrects audio problems in media-managed timelines.",
+        "Refreshes the Edit sizing palette as playback moves between clips.",
+        "Clears leftover Power Windows after pasting grades.",
+        "Removes formatting when exporting SRT with formatting disabled.",
+        "Corrects the global defocus control in Resolve FX Lens Flare.",
+        "Corrects Glow output with non-square pixels.",
+        "Improves the adjustment range for Resolve FX Detail Recovery.",
+        "Fixes Film Look Creator flicker on the Fusion page in Studio.",
+        "Addresses HDR Vivid problems in Studio IMF supplemental packages.",
+        "Fixes multilayer Fusion EXR export with timecode enabled.",
+        "Restores the Fusion overlay context menu in the Edit viewer.",
+        "Corrects the right-eye output of Fusion transitions in stereo 3D.",
+        "Fixes Studio Magic Mask render-in-place on keyframed nodes.",
+        "Corrects KeyKode and record filename data burn-ins.",
+        "Stops RED clips re-uploading to Blackmagic Cloud after a relaunch.",
+        "Keeps Cloud project settings when applying a settings preset.",
+        "Corrects HDR10 brightness metadata in HEVC outputs.",
+        "Fixes pinch-to-zoom in the Photo viewer.",
+        "Addresses several Windows ASIO audio issues.",
+        "Fixes Windows voiceover recording with some USB headsets.",
+        "Restores the media pool in affected vertical timeline layouts.",
+        "Fixes a hang when selecting timelines with many compound clips.",
+        "Fixes a hang when trimming the start of clips with Voice Isolation.",
+        "Fixes OpenCL discovery with custom Windows installation paths.",
+        "Includes scripting API improvements in Studio.",
+        "Corrects the frame rate of captures above HD.",
+        "Includes general performance and stability fixes."
+      ],
+      "changelogs": [
+        {
+          "label": "Official Resolve release notes",
+          "url": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377"
+        },
+        {
+          "label": "Official Resolve Studio release notes",
+          "url": "https://www.blackmagicdesign.com/support/readme/26c0f3fee6c042a09b025c5d14accb01"
+        }
+      ]
+    },
     {
       "name": "DaVinci Resolve — official downloads",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",

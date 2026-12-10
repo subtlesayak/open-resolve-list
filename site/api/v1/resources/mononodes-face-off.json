@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "mononodes-face-off",
+    "name": "MONONODES Face-Off",
+    "creator": "MONONODES",
+    "url": "https://mononodes.com/face-off/",
+    "origin": "external",
+    "official": false,
+    "reference": false,
+    "category": "Community discoveries",
+    "kind": "ofx",
+    "tasks": [
+      "color"
+    ],
+    "tags": [
+      "skin tone",
+      "face detection",
+      "shot matching",
+      "vectorscope",
+      "false color"
+    ],
+    "description": "OFX plugin that detects faces and lines them up at similar sizes for skin-tone comparisons. Includes face-only scopes and heatmaps. Requires an NVIDIA RTX GPU on Windows or Apple Silicon on macOS.",
+    "access": "Time-limited demo and paid full version",
+    "accessGroup": "mixed",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "platformNotes": "Resolve Studio 20 or later. Windows requires NVIDIA RTX. macOS requires Apple Silicon.",
+    "requirements": {
+      "editions": [
+        "Studio"
+      ],
+      "resolve": [
+        {
+          "min": "20",
+          "edition": "Studio"
+        }
+      ],
+      "architectures": [
+        "arm64",
+        "x64"
+      ],
+      "gpu": "Windows requires an NVIDIA RTX GPU. macOS requires Apple Silicon.",
+      "processing": "local",
+      "pricing": "one-time",
+      "account": "unknown",
+      "dependencies": null,
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "requirements",
+        "level": "documented",
+        "source": "https://mononodes.com/face-off/",
+        "checked_at": "2026-12-10",
+        "note": "Resolve Studio 20 or later. Windows requires NVIDIA RTX. macOS requires Apple Silicon."
+      },
+      {
+        "field": "platforms",
+        "level": "documented",
+        "source": "https://mononodes.com/face-off/",
+        "checked_at": "2026-12-10",
+        "note": "The provider lists Windows and macOS."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://mononodes.com/",
+        "checked_at": "2026-12-10",
+        "note": "Provider announcement confirms the release date."
+      }
+    ],
+    "unknownFields": [],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "MONONODES Face-Off",
+      "url": "https://mononodes.com/face-off/",
+      "kind": "vendor-version",
+      "version": "1.0 (demo label)",
+      "source": "https://mononodes.com/face-off/",
+      "date": "2026-11-02",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Version label verified on the product page. Release date from the provider announcement."
+    },
+    "releaseDate": "2026-11-02",
+    "activityDate": null,
+    "stars": null,
+    "metadataChecked": null,
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      }
+    ]
+  }
+}

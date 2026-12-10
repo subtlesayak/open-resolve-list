@@ -68,12 +68,12 @@
     "name": "CrossFlow",
     "url": "https://nablast.com/",
     "kind": "vendor-version",
-    "version": "1.2.1",
-    "source": "https://nablast.com/release-notes/#v1-2-1",
-    "date": "2026-11-19",
+    "version": "1.2.2",
+    "source": "https://nablast.com/release-notes/#v1-2-2",
+    "date": "2026-12-01",
     "date_kind": "release",
-    "checked_at": "2026-11-29T19:53:20.063Z",
-    "note": "Original provider source reviewed."
+    "checked_at": "2026-12-10T10:06:30.815Z",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -93,9 +93,9 @@
     {
       "field": "version",
       "level": "documented",
-      "source": "https://nablast.com/release-notes/#v1-2-1",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider evidence."
+      "source": "https://nablast.com/release-notes/#v1-2-2",
+      "checked_at": "2026-12-10",
+      "note": "Version verified in the provider release notes."
     }
   ],
   "unknownFields": [
@@ -104,6 +104,29 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "CrossFlow",
+      "display_name": "CrossFlow",
+      "url": "https://nablast.com/",
+      "from": "1.2.1",
+      "to": "1.2.2",
+      "release": "v1.34",
+      "catalogue_date": "2026-12-10",
+      "upstream_date": "2026-12-01",
+      "source": "https://nablast.com/release-notes/#v1-2-2",
+      "summary": "Stops transcoding unused parts of nested sequences and preserves them for later relinking. Keeps locked tracks locked after replacement. Waits for Media Encoder to load large projects.",
+      "changes": [
+        "Stops transcoding unused parts of nested sequences and preserves them for later relinking.",
+        "Keeps locked tracks locked after replacement. Waits for Media Encoder to load large projects.",
+        "Corrects a one-frame transcode offset on 23.976, 29.97 and 59.94 fps sequences."
+      ],
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://nablast.com/release-notes/#v1-2-2"
+        }
+      ]
+    },
     {
       "name": "CrossFlow",
       "display_name": "CrossFlow",

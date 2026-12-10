@@ -60,16 +60,9 @@
       {
         "field": "version",
         "level": "documented",
-        "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.16",
-        "checked_at": "2026-11-14T07:53:12.819Z",
-        "note": "Provider release evidence."
-      },
-      {
-        "field": "version",
-        "level": "documented",
-        "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.17",
-        "checked_at": "2026-11-21",
-        "note": "Original provider release notes reviewed; not independently installation-tested."
+        "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
+        "checked_at": "2026-12-10",
+        "note": "Version verified in the provider release notes."
       }
     ],
     "unknownFields": [
@@ -84,18 +77,41 @@
       "name": "DhaliwalX/fotufilm-engine",
       "url": "https://github.com/DhaliwalX/fotufilm-engine",
       "kind": "stable-release",
-      "version": "v1.17",
-      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.17",
-      "date": "2026-11-16T00:07:15Z",
-      "checked_at": "2026-11-21",
+      "version": "v1.19",
+      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
+      "date": "2026-12-09T23:48:41Z",
+      "checked_at": "2026-12-10T10:06:30.815Z",
       "date_kind": "release",
-      "note": "Original provider release notes reviewed; not independently installation-tested."
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-16T00:07:15Z",
-    "activityDate": "2026-11-16T00:07:15Z",
-    "stars": 231,
-    "metadataChecked": "2026-11-29T08:10:35.742Z",
+    "releaseDate": "2026-12-09T23:48:41Z",
+    "activityDate": "2026-12-10T03:15:39Z",
+    "stars": 241,
+    "metadataChecked": "2026-12-10T09:58:25.520Z",
     "history": [
+      {
+        "name": "DhaliwalX/fotufilm-engine",
+        "display_name": "fotufilm-engine",
+        "url": "https://github.com/DhaliwalX/fotufilm-engine",
+        "from": "v1.17",
+        "to": "v1.19",
+        "release": "v1.34",
+        "catalogue_date": "2026-12-10",
+        "upstream_date": "2026-12-09T23:48:41Z",
+        "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
+        "summary": "Lets one frame or a whole scanned roll share film and scan settings. Adds generic C-41 and black-and-white stocks and finer controls for color balance, exposure and noise.",
+        "changes": [
+          "Lets one frame or a whole scanned roll share film and scan settings.",
+          "Adds generic C-41 and black-and-white stocks and finer controls for color balance, exposure and noise.",
+          "Adds an optional Vogel GPU renderer to the macOS Apple Silicon app and Resolve plugin."
+        ],
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19"
+          }
+        ]
+      },
       {
         "name": "DhaliwalX/fotufilm-engine",
         "url": "https://github.com/DhaliwalX/fotufilm-engine",
@@ -268,6 +284,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      },
       {
         "version": "v1.31",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.31"

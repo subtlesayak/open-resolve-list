@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "wip-cine-lens",
+    "name": "WIP Cine Lens",
+    "creator": "anukalp.wip",
+    "url": "https://anukalpwip.com/plugins/cine-lens/",
+    "origin": "external",
+    "official": false,
+    "reference": false,
+    "category": "Community discoveries",
+    "kind": "fuse",
+    "tasks": [
+      "fusion",
+      "color"
+    ],
+    "tags": [
+      "cinema lens emulation",
+      "lens flare",
+      "bokeh",
+      "halation",
+      "film grain",
+      "anamorphic",
+      "gpu"
+    ],
+    "description": "GPU-based Edit-page effect with six cinema lens looks, shaped bokeh, flare, halation and grain. Uses a Fusion Fuse and a DRFX package. The provider documents Resolve 21 Free and Studio, with testing reported on macOS.",
+    "access": "Paid one-time purchase for the listed version",
+    "accessGroup": "paid",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "platformNotes": "Provider reports macOS testing. Windows is listed with a December 10 NVIDIA fix.",
+    "requirements": {
+      "editions": [
+        "Free",
+        "Studio"
+      ],
+      "resolve": [
+        {
+          "min": "21",
+          "edition": "Free"
+        },
+        {
+          "min": "21",
+          "edition": "Studio"
+        }
+      ],
+      "architectures": [],
+      "gpu": "GPU-based effect.",
+      "processing": "local",
+      "pricing": "one-time",
+      "account": "unknown",
+      "dependencies": null,
+      "installation": "Install both the Fuse and DRFX files, then restart Resolve."
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "level": "documented",
+        "source": "https://anukalpwip.com/plugins/cine-lens/",
+        "checked_at": "2026-12-10",
+        "note": "macOS and Windows are listed. The provider reports testing on macOS."
+      },
+      {
+        "field": "requirements",
+        "level": "documented",
+        "source": "https://anukalpwip.com/plugins/cine-lens/",
+        "checked_at": "2026-12-10",
+        "note": "Resolve 21 Free and Studio. Both package files are required."
+      },
+      {
+        "field": "version",
+        "level": "documented",
+        "source": "https://anukalpwip.com/plugins/cine-lens/",
+        "checked_at": "2026-12-10",
+        "note": "Version 1.0.1 includes a Windows NVIDIA rendering fix."
+      }
+    ],
+    "unknownFields": [
+      "architecture"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "WIP Cine Lens",
+      "url": "https://anukalpwip.com/plugins/cine-lens/",
+      "kind": "vendor-version",
+      "version": "1.0.1",
+      "source": "https://anukalpwip.com/plugins/cine-lens/",
+      "date": "2026-12-10",
+      "date_kind": "release",
+      "checked_at": "2026-12-10",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": "2026-12-10",
+    "activityDate": null,
+    "stars": null,
+    "metadataChecked": null,
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.34",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"
+      }
+    ]
+  }
+}

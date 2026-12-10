@@ -821,9 +821,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.11.0",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -1138,6 +1138,13 @@
           "source": "https://github.com/psygreg/autoresolvedeb/commit/a914f425e800862f3f1fbee4ba0f840a57f5be57",
           "checked_at": "2026-11-23",
           "note": "Reviewed the original provider source comparison."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+          "checked_at": "2026-12-10",
+          "note": "Source change reviewed on the provider repository."
         }
       ]
     },
@@ -1316,9 +1323,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.1.2",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -2097,7 +2104,7 @@
         "pricing": "free",
         "account": "not-required",
         "dependencies": "Bundled FFmpeg; Windows GUI needs WebView2; Linux GUI needs GTK 3 and WebKitGTK 4.1, glibc 2.38+.",
-        "installation": "Portable downloads; macOS 12+ beta builds are not notarized."
+        "installation": "Portable downloads. The provider offers signed and notarized macOS builds for Apple Silicon and Intel."
       },
       "tasks": [
         "media"
@@ -2110,13 +2117,6 @@
       "accessGroup": "free",
       "evidence": [
         {
-          "field": "platforms",
-          "level": "documented",
-          "source": "https://github.com/laurentchicoine/braw-pack",
-          "checked_at": "2026-10-26",
-          "note": "Original provider documentation reviewed; limitations are stated in the description."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/laurentchicoine/braw-pack",
@@ -2126,9 +2126,23 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v0.5.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
+          "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
+        },
+        {
+          "field": "installation",
+          "level": "documented",
+          "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+          "checked_at": "2026-12-10",
+          "note": "The first stable release includes signed and notarized Apple Silicon and Intel builds."
+        },
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://github.com/laurentchicoine/braw-pack/releases/tag/v1.0.0",
+          "checked_at": "2026-12-10",
+          "note": "Downloads are provided for Windows, Linux, Apple Silicon and Intel Macs."
         }
       ]
     },
@@ -2630,6 +2644,64 @@
           "source": "https://gitlab.com/WeSuckLess/Reactor/-/blob/master/Atoms/com.JacobDanell.ChromaCompress/com.JacobDanell.ChromaCompress.atom",
           "checked_at": "2026-09-15",
           "note": "Fusion Fuse for soft-knee chroma compression with directional targets, per-channel strength and a matte view. Reactor declares package version 1.1, while the embedded changelog mentions 1.2; that discrepancy is unresolved."
+        }
+      ]
+    },
+    {
+      "url": "https://ciaro.pro/davinci-resolve",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [
+          "arm64",
+          "x64"
+        ],
+        "gpu": null,
+        "processing": "cloud",
+        "pricing": "mixed",
+        "account": "required",
+        "dependencies": null,
+        "installation": "Install the platform package, then open Ciaro Pro in Workspace → Workflow Integrations and connect your account."
+      },
+      "tasks": [
+        "editing",
+        "workflow"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "accessGroup": "mixed",
+      "evidence": [
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://ciaro.pro/davinci-resolve",
+          "checked_at": "2026-12-10",
+          "note": "Windows and macOS installers. macOS supports Apple Silicon and Intel."
+        },
+        {
+          "field": "editions",
+          "level": "documented",
+          "source": "https://ciaro.pro/davinci-resolve",
+          "checked_at": "2026-12-10",
+          "note": "Provider explicitly requires Resolve Studio."
+        },
+        {
+          "field": "account",
+          "level": "documented",
+          "source": "https://ciaro.pro/davinci-resolve",
+          "checked_at": "2026-12-10",
+          "note": "A Ciaro account is required. Generation uses workspace credits."
+        },
+        {
+          "field": "pricing",
+          "level": "documented",
+          "source": "https://ciaro.pro/pricing",
+          "checked_at": "2026-12-10",
+          "note": "Provider lists free and paid plans. Confirm integration access for your plan."
         }
       ]
     },
@@ -3266,9 +3338,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/compander/releases/tag/v0.1.4",
-          "checked_at": "2026-10-08T09:11:00.642Z",
-          "note": "Recorded provider release evidence, not installation testing."
+          "source": "https://github.com/stoatworks-labs/compander/releases/tag/v0.1.5",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -3525,9 +3597,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://nablast.com/release-notes/#v1-2-1",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "source": "https://nablast.com/release-notes/#v1-2-2",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -4532,6 +4604,13 @@
           "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/f080b08ac1fd6f6d54b43c697a0383227c5de586",
           "checked_at": "2026-11-21",
           "note": "Current setup targets Resolve 21.2 build 6. This is the container target, not a promise about all earlier installers."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/M45-Software/DaVinci-Resolve-Container/commit/7f451f6de8403d642ec2cda70317bc13cee2ffb0",
+          "checked_at": "2026-12-10",
+          "note": "Source change reviewed on the provider repository."
         }
       ]
     },
@@ -4842,9 +4921,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.7.4",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.38",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -4914,8 +4993,8 @@
         ],
         "resolve": [
           {
-            "min": "21.2",
-            "max": "21.2"
+            "min": "21.2.1",
+            "max": "21.2.1"
           }
         ],
         "architectures": [],
@@ -4937,25 +5016,25 @@
       "accessGroup": "mixed",
       "evidence": [
         {
-          "field": "platforms",
-          "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/62817b75bdf744718e93909ca6d58f0d",
-          "checked_at": "2026-10-08T09:11:00.642Z",
-          "note": "Provider-listed platforms; see limitations and exact builds."
-        },
-        {
           "field": "version",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/801a108506a54a908ffcd497f13b60de",
-          "checked_at": "2026-11-06T08:18:50.375Z",
-          "note": "Recorded version evidence, not installation testing."
+          "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
+        },
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+          "checked_at": "2026-12-10",
+          "note": "Official release notes list Windows, macOS and Linux."
         },
         {
           "field": "requirements",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/62817b75bdf744718e93909ca6d58f0d",
-          "checked_at": "2026-10-08T09:11:00.642Z",
-          "note": "Current host release; does not establish third-party plugin compatibility."
+          "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
+          "checked_at": "2026-12-10",
+          "note": "macOS requires Apple Silicon and macOS 15 or later. Check the official release notes for the requirements on each platform."
         }
       ]
     },
@@ -5047,9 +5126,9 @@
         {
           "field": "reference scope",
           "level": "documented",
-          "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1726642810000",
-          "checked_at": "2026-09-08",
-          "note": "Official support feed title and description reviewed; destination returned successfully. Reference documentation, not installation testing or current software compatibility."
+          "source": "https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000",
+          "checked_at": "2026-12-10",
+          "note": "Official support listing reviewed. The listing date describes the reference, with no numbered edition recorded."
         }
       ]
     },
@@ -5157,18 +5236,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/tetsutaroh0/DaVinci-Resolve-TextPlus-Style-Gallery/releases/tag/v1.1.0",
-          "checked_at": "2026-09-15T11:10:28.438Z",
-          "note": "Recorded version evidence, not installation testing."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/tetsutaroh0/DaVinci-Resolve-TextPlus-Style-Gallery#readme",
           "checked_at": "2026-09-15",
           "note": "Lua gallery for capturing and reapplying Text+ styles while preserving the text. Offers 100 slots, thumbnails, shading/gradient styles and a JSON library. Installation paths are documented for Windows and macOS; exact Resolve edition/version requirements are not established."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/tetsutaroh0/DaVinci-Resolve-TextPlus-Style-Gallery/releases/tag/v1.3.3",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -7214,18 +7293,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/oliwiergesla/editorscripts/releases/tag/v1.1.1",
-          "checked_at": "2026-09-15T05:06:04.860Z",
-          "note": "Recorded version evidence, not installation testing."
-        },
-        {
           "field": "Resolve edition and version range",
           "level": "documented",
           "source": "https://github.com/oliwiergesla/editorscripts#readme",
           "checked_at": "2026-09-06",
           "note": "Structured from the existing source-backed catalogue description; no new installation test: Lua workflow suite for marker reports, stills, renaming, reframing, nodes, settings, and script launching. Resolve Studio 20+."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/oliwiergesla/editorscripts/releases/tag/v1.2.0",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -7801,25 +7880,18 @@
           "note": "Original provider release notes for 26.9.17."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://fcp2aaf.com/changelog/",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://fcp2aaf.com/changelog/",
-          "checked_at": "2026-11-21",
-          "note": "Explicit provider version; no date is inferred when absent."
-        },
-        {
           "field": "architecture",
           "level": "documented",
           "source": "https://fcp2aaf.com/changelog/",
           "checked_at": "2026-11-29T19:53:20.063Z",
           "note": "Provider published an Intel build of 26.11.03 on November 22, 2026."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://fcp2aaf.com/changelog/",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -8309,9 +8381,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.6",
-          "checked_at": "2026-10-08T09:11:00.642Z",
-          "note": "Recorded provider release evidence, not installation testing."
+          "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.7",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -8555,16 +8627,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.16",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.17",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
+          "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -9178,12 +9243,7 @@
       "url": "https://www.blackmagicdesign.com/products/fusion",
       "requirements": {
         "editions": [],
-        "resolve": [
-          {
-            "min": "21.1",
-            "max": "21.1"
-          }
-        ],
+        "resolve": [],
         "architectures": [],
         "gpu": null,
         "processing": "unknown",
@@ -9203,25 +9263,25 @@
       "accessGroup": "paid",
       "evidence": [
         {
-          "field": "platforms",
-          "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/7aaa03ea8f2d4a3794d1b9accb2a71d8",
-          "checked_at": "2026-10-08T09:11:00.642Z",
-          "note": "Provider-listed platforms; see limitations and exact builds."
-        },
-        {
           "field": "version",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/b9f8f52968a645a7afd796524d5afb03",
-          "checked_at": "2026-11-06T08:18:50.375Z",
-          "note": "Recorded version evidence, not installation testing."
+          "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
+        },
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+          "checked_at": "2026-12-10",
+          "note": "Official release notes list Windows, macOS and Linux."
         },
         {
           "field": "requirements",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/7aaa03ea8f2d4a3794d1b9accb2a71d8",
-          "checked_at": "2026-10-08T09:11:00.642Z",
-          "note": "Current host release; does not establish third-party plugin compatibility."
+          "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
+          "checked_at": "2026-12-10",
+          "note": "macOS requires Apple Silicon and macOS 15 or later. Check the official release notes for the requirements on each platform."
         }
       ]
     },
@@ -10138,7 +10198,7 @@
         "resolve": [],
         "architectures": [],
         "gpu": null,
-        "processing": "unknown",
+        "processing": "hybrid",
         "pricing": "unknown",
         "account": "unknown",
         "dependencies": null,
@@ -10163,9 +10223,16 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://docs.getjumper.io/release-notes/macos",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
+        },
+        {
+          "field": "processing",
+          "level": "documented",
+          "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
+          "checked_at": "2026-12-10",
+          "note": "Analysis runs locally. Remote View optionally shares footage and search through a browser link."
         }
       ]
     },
@@ -10686,18 +10753,18 @@
           "note": "Sorts original DJI Osmo Pocket 4P, 4 and 3 footage into folders by documented Log/HLG/Normal profile, resolution, frame rate and slow motion before grading. Moves files without re-encoding and can undo sorting. Sort before editing: existing projects need relinking afterward. Edited clips without DJI metadata remain unknown."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://logsortie.com/changelog/",
-          "checked_at": "2026-11-21",
-          "note": "Provider gives November 2026 without an exact release day."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://logsortie.com/",
           "checked_at": "2026-11-21",
           "note": "Sorts original DJI Osmo Pocket 4P, 4 and 3 footage into folders by documented Log/HLG/Normal profile, resolution, frame rate and slow motion before grading. Moves files without re-encoding and can undo sorting. Sort before editing: existing projects need relinking afterward. Edited clips without DJI metadata remain unknown."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://logsortie.com/changelog/",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -11655,6 +11722,229 @@
       "evidence": []
     },
     {
+      "url": "https://mononodes.com/dctl-finder/",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "min": "21.1",
+            "max": "21.1",
+            "edition": "Studio"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "local",
+        "pricing": "one-time",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": "Run the included Lua installer, then open DCTL Finder from Workspace → Scripts → Color."
+      },
+      "tasks": [
+        "color",
+        "workflow"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "accessGroup": "paid",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://mononodes.com/dctl-finder/",
+          "checked_at": "2026-12-10",
+          "note": "Provider reports testing on Resolve Studio 21.1."
+        },
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://mononodes.com/dctl-finder/",
+          "checked_at": "2026-12-10",
+          "note": "The provider lists Windows and macOS."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://mononodes.com/",
+          "checked_at": "2026-12-10",
+          "note": "Provider announcement confirms the release date."
+        }
+      ]
+    },
+    {
+      "url": "https://mononodes.com/mono-render-monitor/",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "min": "18",
+            "edition": "Studio"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "hybrid",
+        "pricing": "free",
+        "account": "not-required",
+        "dependencies": null,
+        "installation": "Install the Lua script and launch it from Workspace → Scripts."
+      },
+      "tasks": [
+        "workflow",
+        "delivery"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://mononodes.com/mono-render-monitor/",
+          "checked_at": "2026-12-10",
+          "note": "Provider requires Resolve Studio 18 or later."
+        },
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://mononodes.com/mono-render-monitor/",
+          "checked_at": "2026-12-10",
+          "note": "The provider lists Windows and macOS."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://mononodes.com/",
+          "checked_at": "2026-12-10",
+          "note": "Provider announcement confirms the release date."
+        },
+        {
+          "field": "processing",
+          "level": "documented",
+          "source": "https://mononodes.com/mono-render-monitor/",
+          "checked_at": "2026-12-10",
+          "note": "The render runs in Resolve. Monitoring sends render progress to Firebase. The script has an option to omit output filenames."
+        }
+      ]
+    },
+    {
+      "url": "https://mononodes.com/split-screen/",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "min": "21.1",
+            "max": "21.1",
+            "edition": "Studio"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "local",
+        "pricing": "one-time",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": "Run the included Lua installer, then open MONO Split Screen from Workspace → Scripts."
+      },
+      "tasks": [
+        "editing",
+        "fusion"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "accessGroup": "paid",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://mononodes.com/split-screen/",
+          "checked_at": "2026-12-10",
+          "note": "Provider reports testing on Resolve Studio 21.1."
+        },
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://mononodes.com/split-screen/",
+          "checked_at": "2026-12-10",
+          "note": "The provider lists Windows and macOS."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://mononodes.com/",
+          "checked_at": "2026-12-10",
+          "note": "Provider announcement confirms the release date."
+        }
+      ]
+    },
+    {
+      "url": "https://mononodes.com/face-off/",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "min": "20",
+            "edition": "Studio"
+          }
+        ],
+        "architectures": [
+          "arm64",
+          "x64"
+        ],
+        "gpu": "Windows requires an NVIDIA RTX GPU. macOS requires Apple Silicon.",
+        "processing": "local",
+        "pricing": "one-time",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "accessGroup": "mixed",
+      "evidence": [
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://mononodes.com/face-off/",
+          "checked_at": "2026-12-10",
+          "note": "Resolve Studio 20 or later. Windows requires NVIDIA RTX. macOS requires Apple Silicon."
+        },
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://mononodes.com/face-off/",
+          "checked_at": "2026-12-10",
+          "note": "The provider lists Windows and macOS."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://mononodes.com/",
+          "checked_at": "2026-12-10",
+          "note": "Provider announcement confirms the release date."
+        }
+      ]
+    },
+    {
       "url": "https://mononodes.com/look-lab-print-ofx/",
       "requirements": {
         "editions": [
@@ -12221,6 +12511,13 @@
           "source": "https://github.com/nikita-petrovich/np-public-dctl#readme",
           "checked_at": "2026-11-21",
           "note": "Provider documents Studio 19.1+ and NVIDIA or Apple Silicon."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/nikita-petrovich/np-public-dctl/commit/6c79172dbaff25f71d3b441f9bc06427d36b0a00",
+          "checked_at": "2026-12-10",
+          "note": "Source change reviewed on the provider repository."
         }
       ]
     },
@@ -12562,18 +12859,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.8.3",
-          "checked_at": "2026-11-06T08:18:50.375Z",
-          "note": "Recorded version evidence, not installation testing."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/OSideMedia/oside-resolve-mcp#readme",
           "checked_at": "2026-09-15",
           "note": "MCP workflow that builds Resolve projects from JSON manifests and a user-supplied DRP template: bins, ordered timelines, markers, narration and CDL look data. Requires Resolve Studio; provider documents Studio 21.1 checks on macOS. Includes read-back acceptance checks, with no service account required for the local server."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/OSideMedia/oside-resolve-mcp/releases/tag/v0.10.0",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -13483,9 +13780,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.5.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
+          "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -14001,9 +14298,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/September-2026-Bundle",
-          "checked_at": "2026-09-15T05:06:04.860Z",
-          "note": "Recorded version evidence, not installation testing."
+          "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -14750,6 +15047,35 @@
       ]
     },
     {
+      "url": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "learning",
+        "development"
+      ],
+      "platforms": [],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "reference scope",
+          "level": "documented",
+          "source": "https://orkas.ai/blog/davinci-resolve-mcp/?lang=en",
+          "checked_at": "2026-12-10",
+          "note": "The guide summarizes maintainer records. Exact support depends on the individual bridge and Resolve setup."
+        }
+      ]
+    },
+    {
       "url": "https://github.com/OlliV/resolve-hui-tc-updater",
       "requirements": {
         "editions": [],
@@ -15273,6 +15599,13 @@
           "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/b85f76e79c605782eff44ffd6d5e8a60f2a6e5ee",
           "checked_at": "2026-11-21",
           "note": "Reviewed source revision, not a published software release."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/e3b532291c410bfe495ced71a6b195b0fab58ccd",
+          "checked_at": "2026-12-10",
+          "note": "Source change reviewed on the provider repository."
         }
       ]
     },
@@ -15356,25 +15689,18 @@
           "note": "One-time major-version license; seven-day trial. Paid use permits up to ten consecutive days offline between successful checks. Optional OpenWeather usage is separate."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
-          "checked_at": "2026-11-21",
-          "note": "Provider history identifies 1.1.27, build 202611191. No date is inferred from the build label."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/download-windows",
-          "checked_at": "2026-11-21",
-          "note": "Windows download page explicitly lists 1.1.27 and build 202611191 and states that the version/license are shared with macOS."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
           "checked_at": "2026-11-21",
           "note": "Builds editable activity-data gauges in Resolve from FIT files, including pace, speed, heart rate, power and route. Supports local FIT import on Apple Silicon macOS and Windows x64. Paid one-time major-version license with a seven-day trial. Activation and periodic license checks need internet; optional weather sends activity location/time to OpenWeather and may incur separate charges."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -16387,9 +16713,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.2",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -16568,9 +16894,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.6.0",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Provider version evidence."
+          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -17127,9 +17453,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.4.4",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.0",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -18620,9 +18946,9 @@
         {
           "field": "version",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.6",
-          "checked_at": "2026-09-26T00:00:00Z",
-          "note": "Recorded provider release evidence, not installation testing."
+          "source": "https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.7",
+          "checked_at": "2026-12-10",
+          "note": "Version verified in the provider release notes."
         }
       ]
     },
@@ -19808,6 +20134,64 @@
           "source": "https://www.blackmagicdesign.com/support/",
           "checked_at": "2026-09-08",
           "note": "Video URL and subject supplied by the official BMD support document feed. Vimeo returned 403 to the automated page request; playback has not been verified."
+        }
+      ]
+    },
+    {
+      "url": "https://anukalpwip.com/plugins/cine-lens/",
+      "requirements": {
+        "editions": [
+          "Free",
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "min": "21",
+            "edition": "Free"
+          },
+          {
+            "min": "21",
+            "edition": "Studio"
+          }
+        ],
+        "architectures": [],
+        "gpu": "GPU-based effect.",
+        "processing": "local",
+        "pricing": "one-time",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": "Install both the Fuse and DRFX files, then restart Resolve."
+      },
+      "tasks": [
+        "fusion",
+        "color"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "accessGroup": "paid",
+      "evidence": [
+        {
+          "field": "platforms",
+          "level": "documented",
+          "source": "https://anukalpwip.com/plugins/cine-lens/",
+          "checked_at": "2026-12-10",
+          "note": "macOS and Windows are listed. The provider reports testing on macOS."
+        },
+        {
+          "field": "requirements",
+          "level": "documented",
+          "source": "https://anukalpwip.com/plugins/cine-lens/",
+          "checked_at": "2026-12-10",
+          "note": "Resolve 21 Free and Studio. Both package files are required."
+        },
+        {
+          "field": "version",
+          "level": "documented",
+          "source": "https://anukalpwip.com/plugins/cine-lens/",
+          "checked_at": "2026-12-10",
+          "note": "Version 1.0.1 includes a Windows NVIDIA rendering fix."
         }
       ]
     },
