@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Open Resolve List — new tools and updates</title><link>https://subtlesayak.github.io/open-resolve-list/</link><description>New catalogue additions and recorded provider updates, grouped by catalogue release.</description><item><title>v1.34 - Resolve 21.2.1 and verified provider updates</title><link>https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34</link><guid isPermaLink="true">https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34</guid><pubDate>Thu, 10 Dec 2026 10:06:30 GMT</pubDate><description>## Verified provider updates
+<rss version="2.0"><channel><title>Open Resolve List — new tools and updates</title><link>https://subtlesayak.github.io/open-resolve-list/</link><description>New catalogue additions and recorded provider updates, grouped by catalogue release.</description><item><title>v1.34 - Resolve 21.2.1 and verified provider updates</title><link>https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34</link><guid isPermaLink="true">https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34</guid><pubDate>Thu, 10 Dec 2026 10:11:59 GMT</pubDate><description>## Verified provider updates
 
 ### DaVinci Resolve and Resolve Studio
 
@@ -313,7 +313,8 @@ macOS 3660 (Apple silicon), 3661 (Intel); Windows 1637 → macOS 3749 (Apple sil
 
 ## Official documentation
 
-- Blackmagic refreshed the support listing for the [DaVinci Resolve Replay Editor Operation Manual](https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000).</description></item><item><title>v1.33 - Provider updates and four new tools</title><link>https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33</link><guid isPermaLink="true">https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33</guid><pubDate>Sun, 29 Nov 2026 20:07:06 GMT</pubDate><description>## Verified provider updates
+- Blackmagic refreshed the support listing for the [DaVinci Resolve Replay Editor Operation Manual](https://documents.blackmagicdesign.com/UserManuals/DaVinciResolveReplayEditor.pdf?_v=1796716810000).
+</description></item><item><title>v1.33 - Provider updates and four new tools</title><link>https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33</link><guid isPermaLink="true">https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33</guid><pubDate>Sun, 29 Nov 2026 20:07:06 GMT</pubDate><description>## Verified provider updates
 
 ### Auto-Editor
 
