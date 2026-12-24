@@ -337,7 +337,10 @@ function row(entry) {
  const source = originalLink(entry.official ? 'Official source ↗' : 'Creator site ↗', entry, 'browse');
  const button = make('button', 'Details', 'outline');
  button.setAttribute('aria-label', 'Details for ' + entry.name + ' by ' + entry.creator);
- button.addEventListener('click', () => details(entry, button));
+ button.addEventListener('click', () => {
+  document.dispatchEvent(new CustomEvent('resolve:resource-opened', {detail: entry.id}));
+  details(entry, button);
+ });
  actions.append(source, button);
  article.append(main, metadata, actions);
  return article;

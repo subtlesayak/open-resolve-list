@@ -24,7 +24,7 @@ const creatorLinks=(creator,placement)=>{
 };
 
 const htmlList=values=>Array.isArray(values)&&values.length?values.map(value=>`<li>${htmlEscape(value)}</li>`).join(''):'<li>Not established</li>';
-const analyticsTag=(prefix='')=>`<script type="module" src="${prefix}analytics.mjs?v=1"></script>`;
+const analyticsTag=(prefix='')=>`<script type="module" src="${prefix}analytics.mjs?v=2"></script>`;
 function staticResourcePage(entry,entries){
  const url='https://subtlesayak.github.io/open-resolve-list/resource/'+encodeURIComponent(entry.id)+'/';
  const jsonLd=JSON.stringify(structuredResource(entry,url)).replaceAll('<','\\u003c');
