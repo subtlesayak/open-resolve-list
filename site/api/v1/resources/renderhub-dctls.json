@@ -20,20 +20,22 @@
       "film look"
     ],
     "description": "Creative and film-look DCTL collection for Resolve Studio.",
-    "access": "Public",
-    "accessGroup": "public",
+    "access": "Free bundle through March 31, 2027. Paid perpetual Pro licenses.",
+    "accessGroup": "mixed",
     "platforms": [
       "Windows",
       "macOS"
     ],
     "platformNotes": "Windows;macOS",
     "requirements": {
-      "editions": [],
+      "editions": [
+        "Studio"
+      ],
       "resolve": [],
       "architectures": [],
       "gpu": null,
       "processing": "unknown",
-      "pricing": "unknown",
+      "pricing": "mixed",
       "account": "unknown",
       "dependencies": null,
       "installation": null
@@ -48,14 +50,27 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "editions",
+        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+        "note": "Provider instructions specify Resolve Studio.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "pricing",
+        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+        "note": "Free bundle through March 31, 2027. Paid perpetual Pro licenses.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
-      "Resolve edition",
       "Resolve version",
       "architecture",
       "processing"
@@ -67,18 +82,40 @@
       "name": "Senthil360/RenderHub-DCTLs",
       "url": "https://github.com/Senthil360/RenderHub-DCTLs",
       "kind": "stable-release",
-      "version": "December-2026-Bundle",
-      "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
-      "date": "2026-12-03T09:41:16Z",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "version": "December-2026-Bundle-2",
+      "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+      "date": "2026-12-16T12:15:31Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-03T09:41:16Z",
-    "activityDate": "2026-12-03T09:49:10Z",
+    "releaseDate": "2026-12-16T12:15:31Z",
+    "activityDate": "2026-12-16T12:15:49Z",
     "stars": 27,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "Senthil360/RenderHub-DCTLs",
+        "display_name": "RenderHub-DCTLs",
+        "url": "https://github.com/Senthil360/RenderHub-DCTLs",
+        "from": "December-2026-Bundle",
+        "to": "December-2026-Bundle-2",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-16T12:15:31Z",
+        "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+        "changes": [
+          "Packages ten DCTLs for RH DCTL Manager and includes the starter PowerGrade.",
+          "The free bundle expires March 31, 2027. The provider offers perpetual Pro licenses."
+        ],
+        "summary": "Packages ten DCTLs for RH DCTL Manager and includes the starter PowerGrade. The free bundle expires March 31, 2027. The provider offers perpetual Pro licenses.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2"
+          }
+        ]
+      },
       {
         "name": "Senthil360/RenderHub-DCTLs",
         "display_name": "RenderHub-DCTLs",
@@ -103,6 +140,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

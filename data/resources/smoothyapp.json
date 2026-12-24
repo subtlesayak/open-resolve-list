@@ -34,15 +34,15 @@
     "Windows",
     "Linux"
   ],
-  "platform_notes": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental.",
+  "platform_notes": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
   "display_platforms": "macOS;Windows;Linux",
-  "display_platform_notes": "Apple Silicon macOS and Windows x64 downloads. Linux builds are experimental.",
-  "platform_source": "https://github.com/alibahrawy/smoothyapp",
-  "platform_checked_at": "2026-11-30",
+  "display_platform_notes": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
+  "platform_source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+  "platform_checked_at": "2026-12-25",
   "research_snapshot": "2026-11-30",
-  "stars": 0,
-  "last_pushed_at": "2026-12-07T14:22:54Z",
-  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
+  "stars": 2,
+  "last_pushed_at": "2026-12-19T21:40:11Z",
+  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
   "requirements": {
     "editions": [
       "Free"
@@ -63,11 +63,11 @@
     "name": "alibahrawy/smoothyapp",
     "url": "https://github.com/alibahrawy/smoothyapp",
     "kind": "stable-release",
-    "version": "v3.7.0",
-    "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
-    "date": "2026-12-07T14:22:55Z",
+    "version": "v4.5.0",
+    "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+    "date": "2026-12-19T21:40:12Z",
     "date_kind": "release",
-    "checked_at": "2026-12-10T10:06:30.815Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
     "note": "Original provider evidence reviewed."
   },
   "evidence": [
@@ -80,16 +80,46 @@
     },
     {
       "field": "version",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+      "note": "Verified provider version.",
       "level": "documented",
-      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
-      "checked_at": "2026-12-10",
-      "note": "Version verified in the provider release notes."
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "platforms",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+      "note": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [],
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "alibahrawy/smoothyapp",
+      "display_name": "smoothyapp",
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "from": "v3.7.0",
+      "to": "v4.5.0",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-19T21:40:12Z",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+      "changes": [
+        "Adds mixed-language captions and saved styles. Restores audio conversion and extraction.",
+        "Adds credit-based video generation for Pro and Max plans.",
+        "Version 4.5.0 is available for Mac and Windows. The provider directs Linux users to 4.0.2."
+      ],
+      "summary": "Adds mixed-language captions and saved styles. Restores audio conversion and extraction. Adds credit-based video generation for Pro and Max plans.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0"
+        }
+      ]
+    },
     {
       "name": "alibahrawy/smoothyapp",
       "display_name": "smoothyapp",

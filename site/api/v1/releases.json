@@ -2,6 +2,11 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "v1.35",
+      "date": "2026-12-24T21:17:48.409Z",
+      "source": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+    },
+    {
       "version": "v1.34",
       "date": "2026-12-10T10:11:59Z",
       "source": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

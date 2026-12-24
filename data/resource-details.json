@@ -653,10 +653,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/vulture-s/arkiv/releases/tag/v1.10.0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/vulture-s/arkiv/releases/tag/v1.9.0",
-          "checked_at": "2026-11-14T07:53:12.819Z",
-          "note": "Provider release evidence."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -820,10 +820,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -1276,10 +1276,10 @@
       "evidence": [
         {
           "field": "version",
+          "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.8.0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -3107,10 +3107,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.5",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.4",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -3337,10 +3337,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/stoatworks-labs/compander/releases/tag/v0.1.6",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/compander/releases/tag/v0.1.5",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -3596,10 +3596,10 @@
         },
         {
           "field": "version",
+          "source": "https://nablast.com/release-notes/#v1-3-0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://nablast.com/release-notes/#v1-2-2",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -4920,10 +4920,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.38",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -4993,8 +4993,8 @@
         ],
         "resolve": [
           {
-            "min": "21.2.1",
-            "max": "21.2.1"
+            "min": "21.2.2",
+            "max": "21.2.2"
           }
         ],
         "architectures": [],
@@ -5017,24 +5017,24 @@
       "evidence": [
         {
           "field": "version",
+          "source": "https://www.blackmagicdesign.com/support/readme/11690d9607014e7584a3818a6d69d955",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         },
         {
           "field": "platforms",
+          "source": "https://www.blackmagicdesign.com/support/readme/11690d9607014e7584a3818a6d69d955",
+          "note": "Official release notes list Windows, macOS and Linux.",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
-          "checked_at": "2026-12-10",
-          "note": "Official release notes list Windows, macOS and Linux."
+          "checked_at": "2026-12-25"
         },
         {
           "field": "requirements",
+          "source": "https://www.blackmagicdesign.com/support/readme/11690d9607014e7584a3818a6d69d955",
+          "note": "Mac builds require Apple Silicon and macOS 15 or later. See the official notes for platform-specific requirements.",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/41b257c64a734eef8e37cddfcde55377",
-          "checked_at": "2026-12-10",
-          "note": "macOS requires Apple Silicon and macOS 15 or later. Check the official release notes for the requirements on each platform."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -5671,10 +5671,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/zelikos/davincibox/releases/tag/v3.3.0",
-          "checked_at": "2026-09-15T05:06:04.860Z",
-          "note": "Recorded version evidence, not installation testing."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -7888,10 +7888,10 @@
         },
         {
           "field": "version",
-          "level": "documented",
           "source": "https://fcp2aaf.com/changelog/",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "note": "Verified provider version.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -7986,13 +7986,6 @@
       "accessGroup": "free",
       "evidence": [
         {
-          "field": "platforms",
-          "level": "documented",
-          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin#readme",
-          "checked_at": "2026-09-06",
-          "note": "Provider-listed platforms; see limitations and exact builds."
-        },
-        {
           "field": "requirements",
           "level": "documented",
           "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin#readme",
@@ -8001,10 +7994,17 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "platforms",
+          "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2",
+          "note": "Static macOS release requires Apple Silicon. Windows and Linux builds are also listed.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -8380,10 +8380,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.8",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.7",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -8626,10 +8626,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.20",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -9264,24 +9264,24 @@
       "evidence": [
         {
           "field": "version",
+          "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         },
         {
           "field": "platforms",
+          "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+          "note": "Official release notes list Windows, macOS and Linux.",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
-          "checked_at": "2026-12-10",
-          "note": "Official release notes list Windows, macOS and Linux."
+          "checked_at": "2026-12-25"
         },
         {
           "field": "requirements",
+          "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+          "note": "Mac builds require Apple Silicon and macOS 15 or later. See the official notes for platform-specific requirements.",
           "level": "documented",
-          "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
-          "checked_at": "2026-12-10",
-          "note": "macOS requires Apple Silicon and macOS 15 or later. Check the official release notes for the requirements on each platform."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -9773,6 +9773,59 @@
       ]
     },
     {
+      "url": "https://github.com/wbarreto00/Glasspectrum",
+      "requirements": {
+        "editions": [],
+        "resolve": [
+          {
+            "min": "18.6"
+          }
+        ],
+        "architectures": [
+          "arm64",
+          "x64"
+        ],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+          "note": "Apple Silicon and Intel Macs, Windows x64 and Linux x86-64. Metal is the primary GPU backend.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+          "note": "Apple Silicon and Intel Macs, Windows x64 and Linux x86-64. Metal is the primary GPU backend.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+          "note": "Version confirmed by the provider.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        }
+      ]
+    },
+    {
       "url": "https://github.com/DorwinDT/GpxToFusion",
       "requirements": {
         "editions": [
@@ -10221,18 +10274,18 @@
           "note": "Provider-listed platforms; see limitations and exact builds."
         },
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
-        },
-        {
           "field": "processing",
           "level": "documented",
           "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
           "checked_at": "2026-12-10",
           "note": "Analysis runs locally. Remote View optionally shares footage and search through a browser link."
+        },
+        {
+          "field": "version",
+          "source": "https://docs.getjumper.io/release-notes/macos",
+          "note": "Verified provider version.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -10624,6 +10677,62 @@
       ]
     },
     {
+      "url": "https://github.com/blacktar/lens-debaser",
+      "requirements": {
+        "editions": [
+          "Free",
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [
+          "arm64"
+        ],
+        "gpu": "Apple Silicon with Metal.",
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html",
+          "note": "Apple Silicon and macOS 26 or later. Provider lists Resolve Free and Studio.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "requirements",
+          "source": "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html",
+          "note": "Apple Silicon and macOS 26 or later. Provider lists Resolve Free and Studio.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/blacktar/lens-debaser/releases/tag/v1.73",
+          "note": "Version confirmed by the provider.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "editions",
+          "source": "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html",
+          "note": "Documented edition support for the listed tool.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        }
+      ]
+    },
+    {
       "url": "https://github.com/murtazatunio/lenscorrect-ofx",
       "requirements": {
         "editions": [],
@@ -10657,6 +10766,74 @@
           "source": "https://github.com/murtazatunio/lenscorrect-ofx/commit/c654bf31bfbcac963ef4e443d18392e1ae28d798",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        }
+      ]
+    },
+    {
+      "url": "https://lined2.com/",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "edition": "Studio",
+            "min": "21"
+          }
+        ],
+        "architectures": [
+          "arm64"
+        ],
+        "gpu": null,
+        "processing": "local",
+        "pricing": "mixed",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "editing",
+        "workflow"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "accessGroup": "mixed",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://lined2.com/",
+          "note": "Resolve Studio 21 on Apple Silicon Macs.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "requirements",
+          "source": "https://lined2.com/",
+          "note": "Resolve Studio 21 on Apple Silicon Macs.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "version",
+          "source": "https://lined2.com/",
+          "note": "Version confirmed by the provider.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "editions",
+          "source": "https://lined2.com/",
+          "note": "Documented edition support for the listed tool.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "processing",
+          "source": "https://lined2.com/",
+          "note": "Provider documents local processing.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -10761,10 +10938,10 @@
         },
         {
           "field": "version",
-          "level": "documented",
           "source": "https://logsortie.com/changelog/",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "note": "Verified provider version.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -10978,10 +11155,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.6",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
-          "checked_at": "2026-11-29T19:53:20.063Z",
-          "note": "Original provider evidence."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -11431,13 +11608,6 @@
       "accessGroup": "free",
       "evidence": [
         {
-          "field": "version",
-          "level": "documented",
-          "source": "https://mediaarea.net/MediaInfo/ChangeLog",
-          "checked_at": "2026-10-26T08:19:35.198Z",
-          "note": "Recorded version evidence, not installation testing."
-        },
-        {
           "field": "purpose and access",
           "level": "documented",
           "source": "https://mediaarea.net/en/MediaInfo",
@@ -11446,10 +11616,10 @@
         },
         {
           "field": "version",
-          "level": "documented",
           "source": "https://mediaarea.net/MediaInfo/ChangeLog",
-          "checked_at": "2026-10-26T08:19:35.198Z",
-          "note": "Establishes the previously unrecorded MediaInfo 26.05 release."
+          "note": "Verified provider version.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -13779,10 +13949,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.7.0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -14269,12 +14439,14 @@
     {
       "url": "https://github.com/Senthil360/RenderHub-DCTLs",
       "requirements": {
-        "editions": [],
+        "editions": [
+          "Studio"
+        ],
         "resolve": [],
         "architectures": [],
         "gpu": null,
         "processing": "unknown",
-        "pricing": "unknown",
+        "pricing": "mixed",
         "account": "unknown",
         "dependencies": null,
         "installation": null
@@ -14286,7 +14458,7 @@
         "Windows",
         "macOS"
       ],
-      "accessGroup": "public",
+      "accessGroup": "mixed",
       "evidence": [
         {
           "field": "platforms",
@@ -14297,10 +14469,24 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+          "note": "Provider instructions specify Resolve Studio.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "pricing",
+          "source": "https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2",
+          "note": "Free bundle through March 31, 2027. Paid perpetual Pro licenses.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -15410,6 +15596,66 @@
       ]
     },
     {
+      "url": "https://github.com/mjiggidy/resolve-mediapool-navigator",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [
+          {
+            "edition": "Studio",
+            "min": "21.2"
+          }
+        ],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": "Python 3.12 or newer for v0.10.",
+        "installation": null
+      },
+      "tasks": [
+        "workflow",
+        "editing"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+          "note": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+          "note": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+          "note": "Version confirmed by the provider.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+          "note": "Documented edition support for the listed tool.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
+        }
+      ]
+    },
+    {
       "url": "https://github.com/postflows/resolve-multicam-angle-colorizer",
       "requirements": {
         "editions": [
@@ -15602,10 +15848,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/fba5c02e29bc1091209afbca7f763a9ce82c6a11",
+          "note": "Verified source revision.",
           "level": "documented",
-          "source": "https://github.com/thatcherfreeman/resolve-scripts/commit/e3b532291c410bfe495ced71a6b195b0fab58ccd",
-          "checked_at": "2026-12-10",
-          "note": "Source change reviewed on the provider repository."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -15697,10 +15943,10 @@
         },
         {
           "field": "version",
-          "level": "documented",
           "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "note": "Verified provider version.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -15992,6 +16238,13 @@
           "source": "https://github.com/jdanna/Resolve_Tools_Public/commit/dc6659f713387676b2f46f5f35ce560c9ed8acdc",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/jdanna/Resolve_Tools_Public/commit/f5cc55b3add036aa86bf6f64b25dcdff75bf7474",
+          "note": "Verified source revision.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -16712,10 +16965,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.6",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -16893,10 +17146,17 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v3.7.0",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
+        },
+        {
+          "field": "platforms",
+          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+          "note": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
+          "level": "documented",
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -17452,10 +17712,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.3",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.0",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -18945,10 +19205,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.8",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.7",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2026-12-25"
         }
       ]
     },
@@ -19143,17 +19403,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/francozanardi/tscaps/releases/tag/engine-v0.9.0",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/francozanardi/tscaps/releases/tag/web-v0.6.0",
-          "checked_at": "2026-10-26T08:19:35.198Z",
-          "note": "Recorded provider release evidence, not installation testing."
-        },
-        {
-          "field": "version",
-          "level": "documented",
-          "source": "https://github.com/francozanardi/tscaps/releases/tag/web-v0.7.0",
-          "checked_at": "2026-11-21",
-          "note": "Original provider release notes reviewed; not independently installation-tested."
+          "checked_at": "2026-12-25"
         }
       ]
     },

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "resolve-mediapool-navigator",
+  "name": "resolve-mediapool-navigator",
+  "creator": "mjiggidy",
+  "urls": {
+    "canonical": "https://github.com/mjiggidy/resolve-mediapool-navigator",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Productivity scripts, workflow bridges, and integrations",
+  "kind": "workflow-app",
+  "tasks": [
+    "workflow",
+    "editing"
+  ],
+  "tags": [
+    "media pool",
+    "folder navigation",
+    "bookmarks",
+    "autocomplete",
+    "workflow integration"
+  ],
+  "description": "Workflow Integration that opens Media Pool folders by typing a path. Includes autocomplete and searchable bookmarks. The v0.10 prerelease requires Python 3.12 or newer.",
+  "display_description": "Workflow Integration that opens Media Pool folders by typing a path. Includes autocomplete and searchable bookmarks. The v0.10 prerelease requires Python 3.12 or newer.",
+  "access": "Free. GPL-3.0 prerelease.",
+  "accessGroup": "free",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "platform_notes": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+  "display_platforms": "macOS;Windows",
+  "display_platform_notes": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+  "platform_source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+  "platform_checked_at": "2026-12-25",
+  "research_snapshot": "2026-12-25",
+  "stars": 2,
+  "last_pushed_at": "2026-12-21T00:44:17Z",
+  "metadata_checked_at": "2026-12-24T21:17:48.409Z",
+  "requirements": {
+    "editions": [
+      "Studio"
+    ],
+    "resolve": [
+      {
+        "edition": "Studio",
+        "min": "21.2"
+      }
+    ],
+    "architectures": [],
+    "gpu": null,
+    "processing": "unknown",
+    "pricing": "free",
+    "account": "unknown",
+    "dependencies": "Python 3.12 or newer for v0.10.",
+    "installation": null
+  },
+  "version": {
+    "name": "mjiggidy/resolve-mediapool-navigator",
+    "url": "https://github.com/mjiggidy/resolve-mediapool-navigator",
+    "kind": "prerelease",
+    "version": "v0.10",
+    "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+    "date": "2026-12-02T19:45:05Z",
+    "date_kind": "release",
+    "checked_at": "2026-12-25",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+      "note": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "requirements",
+      "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+      "note": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+      "note": "Version confirmed by the provider.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "editions",
+      "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+      "note": "Documented edition support for the listed tool.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/mjiggidy/resolve-mediapool-navigator",
+    "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+    "https://www.reddit.com/r/editors/comments/1yancr5/december_open_source_tools_around_post_production/"
+  ],
+  "tags_reviewed_at": "2026-12-25",
+  "requirements_reviewed": true
+}

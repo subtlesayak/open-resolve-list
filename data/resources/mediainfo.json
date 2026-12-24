@@ -52,21 +52,14 @@
     "name": "MediaInfo",
     "url": "https://mediaarea.net/en/MediaInfo",
     "kind": "vendor-version",
-    "version": "26.10",
+    "version": "26.12",
     "source": "https://mediaarea.net/MediaInfo/ChangeLog",
-    "date": "2026-10-06",
+    "date": "2026-12-17",
     "date_kind": "release",
-    "checked_at": "2026-10-26T08:19:35.198Z",
-    "note": "Original provider evidence reviewed; review date is separate from product release date."
+    "checked_at": "2026-12-24T21:17:48.409Z",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
-    {
-      "field": "version",
-      "level": "documented",
-      "source": "https://mediaarea.net/MediaInfo/ChangeLog",
-      "checked_at": "2026-10-26T08:19:35.198Z",
-      "note": "Recorded version evidence, not installation testing."
-    },
     {
       "field": "purpose and access",
       "level": "documented",
@@ -76,10 +69,10 @@
     },
     {
       "field": "version",
-      "level": "documented",
       "source": "https://mediaarea.net/MediaInfo/ChangeLog",
-      "checked_at": "2026-10-26T08:19:35.198Z",
-      "note": "Establishes the previously unrecorded MediaInfo 26.05 release."
+      "note": "Verified provider version.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [
@@ -92,6 +85,28 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "MediaInfo",
+      "display_name": "MediaInfo",
+      "url": "https://mediaarea.net/en/MediaInfo",
+      "from": "26.10",
+      "to": "26.12",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-17",
+      "source": "https://mediaarea.net/MediaInfo/ChangeLog",
+      "changes": [
+        "Lists all supported output formats, including EBUCore+ and EBU QC Report.",
+        "Changes some format labels and reports displayed dimensions for rotated video."
+      ],
+      "summary": "Lists all supported output formats, including EBUCore+ and EBU QC Report. Changes some format labels and reports displayed dimensions for rotated video.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://mediaarea.net/MediaInfo/ChangeLog"
+        }
+      ]
+    },
     {
       "name": "MediaInfo",
       "url": "https://mediaarea.net/en/MediaInfo",

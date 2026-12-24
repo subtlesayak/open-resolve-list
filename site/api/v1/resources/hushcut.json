@@ -85,9 +85,9 @@
       "note": "Provider prerelease; not independently installation-tested."
     },
     "releaseDate": "2026-11-10T23:04:45Z",
-    "activityDate": "2026-11-10T22:56:57Z",
-    "stars": 21,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "activityDate": "2026-12-14T17:00:55Z",
+    "stars": 22,
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
       {
         "name": "oliwoli/HushCut",

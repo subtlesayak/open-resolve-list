@@ -77,9 +77,9 @@
       "note": "Original provider evidence reviewed; review date is separate from product release date."
     },
     "releaseDate": "2026-10-15T02:12:09Z",
-    "activityDate": "2026-12-07T13:14:51Z",
-    "stars": 2777,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "activityDate": "2026-12-24T17:51:08Z",
+    "stars": 2809,
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
       {
         "name": "ntsc-rs/ntsc-rs",

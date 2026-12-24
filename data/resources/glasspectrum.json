@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "glasspectrum",
+  "name": "Glasspectrum",
+  "creator": "wbarreto00",
+  "urls": {
+    "canonical": "https://github.com/wbarreto00/Glasspectrum",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Color grading, DCTLs, film looks, and color science",
+  "kind": "ofx",
+  "tasks": [
+    "color"
+  ],
+  "tags": [
+    "lens emulation",
+    "anamorphic",
+    "bokeh",
+    "distortion",
+    "chromatic aberration",
+    "aces"
+  ],
+  "description": "Lens emulation OFX with 50 presets, adjustable optical traits, bokeh, distortion and chromatic aberration. The provider supplies builds for Resolve 18.6 or later.",
+  "display_description": "Lens emulation OFX with 50 presets, adjustable optical traits, bokeh, distortion and chromatic aberration. The provider supplies builds for Resolve 18.6 or later.",
+  "access": "Free. MIT license.",
+  "accessGroup": "free",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "platform_notes": "Apple Silicon and Intel Macs, Windows x64 and Linux x86-64. Metal is the primary GPU backend.",
+  "display_platforms": "macOS;Windows;Linux",
+  "display_platform_notes": "Apple Silicon and Intel Macs, Windows x64 and Linux x86-64. Metal is the primary GPU backend.",
+  "platform_source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+  "platform_checked_at": "2026-12-25",
+  "research_snapshot": "2026-12-25",
+  "stars": 8,
+  "last_pushed_at": "2026-06-13T20:32:46Z",
+  "metadata_checked_at": "2026-12-24T21:17:48.409Z",
+  "requirements": {
+    "editions": [],
+    "resolve": [
+      {
+        "min": "18.6"
+      }
+    ],
+    "architectures": [
+      "arm64",
+      "x64"
+    ],
+    "gpu": null,
+    "processing": "unknown",
+    "pricing": "free",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "wbarreto00/Glasspectrum",
+    "url": "https://github.com/wbarreto00/Glasspectrum",
+    "kind": "stable-release",
+    "version": "v1.0.7",
+    "source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+    "date": "2026-03-06T18:29:27Z",
+    "date_kind": "release",
+    "checked_at": "2026-12-25",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+      "note": "Apple Silicon and Intel Macs, Windows x64 and Linux x86-64. Metal is the primary GPU backend.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "requirements",
+      "source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+      "note": "Apple Silicon and Intel Macs, Windows x64 and Linux x86-64. Metal is the primary GPU backend.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7",
+      "note": "Version confirmed by the provider.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/wbarreto00/Glasspectrum",
+    "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7"
+  ],
+  "tags_reviewed_at": "2026-12-25",
+  "requirements_reviewed": true
+}

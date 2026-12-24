@@ -47,18 +47,18 @@
         "note": "Provider-listed platforms; see limitations and exact builds."
       },
       {
-        "field": "version",
-        "level": "documented",
-        "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
-      },
-      {
         "field": "processing",
         "level": "documented",
         "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
         "checked_at": "2026-12-10",
         "note": "Analysis runs locally. Remote View optionally shares footage and search through a browser link."
+      },
+      {
+        "field": "version",
+        "source": "https://docs.getjumper.io/release-notes/macos",
+        "note": "Verified provider version.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -73,18 +73,45 @@
       "name": "Jumper",
       "url": "https://getjumper.io/",
       "kind": "vendor-version",
-      "version": "macOS 3749 (Apple silicon), 3750 (Intel), Windows 1638",
-      "source": "https://docs.getjumper.io/release-notes/macos#2026-12-08",
-      "date": "2026-12-08",
+      "version": "macOS 3797 (Apple silicon), Windows 1641",
+      "source": "https://docs.getjumper.io/release-notes/macos",
+      "date": "2026-12-20",
       "date_kind": "release",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-08",
+    "releaseDate": "2026-12-20",
     "activityDate": null,
     "stars": null,
     "metadataChecked": null,
     "history": [
+      {
+        "name": "Jumper",
+        "display_name": "Jumper",
+        "url": "https://getjumper.io/",
+        "from": "macOS 3749 (Apple silicon), 3750 (Intel), Windows 1638",
+        "to": "macOS 3797 (Apple silicon), Windows 1641",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-20",
+        "source": "https://docs.getjumper.io/release-notes/macos",
+        "changes": [
+          "Adds multicam support in Resolve.",
+          "Moves faces between named people and adjusts grouping sensitivity.",
+          "Adds filtering by Summary Analysis."
+        ],
+        "summary": "Adds multicam support in Resolve. Moves faces between named people and adjusts grouping sensitivity.",
+        "changelogs": [
+          {
+            "label": "macOS release notes",
+            "url": "https://docs.getjumper.io/release-notes/macos"
+          },
+          {
+            "label": "Windows release notes",
+            "url": "https://docs.getjumper.io/release-notes/windows"
+          }
+        ]
+      },
       {
         "name": "Jumper",
         "display_name": "Jumper",

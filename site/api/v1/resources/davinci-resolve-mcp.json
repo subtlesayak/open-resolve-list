@@ -51,10 +51,10 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.38",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -70,18 +70,82 @@
       "name": "samuelgursky/davinci-resolve-mcp",
       "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
       "kind": "stable-release",
-      "version": "v5.14.38",
-      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.38",
-      "date": "2026-12-10T02:10:01Z",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "version": "v11.12.1",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1",
+      "date": "2026-12-24T19:38:09Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-10T02:10:01Z",
-    "activityDate": "2026-12-10T02:10:00Z",
-    "stars": 4688,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "releaseDate": "2026-12-24T19:38:09Z",
+    "activityDate": "2026-12-24T19:38:08Z",
+    "stars": 4961,
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "samuelgursky/davinci-resolve-mcp",
+        "display_name": "davinci-resolve-mcp",
+        "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+        "from": "v5.14.38",
+        "to": "v11.12.1",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-24T19:38:09Z",
+        "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1",
+        "changes": [
+          "Adds render progress and Magic Mask checks in v5.14.48.",
+          "Fixes audio trims in v5.14.56 and progress reporting for background analysis in v5.15.0.",
+          "Fixes interchange imports in v7.1.1 and Fusion keyframe and input queries in v7.1.2.",
+          "Adds Windows dialog detection in v11.12.0 and updates dependencies in v11.12.1."
+        ],
+        "summary": "Adds render progress and Magic Mask checks in v5.14.48. Fixes audio trims in v5.14.56 and progress reporting for background analysis in v5.15.0.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1"
+          },
+          {
+            "label": "Render checks in v5.14.48",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.48"
+          },
+          {
+            "label": "Audio trims in v5.14.56",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.56"
+          },
+          {
+            "label": "Progress reporting in v5.15.0",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.15.0"
+          },
+          {
+            "label": "Interchange fix in v7.1.1",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v7.1.1"
+          },
+          {
+            "label": "Fusion fixes in v7.1.2",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v7.1.2"
+          },
+          {
+            "label": "Windows dialog detection in v11.12.0",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.0"
+          },
+          {
+            "label": "Audio trim issue #441",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/441"
+          },
+          {
+            "label": "Progress issue #446",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/446"
+          },
+          {
+            "label": "Fusion keyframes issue #451",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/451"
+          },
+          {
+            "label": "Fusion inputs issue #452",
+            "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/452"
+          }
+        ]
+      },
       {
         "name": "samuelgursky/davinci-resolve-mcp",
         "display_name": "davinci-resolve-mcp",
@@ -412,6 +476,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

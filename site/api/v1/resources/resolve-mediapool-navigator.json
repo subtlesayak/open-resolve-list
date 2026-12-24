@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "resolve-mediapool-navigator",
+    "name": "resolve-mediapool-navigator",
+    "creator": "mjiggidy",
+    "url": "https://github.com/mjiggidy/resolve-mediapool-navigator",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "Productivity scripts, workflow bridges, and integrations",
+    "kind": "workflow-app",
+    "tasks": [
+      "workflow",
+      "editing"
+    ],
+    "tags": [
+      "media pool",
+      "folder navigation",
+      "bookmarks",
+      "autocomplete",
+      "workflow integration"
+    ],
+    "description": "Workflow Integration that opens Media Pool folders by typing a path. Includes autocomplete and searchable bookmarks. The v0.10 prerelease requires Python 3.12 or newer.",
+    "access": "Free. GPL-3.0 prerelease.",
+    "accessGroup": "free",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "platformNotes": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+    "requirements": {
+      "editions": [
+        "Studio"
+      ],
+      "resolve": [
+        {
+          "edition": "Studio",
+          "min": "21.2"
+        }
+      ],
+      "architectures": [],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "free",
+      "account": "unknown",
+      "dependencies": "Python 3.12 or newer for v0.10.",
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+        "note": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "requirements",
+        "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+        "note": "Resolve Studio 21.2 or newer. The v0.10 installers target macOS and Windows.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "version",
+        "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+        "note": "Version confirmed by the provider.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "editions",
+        "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+        "note": "Documented edition support for the listed tool.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      }
+    ],
+    "unknownFields": [
+      "architecture",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "mjiggidy/resolve-mediapool-navigator",
+      "url": "https://github.com/mjiggidy/resolve-mediapool-navigator",
+      "kind": "prerelease",
+      "version": "v0.10",
+      "source": "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+      "date": "2026-12-02T19:45:05Z",
+      "date_kind": "release",
+      "checked_at": "2026-12-25",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": "2026-12-02T19:45:05Z",
+    "activityDate": "2026-12-21T00:44:17Z",
+    "stars": 2,
+    "metadataChecked": "2026-12-24T21:17:48.409Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      }
+    ]
+  }
+}

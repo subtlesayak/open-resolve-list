@@ -57,10 +57,10 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.6",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -77,18 +77,40 @@
       "name": "shumaiOne/shumai",
       "url": "https://github.com/shumaiOne/shumai",
       "kind": "stable-release",
-      "version": "v0.7.3",
-      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.3",
-      "date": "2026-12-06T12:18:28Z",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "version": "v0.7.6",
+      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.6",
+      "date": "2026-12-22T13:05:09Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-06T12:18:28Z",
-    "activityDate": "2026-12-10T03:18:02Z",
-    "stars": 298,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "releaseDate": "2026-12-22T13:05:09Z",
+    "activityDate": "2026-12-24T12:42:49Z",
+    "stars": 308,
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "shumaiOne/shumai",
+        "display_name": "shumai",
+        "url": "https://github.com/shumaiOne/shumai",
+        "from": "v0.7.3",
+        "to": "v0.7.6",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-22T13:05:09Z",
+        "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.6",
+        "changes": [
+          "Adds separate hardware acceleration settings for H.264 and HEVC.",
+          "Adds project-specific task controls and an option to share only the latest file version."
+        ],
+        "summary": "Adds separate hardware acceleration settings for H.264 and HEVC. Adds project-specific task controls and an option to share only the latest file version.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.6"
+          }
+        ]
+      },
       {
         "name": "shumaiOne/shumai",
         "display_name": "shumai",
@@ -329,6 +351,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

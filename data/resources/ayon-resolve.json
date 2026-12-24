@@ -32,8 +32,8 @@
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
   "stars": 13,
-  "last_pushed_at": "2026-12-10T09:18:08Z",
-  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
+  "last_pushed_at": "2026-12-24T12:24:34Z",
+  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -49,20 +49,20 @@
     "name": "ynput/ayon-resolve",
     "url": "https://github.com/ynput/ayon-resolve",
     "kind": "stable-release",
-    "version": "0.7.0",
-    "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
-    "date": "2026-11-27T15:10:15Z",
-    "checked_at": "2026-11-29T19:53:20.063Z",
+    "version": "0.8.0",
+    "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.8.0",
+    "date": "2026-12-14T16:17:04Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
     "date_kind": "release",
-    "note": "Original provider source reviewed."
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
       "field": "version",
+      "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.8.0",
+      "note": "Verified provider version.",
       "level": "documented",
-      "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.7.0",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider evidence."
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [
@@ -75,6 +75,33 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "ynput/ayon-resolve",
+      "display_name": "ayon-resolve",
+      "url": "https://github.com/ynput/ayon-resolve",
+      "from": "0.7.0",
+      "to": "0.8.0",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-14T16:17:04Z",
+      "source": "https://github.com/ynput/ayon-resolve/releases/tag/0.8.0",
+      "changes": [
+        "Uses AYON identifiers for new containers while preserving older workfiles.",
+        "Fixes publishing from dotted clip names and shot folder names, including issue #43.",
+        "Restores scripting setup when Resolve is installed outside the default location."
+      ],
+      "summary": "Uses AYON identifiers for new containers while preserving older workfiles. Fixes publishing from dotted clip names and shot folder names, including issue #43.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/ynput/ayon-resolve/releases/tag/0.8.0"
+        },
+        {
+          "label": "Shot publishing issue #43",
+          "url": "https://github.com/ynput/ayon-resolve/issues/43"
+        }
+      ]
+    },
     {
       "name": "ynput/ayon-resolve",
       "display_name": "ayon-resolve",

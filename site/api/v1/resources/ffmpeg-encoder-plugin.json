@@ -28,7 +28,7 @@
       "macOS",
       "Linux"
     ],
-    "platformNotes": "Windows;macOS;Linux",
+    "platformNotes": "Static macOS release requires Apple Silicon. Windows and Linux builds are also listed.",
     "requirements": {
       "editions": [
         "Studio"
@@ -44,13 +44,6 @@
     },
     "evidence": [
       {
-        "field": "platforms",
-        "level": "documented",
-        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin#readme",
-        "checked_at": "2026-09-06",
-        "note": "Provider-listed platforms; see limitations and exact builds."
-      },
-      {
         "field": "requirements",
         "level": "documented",
         "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin#readme",
@@ -59,10 +52,17 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
-        "checked_at": "2026-11-29T19:53:20.063Z",
-        "note": "Original provider evidence."
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "platforms",
+        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2",
+        "note": "Static macOS release requires Apple Silicon. Windows and Linux builds are also listed.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -77,18 +77,45 @@
       "name": "EdvinNilsson/ffmpeg_encoder_plugin",
       "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
       "kind": "stable-release",
-      "version": "v1.5.1",
-      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.1",
-      "date": "2026-11-23T16:59:06Z",
-      "checked_at": "2026-11-29T19:53:20.063Z",
+      "version": "v1.5.2",
+      "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2",
+      "date": "2026-12-21T18:16:38Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
-      "note": "Original provider source reviewed."
+      "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-23T16:59:06Z",
-    "activityDate": "2026-11-23T16:59:06Z",
-    "stars": 284,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "releaseDate": "2026-12-21T18:16:38Z",
+    "activityDate": "2026-12-21T18:23:06Z",
+    "stars": 292,
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "EdvinNilsson/ffmpeg_encoder_plugin",
+        "display_name": "ffmpeg_encoder_plugin",
+        "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin",
+        "from": "v1.5.1",
+        "to": "v1.5.2",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-21T18:16:38Z",
+        "source": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2",
+        "changes": [
+          "Adds a shared Custom Options field and separates Constant Quality from Constant QP.",
+          "Adds 8-bit and 10-bit 4:2:2 and 4:4:4 NVENC encoding for H.264 and H.265.",
+          "The static macOS build now requires Apple Silicon."
+        ],
+        "summary": "Adds a shared Custom Options field and separates Constant Quality from Constant QP. Adds 8-bit and 10-bit 4:2:2 and 4:4:4 NVENC encoding for H.264 and H.265.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2"
+          },
+          {
+            "label": "NVENC options issue #27",
+            "url": "https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/issues/27"
+          }
+        ]
+      },
       {
         "name": "EdvinNilsson/ffmpeg_encoder_plugin",
         "display_name": "ffmpeg_encoder_plugin",
@@ -138,6 +165,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.33",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"

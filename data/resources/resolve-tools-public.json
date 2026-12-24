@@ -33,8 +33,8 @@
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
   "stars": 8,
-  "last_pushed_at": "2026-09-22T22:24:24Z",
-  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
+  "last_pushed_at": "2026-12-22T01:52:16Z",
+  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -50,12 +50,12 @@
     "name": "jdanna/Resolve_Tools_Public",
     "url": "https://github.com/jdanna/Resolve_Tools_Public",
     "kind": "commit",
-    "version": "a5966b5691da9689168bd6357cd6aab80ac052a3",
-    "source": "https://github.com/jdanna/Resolve_Tools_Public/commit/a5966b5691da9689168bd6357cd6aab80ac052a3",
-    "date": "2026-09-22T22:24:22Z",
-    "checked_at": "2026-10-26T08:25:01.037Z",
+    "version": "f5cc55b3add036aa86bf6f64b25dcdff75bf7474",
+    "source": "https://github.com/jdanna/Resolve_Tools_Public/commit/f5cc55b3add036aa86bf6f64b25dcdff75bf7474",
+    "date": "2026-12-22T01:52:15Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
     "date_kind": "commit",
-    "note": "Source revision, not a published software release."
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -64,6 +64,13 @@
       "source": "https://github.com/jdanna/Resolve_Tools_Public/commit/dc6659f713387676b2f46f5f35ce560c9ed8acdc",
       "checked_at": "2026-09-15T05:06:04.860Z",
       "note": "Source revision, not a software release."
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/jdanna/Resolve_Tools_Public/commit/f5cc55b3add036aa86bf6f64b25dcdff75bf7474",
+      "note": "Verified source revision.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [
@@ -76,6 +83,31 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "jdanna/Resolve_Tools_Public",
+      "display_name": "Resolve_Tools_Public",
+      "url": "https://github.com/jdanna/Resolve_Tools_Public",
+      "from": "a5966b5691da9689168bd6357cd6aab80ac052a3",
+      "to": "f5cc55b3add036aa86bf6f64b25dcdff75bf7474",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-22T01:52:15Z",
+      "source": "https://github.com/jdanna/Resolve_Tools_Public/commit/f5cc55b3add036aa86bf6f64b25dcdff75bf7474",
+      "changes": [
+        "Adds RL_CONTRAST for scene-linear contrast, with shadow fill, highlight rolloff, color controls and a curve overlay."
+      ],
+      "summary": "Adds RL_CONTRAST for scene-linear contrast, with shadow fill, highlight rolloff, color controls and a curve overlay.",
+      "changelogs": [
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/jdanna/Resolve_Tools_Public/compare/a5966b5691da9689168bd6357cd6aab80ac052a3...f5cc55b3add036aa86bf6f64b25dcdff75bf7474"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/jdanna/Resolve_Tools_Public/commit/f5cc55b3add036aa86bf6f64b25dcdff75bf7474"
+        }
+      ]
+    },
     {
       "name": "jdanna/Resolve_Tools_Public",
       "url": "https://github.com/jdanna/Resolve_Tools_Public",

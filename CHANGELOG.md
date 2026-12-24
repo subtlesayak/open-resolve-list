@@ -1,3 +1,284 @@
+## v1.35 - Resolve 21.2.2 and verified provider updates (2026-12-25)
+
+## Verified provider updates
+
+### DaVinci Resolve and Resolve Studio
+
+21.2.1 → 21.2.2
+
+- Adds Blackmagic RAW 6.1 SDK support.
+- Adds camera control for selected Nikon models in Studio.
+- Decodes packed DCDM files in both editions.
+- Adds packed DCDM encoding in Studio.
+- Corrects the ARRI RAW input transform in ACES AMF exports.
+- Fixes numbering for spanned BRAW clips during media management.
+- Removes the extra spatial audio track from iPhone clips in Studio.
+- Corrects the LFE channel in 5.1 output from nested timelines.
+- Fixes revealing XDCAM render jobs in Media Storage.
+- Improves playback of complex compositions with all video frames enabled.
+- Fixes an empty Inspector for some Fusion transitions.
+- Improves the Studio scripting API.
+- Includes performance and stability fixes.
+
+[Official Resolve release notes](https://www.blackmagicdesign.com/support/readme/11690d9607014e7584a3818a6d69d955) · [Official Resolve Studio release notes](https://www.blackmagicdesign.com/support/readme/80ec658fb65a44f0b89513d6be9fd964)
+
+### Fusion Studio
+
+21.2.1 → 21.2.2
+
+- Adds Blackmagic RAW 6.1 SDK support.
+- Fixes connections between OpenPBR materials.
+- Corrects saved viewer buffer LUT settings.
+- Improves recovery after EXR read errors.
+- Corrects points returned by the Fuse shape GetPoints method.
+- Fixes font metrics in scripting calls.
+- Includes performance and stability fixes.
+
+[Official Fusion Studio release notes](https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e)
+
+### arkiv
+
+v1.9.0 → v1.10.0
+
+- Publishes macOS Apple Silicon and Windows x64 builds. Both installers are unsigned.
+
+[Provider release notes](https://github.com/vulture-s/arkiv/releases/tag/v1.10.0)
+
+### Auto-Editor
+
+31.12.0 → 31.13.0
+
+- Treats a zero-speed clip as a frame hold.
+- Accepts a directory for output and writes the exported file inside it, fixing issue #1298.
+- Speeds up motion and AAC audio analysis.
+
+[Provider release notes](https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0) · [Output directory issue #1298](https://github.com/WyattBlue/auto-editor/issues/1298)
+
+### ayon-resolve
+
+0.7.0 → 0.8.0
+
+- Uses AYON identifiers for new containers while preserving older workfiles.
+- Fixes publishing from dotted clip names and shot folder names, including issue #43.
+- Restores scripting setup when Resolve is installed outside the default location.
+
+[Provider release notes](https://github.com/ynput/ayon-resolve/releases/tag/0.8.0) · [Shot publishing issue #43](https://github.com/ynput/ayon-resolve/issues/43)
+
+### cogwheel
+
+v0.6.4 → v0.6.5
+
+- Limits the preset installer to Resolume so it stays inactive in other hosts.
+
+[Provider release notes](https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.5)
+
+### compander
+
+v0.1.5 → v0.1.6
+
+- Limits the preset installer to Resolume so it stays inactive in other hosts.
+
+[Provider release notes](https://github.com/stoatworks-labs/compander/releases/tag/v0.1.6)
+
+### DaVinci Resolve MCP
+
+v5.14.38 → v11.12.1
+
+- Adds render progress and Magic Mask checks in v5.14.48.
+- Fixes audio trims in v5.14.56 and progress reporting for background analysis in v5.15.0.
+- Fixes interchange imports in v7.1.1 and Fusion keyframe and input queries in v7.1.2.
+- Adds Windows dialog detection in v11.12.0 and updates dependencies in v11.12.1.
+
+[Provider release notes](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1) · [Render checks in v5.14.48](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.48) · [Audio trims in v5.14.56](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.14.56) · [Progress reporting in v5.15.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v5.15.0) · [Interchange fix in v7.1.1](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v7.1.1) · [Fusion fixes in v7.1.2](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v7.1.2) · [Windows dialog detection in v11.12.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.0) · [Audio trim issue #441](https://github.com/samuelgursky/davinci-resolve-mcp/issues/441) · [Progress issue #446](https://github.com/samuelgursky/davinci-resolve-mcp/issues/446) · [Fusion keyframes issue #451](https://github.com/samuelgursky/davinci-resolve-mcp/issues/451) · [Fusion inputs issue #452](https://github.com/samuelgursky/davinci-resolve-mcp/issues/452)
+
+### davincibox
+
+v3.3.0 → v3.6.0
+
+- Adds a command-line interface and checks for AMD GPUs on SteamOS.
+- Version 3.5.0 fixes GPU detection and silent Fairlight recording on PipeWire hosts.
+- Version 3.4.0 adds USB Speed Editor rules and removes Toolbx integration.
+
+[Provider release notes](https://github.com/zelikos/davincibox/releases/tag/v3.6.0) · [Fairlight and GPU fixes in v3.5.0](https://github.com/zelikos/davincibox/releases/tag/v3.5.0) · [Fairlight issue #280](https://github.com/zelikos/davincibox/issues/280) · [GPU detection issue #262](https://github.com/zelikos/davincibox/issues/262) · [USB rules in v3.4.0](https://github.com/zelikos/davincibox/releases/tag/v3.4.0)
+
+### FFmpeg Encoder Plugin
+
+v1.5.1 → v1.5.2
+
+- Adds a shared Custom Options field and separates Constant Quality from Constant QP.
+- Adds 8-bit and 10-bit 4:2:2 and 4:4:4 NVENC encoding for H.264 and H.265.
+- The static macOS build now requires Apple Silicon.
+
+[Provider release notes](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/releases/tag/v1.5.2) · [NVENC options issue #27](https://github.com/EdvinNilsson/ffmpeg_encoder_plugin/issues/27)
+
+### flenser
+
+v0.1.7 → v0.1.8
+
+- Limits the preset installer to Resolume so it stays inactive in other hosts.
+
+[Provider release notes](https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.8)
+
+### fotufilm-engine
+
+v1.19 → v1.20
+
+- Adds a Mac beta for scanning negatives with a connected Nikon camera.
+- Combines pixel-shift captures and brings exposure and color adjustments into one Print panel.
+
+[Provider release notes](https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.20)
+
+### macroblock
+
+v0.1.5 → v0.1.6
+
+- Limits the preset installer to Resolume so it stays inactive in other hosts.
+
+[Provider release notes](https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.6)
+
+### pybmd
+
+v2026.6.0 → v2026.7.0
+
+- Marker queries now return typed MarkerInfo objects keyed by frame number.
+- In and out queries return typed ranges. Existing code that reads dictionary keys needs updating.
+
+[Provider release notes](https://github.com/WheheoHu/pybmd/releases/tag/v2026.7.0)
+
+### RenderHub-DCTLs
+
+December-2026-Bundle → December-2026-Bundle-2
+
+- Packages ten DCTLs for RH DCTL Manager and includes the starter PowerGrade.
+- The free bundle expires March 31, 2027. The provider offers perpetual Pro licenses.
+
+[Provider release notes](https://github.com/Senthil360/RenderHub-DCTLs/releases/tag/December-2026-Bundle-2)
+
+### shumai
+
+v0.7.3 → v0.7.6
+
+- Adds separate hardware acceleration settings for H.264 and HEVC.
+- Adds project-specific task controls and an option to share only the latest file version.
+
+[Provider release notes](https://github.com/shumaiOne/shumai/releases/tag/v0.7.6)
+
+### smoothyapp
+
+v3.7.0 → v4.5.0
+
+- Adds mixed-language captions and saved styles. Restores audio conversion and extraction.
+- Adds credit-based video generation for Pro and Max plans.
+- Version 4.5.0 is available for Mac and Windows. The provider directs Linux users to 4.0.2.
+
+[Provider release notes](https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0)
+
+### SubFix
+
+v3.5.0 → v3.5.3
+
+- Opens subtitle search and selection tools faster and checks cached results in the background.
+- Supports undo for individual replacements and fixes repeated transcription errors.
+
+[Provider release notes](https://github.com/HooperH/SubFix/releases/tag/v3.5.3)
+
+### tilter
+
+v0.1.7 → v0.1.8
+
+- Limits the preset installer to Resolume so it stays inactive in other hosts.
+
+[Provider release notes](https://github.com/stoatworks-labs/tilter/releases/tag/v0.1.8)
+
+### tscaps
+
+web-v0.7.0 → engine-v0.9.0
+
+- Web 0.8.0 adds template import and export and applies framing to multiple shots.
+- Fixes audio drift for trimmed MP4 files and exposes transcription progress.
+- Engine 0.9.0 adds word placement controls and configurable punctuation removal.
+
+[Provider release notes](https://github.com/francozanardi/tscaps/releases/tag/engine-v0.9.0) · [Web editor 0.8.0](https://github.com/francozanardi/tscaps/releases/tag/web-v0.8.0) · [MP4 sync issue #15](https://github.com/francozanardi/tscaps/issues/15) · [Shot framing issue #16](https://github.com/francozanardi/tscaps/issues/16) · [Transcription progress issue #17](https://github.com/francozanardi/tscaps/issues/17)
+
+### resolve-scripts
+
+Source update · 2026-12-16
+
+- Updates Resolve scripting references for 21.2.2.
+
+[Compare source revisions](https://github.com/thatcherfreeman/resolve-scripts/compare/e3b532291c410bfe495ced71a6b195b0fab58ccd...fba5c02e29bc1091209afbca7f763a9ce82c6a11) · [Source commit](https://github.com/thatcherfreeman/resolve-scripts/commit/fba5c02e29bc1091209afbca7f763a9ce82c6a11)
+
+### Resolve_Tools_Public
+
+Source update · 2026-12-22
+
+- Adds RL_CONTRAST for scene-linear contrast, with shadow fill, highlight rolloff, color controls and a curve overlay.
+
+[Compare source revisions](https://github.com/jdanna/Resolve_Tools_Public/compare/a5966b5691da9689168bd6357cd6aab80ac052a3...f5cc55b3add036aa86bf6f64b25dcdff75bf7474) · [Source commit](https://github.com/jdanna/Resolve_Tools_Public/commit/f5cc55b3add036aa86bf6f64b25dcdff75bf7474)
+
+### Jumper
+
+macOS 3749 (Apple silicon), 3750 (Intel), Windows 1638 → macOS 3797 (Apple silicon), Windows 1641
+
+- Adds multicam support in Resolve.
+- Moves faces between named people and adjusts grouping sensitivity.
+- Adds filtering by Summary Analysis.
+
+[macOS release notes](https://docs.getjumper.io/release-notes/macos) · [Windows release notes](https://docs.getjumper.io/release-notes/windows)
+
+### CrossFlow
+
+1.2.2 → 1.3.0
+
+- Rebuilds Premiere Pro titles as editable Fusion Text+ titles with keyframes.
+- Lists missing fonts and approximations. Media Encoder can render titles for an exact look.
+- Supports custom render presets and placing transcodes above disabled originals.
+
+[Provider release notes](https://nablast.com/release-notes/#v1-3-0)
+
+### fcp2aaf
+
+26.12.01 → 26.12.03
+
+- Keeps silenced sections as separate clips with adjustable gain.
+- Improves speed changes, dissolves, fades and audio preparation for multi-microphone projects.
+
+[Provider release notes](https://fcp2aaf.com/changelog/)
+
+### LogSortie
+
+2.1 → 2.2.1
+
+- Adds 13 DJI models for a total of 23 in version 2.2.
+- Fixes sidecar handling during rename and undo, including duplicate filenames from different cards.
+
+[Provider release notes](https://logsortie.com/changelog/)
+
+### Resolve Telemetry Overlay
+
+1.1.28 (build 202611281) → 1.1.30 (build 202612141)
+
+- Reads temperature and humidity from FIT files with separate source selection for each value.
+- Version 1.1.29 adds reconnection for expired COROS sessions.
+
+[Provider release notes](https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en)
+
+### MediaInfo
+
+26.10 → 26.12
+
+- Lists all supported output formats, including EBUCore+ and EBU QC Report.
+- Changes some format labels and reports displayed dimensions for rotated video.
+
+[Provider release notes](https://mediaarea.net/MediaInfo/ChangeLog)
+
+## Added resources
+
+- [Lined 2.0](https://lined2.com/) — Aligns dialogue in recorded takes with a screenplay on the Mac. Click a line to audition a take in Resolve and place it on the timeline. Supports Final Draft, Fountain and plain text. Free for two active scripts. Paid plans expand access.
+- [Glasspectrum](https://github.com/wbarreto00/Glasspectrum) — Lens emulation OFX with 50 presets, adjustable optical traits, bokeh, distortion and chromatic aberration. The provider supplies builds for Resolve 18.6 or later. Free. MIT license.
+- [Lens Debaser](https://github.com/blacktar/lens-debaser) — Metal OFX effect for lens character, including softness, diffusion, distortion and bokeh. Version 1.73 preserves loaded preset lists across node copies and saved projects. Free download. CC BY-NC-SA 4.0 terms.
+- [Resolve Media Pool Navigator](https://github.com/mjiggidy/resolve-mediapool-navigator) — Workflow Integration that opens Media Pool folders by typing a path. Includes autocomplete and searchable bookmarks. The v0.10 prerelease requires Python 3.12 or newer. Free. GPL-3.0 prerelease.
+
 ## v1.34 - Resolve 21.2.1 and verified provider updates (2026-12-10)
 
 ## Verified provider updates

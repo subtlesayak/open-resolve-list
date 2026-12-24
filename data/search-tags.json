@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy": "Generated from data/resources/*.json. Edit canonical records, then run npm run build.",
-  "reviewed_at": "2026-12-10",
+  "reviewed_at": "2026-12-25",
   "entries": [
     {
       "url": "https://tikastudio.gumroad.com/l/filmtitlepack",
@@ -3916,6 +3916,22 @@
       ]
     },
     {
+      "url": "https://github.com/wbarreto00/Glasspectrum",
+      "name": "Glasspectrum",
+      "tags": [
+        "lens emulation",
+        "anamorphic",
+        "bokeh",
+        "distortion",
+        "chromatic aberration",
+        "aces"
+      ],
+      "sources": [
+        "https://github.com/wbarreto00/Glasspectrum",
+        "https://github.com/wbarreto00/Glasspectrum/releases/tag/v1.0.7"
+      ]
+    },
+    {
       "url": "https://github.com/DorwinDT/GpxToFusion",
       "name": "GpxToFusion",
       "tags": [
@@ -4268,6 +4284,23 @@
       ]
     },
     {
+      "url": "https://github.com/blacktar/lens-debaser",
+      "name": "lens-debaser",
+      "tags": [
+        "lens character",
+        "metal",
+        "optical diffusion",
+        "bokeh",
+        "lens distortion",
+        "apple silicon"
+      ],
+      "sources": [
+        "https://github.com/blacktar/lens-debaser",
+        "https://github.com/blacktar/lens-debaser/releases/tag/v1.73",
+        "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html"
+      ]
+    },
+    {
       "url": "https://github.com/murtazatunio/lenscorrect-ofx",
       "name": "lenscorrect-ofx",
       "tags": [
@@ -4280,6 +4313,22 @@
       ],
       "sources": [
         "https://github.com/murtazatunio/lenscorrect-ofx"
+      ]
+    },
+    {
+      "url": "https://lined2.com/",
+      "name": "Lined 2.0",
+      "tags": [
+        "script sync",
+        "dialogue",
+        "screenplay",
+        "takes",
+        "fountain",
+        "final draft"
+      ],
+      "sources": [
+        "https://lined2.com/",
+        "https://www.reddit.com/r/ResolvePlugins/comments/1yr6nwa/missing_avids_scriptsync_in_davinci_resolve_meet/"
       ]
     },
     {
@@ -4688,10 +4737,12 @@
         "missing lut",
         "missing plugin",
         "timeline scan",
-        "lua"
+        "lua",
+        "dctl browser"
       ],
       "sources": [
         "https://mononodes.com/dctl-finder/",
+        "https://mononodes.com/",
         "https://mononodes.com/"
       ]
     },
@@ -6089,6 +6140,22 @@
       ],
       "sources": [
         "https://github.com/postflows/resolve-media-organizer"
+      ]
+    },
+    {
+      "url": "https://github.com/mjiggidy/resolve-mediapool-navigator",
+      "name": "resolve-mediapool-navigator",
+      "tags": [
+        "media pool",
+        "folder navigation",
+        "bookmarks",
+        "autocomplete",
+        "workflow integration"
+      ],
+      "sources": [
+        "https://github.com/mjiggidy/resolve-mediapool-navigator",
+        "https://github.com/mjiggidy/resolve-mediapool-navigator/releases/tag/v0.10",
+        "https://www.reddit.com/r/editors/comments/1yancr5/december_open_source_tools_around_post_production/"
       ]
     },
     {

@@ -108,10 +108,10 @@
       },
       {
         "field": "version",
-        "level": "documented",
         "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "note": "Verified provider version.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -124,11 +124,11 @@
       "name": "Resolve Telemetry Overlay",
       "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
       "kind": "vendor-version",
-      "version": "1.1.28 (build 202611281)",
+      "version": "1.1.30 (build 202612141)",
       "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
       "date": null,
       "date_kind": null,
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "note": "Original provider evidence reviewed."
     },
     "releaseDate": null,
@@ -136,6 +136,28 @@
     "stars": null,
     "metadataChecked": null,
     "history": [
+      {
+        "name": "Resolve Telemetry Overlay",
+        "display_name": "Resolve Telemetry Overlay",
+        "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
+        "from": "1.1.28 (build 202611281)",
+        "to": "1.1.30 (build 202612141)",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": null,
+        "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
+        "changes": [
+          "Reads temperature and humidity from FIT files with separate source selection for each value.",
+          "Version 1.1.29 adds reconnection for expired COROS sessions."
+        ],
+        "summary": "Reads temperature and humidity from FIT files with separate source selection for each value. Version 1.1.29 adds reconnection for expired COROS sessions.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en"
+          }
+        ]
+      },
       {
         "name": "Resolve Telemetry Overlay",
         "display_name": "Resolve Telemetry Overlay",

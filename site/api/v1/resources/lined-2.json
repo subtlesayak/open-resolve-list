@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "lined-2",
+    "name": "Lined 2.0",
+    "creator": "Lined",
+    "url": "https://lined2.com/",
+    "origin": "external",
+    "official": false,
+    "reference": false,
+    "category": "Community discoveries",
+    "kind": "workflow-app",
+    "tasks": [
+      "editing",
+      "workflow"
+    ],
+    "tags": [
+      "script sync",
+      "dialogue",
+      "screenplay",
+      "takes",
+      "fountain",
+      "final draft"
+    ],
+    "description": "Aligns dialogue in recorded takes with a screenplay on the Mac. Click a line to audition a take in Resolve and place it on the timeline. Supports Final Draft, Fountain and plain text.",
+    "access": "Free for two active scripts. Paid plans expand access.",
+    "accessGroup": "mixed",
+    "platforms": [
+      "macOS"
+    ],
+    "platformNotes": "Resolve Studio 21 on Apple Silicon Macs.",
+    "requirements": {
+      "editions": [
+        "Studio"
+      ],
+      "resolve": [
+        {
+          "edition": "Studio",
+          "min": "21"
+        }
+      ],
+      "architectures": [
+        "arm64"
+      ],
+      "gpu": null,
+      "processing": "local",
+      "pricing": "mixed",
+      "account": "unknown",
+      "dependencies": null,
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://lined2.com/",
+        "note": "Resolve Studio 21 on Apple Silicon Macs.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "requirements",
+        "source": "https://lined2.com/",
+        "note": "Resolve Studio 21 on Apple Silicon Macs.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "version",
+        "source": "https://lined2.com/",
+        "note": "Version confirmed by the provider.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "editions",
+        "source": "https://lined2.com/",
+        "note": "Documented edition support for the listed tool.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      },
+      {
+        "field": "processing",
+        "source": "https://lined2.com/",
+        "note": "Provider documents local processing.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
+      }
+    ],
+    "unknownFields": [],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "Lined 2.0",
+      "url": "https://lined2.com/",
+      "kind": "vendor-version",
+      "version": "2.0",
+      "source": "https://lined2.com/",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2026-12-25",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": null,
+    "activityDate": null,
+    "stars": null,
+    "metadataChecked": null,
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      }
+    ]
+  }
+}

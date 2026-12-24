@@ -2469,6 +2469,15 @@
       "kind": "fuse"
     },
     {
+      "id": "glasspectrum",
+      "name": "Glasspectrum",
+      "creator": "wbarreto00",
+      "url": "https://github.com/wbarreto00/Glasspectrum",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
+      "kind": "ofx"
+    },
+    {
       "id": "gpx-to-fusion",
       "name": "GpxToFusion",
       "creator": "DorwinDT",
@@ -2685,6 +2694,15 @@
       "kind": "dctl"
     },
     {
+      "id": "lens-debaser",
+      "name": "lens-debaser",
+      "creator": "blacktar",
+      "url": "https://github.com/blacktar/lens-debaser",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
+      "kind": "ofx"
+    },
+    {
       "id": "lenscorrect-ofx",
       "name": "lenscorrect-ofx",
       "creator": "murtazatunio",
@@ -2692,6 +2710,15 @@
       "origin": "github",
       "category": "Fusion, motion graphics, visual effects, and package management",
       "kind": "ofx"
+    },
+    {
+      "id": "lined-2",
+      "name": "Lined 2.0",
+      "creator": "Lined",
+      "url": "https://lined2.com/",
+      "origin": "external",
+      "category": "Community discoveries",
+      "kind": "workflow-app"
     },
     {
       "id": "lodge",
@@ -3823,6 +3850,15 @@
       "name": "resolve-media-organizer",
       "creator": "postflows",
       "url": "https://github.com/postflows/resolve-media-organizer",
+      "origin": "github",
+      "category": "Productivity scripts, workflow bridges, and integrations",
+      "kind": "workflow-app"
+    },
+    {
+      "id": "resolve-mediapool-navigator",
+      "name": "resolve-mediapool-navigator",
+      "creator": "mjiggidy",
+      "url": "https://github.com/mjiggidy/resolve-mediapool-navigator",
       "origin": "github",
       "category": "Productivity scripts, workflow bridges, and integrations",
       "kind": "workflow-app"

@@ -21,10 +21,11 @@
     "missing lut",
     "missing plugin",
     "timeline scan",
-    "lua"
+    "lua",
+    "dctl browser"
   ],
-  "description": "Color-page Lua script that finds missing DCTLs, LUTs and OFX effects, identifies the clips and nodes that use them, and exports a text report.",
-  "display_description": "Color-page Lua script that finds missing DCTLs, LUTs and OFX effects, identifies the clips and nodes that use them, and exports a text report.",
+  "description": "Color-page Lua script for finding missing DCTLs, LUTs and OFX effects, showing affected clips and nodes and exporting a text report. MONONODES also lists it as DCTL Browser.",
+  "display_description": "Color-page Lua script for finding missing DCTLs, LUTs and OFX effects, showing affected clips and nodes and exporting a text report. MONONODES also lists it as DCTL Browser.",
   "access": "Paid one-time purchase",
   "accessGroup": "paid",
   "platforms": [
@@ -99,8 +100,9 @@
   "history": [],
   "search_sources": [
     "https://mononodes.com/dctl-finder/",
+    "https://mononodes.com/",
     "https://mononodes.com/"
   ],
-  "tags_reviewed_at": "2026-12-10",
+  "tags_reviewed_at": "2026-12-25",
   "requirements_reviewed": true
 }

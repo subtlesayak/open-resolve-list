@@ -48,10 +48,10 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -68,18 +68,45 @@
       "name": "WyattBlue/auto-editor",
       "url": "https://github.com/WyattBlue/auto-editor",
       "kind": "stable-release",
-      "version": "31.12.0",
-      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.12.0",
-      "date": "2026-12-07T22:28:45Z",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "version": "31.13.0",
+      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0",
+      "date": "2026-12-19T21:00:07Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-07T22:28:45Z",
-    "activityDate": "2026-12-08T21:15:01Z",
-    "stars": 6377,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "releaseDate": "2026-12-19T21:00:07Z",
+    "activityDate": "2026-12-23T09:02:13Z",
+    "stars": 6590,
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "WyattBlue/auto-editor",
+        "display_name": "auto-editor",
+        "url": "https://github.com/WyattBlue/auto-editor",
+        "from": "31.12.0",
+        "to": "31.13.0",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-19T21:00:07Z",
+        "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0",
+        "changes": [
+          "Treats a zero-speed clip as a frame hold.",
+          "Accepts a directory for output and writes the exported file inside it, fixing issue #1298.",
+          "Speeds up motion and AAC audio analysis."
+        ],
+        "summary": "Treats a zero-speed clip as a frame hold. Accepts a directory for output and writes the exported file inside it, fixing issue #1298.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0"
+          },
+          {
+            "label": "Output directory issue #1298",
+            "url": "https://github.com/WyattBlue/auto-editor/issues/1298"
+          }
+        ]
+      },
       {
         "name": "WyattBlue/auto-editor",
         "display_name": "auto-editor",
@@ -238,6 +265,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

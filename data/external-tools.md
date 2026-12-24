@@ -69,7 +69,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 Blackmagic Design
 
-| [DaVinci Resolve — official downloads](https://www.blackmagicdesign.com/products/davinciresolve) | 🆓 Free edition; 💰 Studio license | 🪟 Windows · 🍎 macOS · 🐧 Linux | Official Resolve and Studio 21.2.1 downloads and release notes. Adds support for up to 2,048 audio bus channels, Panasonic V-Gamut and V-Log in RW2 photos, and multiple audio and effects fixes. Advanced scripting requires Studio. Mac builds require Apple Silicon and macOS 15 or later. |
+| [DaVinci Resolve — official downloads](https://www.blackmagicdesign.com/products/davinciresolve) | 🆓 Free edition; 💰 Studio license | 🪟 Windows · 🍎 macOS · 🐧 Linux | Official Resolve and Studio 21.2.2 downloads and release notes. Adds Blackmagic RAW 6.1 support and packed DCDM decoding. Studio adds DCDM encoding and selected Nikon camera controls. Advanced scripting requires Studio. Mac builds require Apple Silicon and macOS 15 or later. |
 
 #### 👤 Blackmagic Design
 
@@ -125,7 +125,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 Blackmagic Design
 
-| [Fusion Studio — official product](https://www.blackmagicdesign.com/products/fusion) | 💰 Licensed software | 🪟 Windows · 🍎 macOS · 🐧 Linux | Official Fusion Studio 21.2.1 standalone compositing application. Includes expanded scripting reference material and fixes for Text+, OpenPBR materials and multilayer EXR output. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required. |
+| [Fusion Studio — official product](https://www.blackmagicdesign.com/products/fusion) | 💰 Licensed software | 🪟 Windows · 🍎 macOS · 🐧 Linux | Official Fusion Studio 21.2.2 standalone compositing application. Adds Blackmagic RAW 6.1 support and fixes OpenPBR connections, EXR recovery and scripting. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required. |
 
 #### 👤 Blackmagic Design
 
@@ -588,13 +588,17 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 | [Layer AI for DaVinci Resolve](https://layer.ai/integrations/davinci-resolve) | Free installer with any Layer plan. Generation uses workspace credits. | macOS, Windows | Workflow Integration for Resolve Studio 19+ that generates video, stills and audio, then imports the results into the Media Pool and timeline. Also edits, reframes and upscales viewer frames. Requires a Layer account and uses workspace Creative Units. |
 
+#### 👤 Lined
+
+| [Lined 2.0](https://lined2.com/) | Free for two active scripts. Paid plans expand access. | macOS | Aligns dialogue in recorded takes with a screenplay on the Mac. Click a line to audition a take in Resolve and place it on the timeline. Supports Final Draft, Fountain and plain text. |
+
 #### 👤 bashframes
 
 | [Lodge](https://bashfra.me/lodge/) | Paid one-time license; three-day trial | macOS | Mac camera-card ingest with custom names, incremental copies and SHA-256 verification. Standalone companion with a paid license and trial. |
 
 #### 👤 Adrian Sava
 
-| [LogSortie](https://logsortie.com/) | First 30 clips free; paid one-time license | macOS | Sort original DJI Pocket footage by Log profile and recording mode before grading. Moves files; existing edits need relinking. Apple Silicon only. |
+| [LogSortie](https://logsortie.com/) | First 30 clips free; paid one-time license | macOS | Sorts DJI footage by recording profile and mode before grading. Supports 23 camera and drone models. Moving files can require relinking existing edits. Apple Silicon Macs only. |
 
 #### 👤 Lowepost
 
@@ -650,7 +654,7 @@ Generated from data/resources/*.json. Edit canonical records, then run npm run b
 
 #### 👤 MONONODES
 
-| [MONO DCTL Finder](https://mononodes.com/dctl-finder/) | Paid one-time purchase | Windows, macOS | Color-page Lua script that finds missing DCTLs, LUTs and OFX effects, identifies the clips and nodes that use them, and exports a text report. |
+| [MONO DCTL Finder](https://mononodes.com/dctl-finder/) | Paid one-time purchase | Windows, macOS | Color-page Lua script for finding missing DCTLs, LUTs and OFX effects, showing affected clips and nodes and exporting a text report. MONONODES also lists it as DCTL Browser. |
 
 #### 👤 MONONODES
 

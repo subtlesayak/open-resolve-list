@@ -5,7 +5,8 @@ export function browseEntry(entry){
  const {editions,resolve,architectures,processing,pricing}=entry.requirements;
  const coverage=evidenceCoverage(entry);
  const setupEvidence=setupEvidenceMask(entry);
- return {id,name,creator,url,origin,official,category,kind,tasks,tags,description,access,accessGroup,platforms,recommended,releaseDate,activityDate,stars,
+ return {id,name,creator,url,origin,official,category,kind,tasks,tags,description,access,accessGroup,platforms,releaseDate,activityDate,stars,
+  ...(recommended?{recommended}:{}),
   ...(reference?{reference}:{}),
   hasUnknownRequirements:entry.unknownFields.length>0,
   ...(setupEvidence?{setupEvidence}:{}),

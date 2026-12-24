@@ -35,9 +35,9 @@
   "platform_source": "https://github.com/zelikos/davincibox#readme",
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
-  "stars": 1055,
-  "last_pushed_at": "2026-11-30T22:43:06Z",
-  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
+  "stars": 1062,
+  "last_pushed_at": "2026-12-24T15:19:32Z",
+  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -53,10 +53,12 @@
     "name": "zelikos/davincibox",
     "url": "https://github.com/zelikos/davincibox",
     "kind": "stable-release",
-    "version": "v3.3.0",
-    "source": "https://github.com/zelikos/davincibox/releases/tag/v3.3.0",
-    "date": "2026-05-14T01:26:16Z",
-    "checked_at": "2026-09-15T05:06:04.860Z"
+    "version": "v3.6.0",
+    "source": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0",
+    "date": "2026-12-23T22:15:41Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
+    "date_kind": "release",
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -68,10 +70,10 @@
     },
     {
       "field": "version",
+      "source": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0",
+      "note": "Verified provider version.",
       "level": "documented",
-      "source": "https://github.com/zelikos/davincibox/releases/tag/v3.3.0",
-      "checked_at": "2026-09-15T05:06:04.860Z",
-      "note": "Recorded version evidence, not installation testing."
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [
@@ -82,7 +84,47 @@
   ],
   "recommended": false,
   "recommendation": null,
-  "history": [],
+  "history": [
+    {
+      "name": "zelikos/davincibox",
+      "display_name": "davincibox",
+      "url": "https://github.com/zelikos/davincibox",
+      "from": "v3.3.0",
+      "to": "v3.6.0",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-23T22:15:41Z",
+      "source": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0",
+      "changes": [
+        "Adds a command-line interface and checks for AMD GPUs on SteamOS.",
+        "Version 3.5.0 fixes GPU detection and silent Fairlight recording on PipeWire hosts.",
+        "Version 3.4.0 adds USB Speed Editor rules and removes Toolbx integration."
+      ],
+      "summary": "Adds a command-line interface and checks for AMD GPUs on SteamOS. Version 3.5.0 fixes GPU detection and silent Fairlight recording on PipeWire hosts.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0"
+        },
+        {
+          "label": "Fairlight and GPU fixes in v3.5.0",
+          "url": "https://github.com/zelikos/davincibox/releases/tag/v3.5.0"
+        },
+        {
+          "label": "Fairlight issue #280",
+          "url": "https://github.com/zelikos/davincibox/issues/280"
+        },
+        {
+          "label": "GPU detection issue #262",
+          "url": "https://github.com/zelikos/davincibox/issues/262"
+        },
+        {
+          "label": "USB rules in v3.4.0",
+          "url": "https://github.com/zelikos/davincibox/releases/tag/v3.4.0"
+        }
+      ]
+    }
+  ],
   "legacy_id": "18fb0d66cdc6",
   "search_sources": [
     "https://github.com/zelikos/davincibox"

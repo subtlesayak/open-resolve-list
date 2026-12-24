@@ -24,16 +24,16 @@
     "camera metadata",
     "footage sorting"
   ],
-  "description": "Sort original DJI Pocket footage by Log profile and recording mode before grading. Moves files; existing edits need relinking. Apple Silicon only.",
-  "display_description": "Sort original DJI Pocket footage by Log profile and recording mode before grading. Moves files; existing edits need relinking. Apple Silicon only.",
+  "description": "Sorts DJI footage by recording profile and mode before grading. Supports 23 camera and drone models. Moving files can require relinking existing edits. Apple Silicon Macs only.",
+  "display_description": "Sorts DJI footage by recording profile and mode before grading. Supports 23 camera and drone models. Moving files can require relinking existing edits. Apple Silicon Macs only.",
   "access": "First 30 clips free; paid one-time license",
   "accessGroup": "mixed",
   "platforms": [
     "macOS"
   ],
-  "platform_notes": "Apple Silicon macOS 13+ only; Windows and Intel Macs unsupported. Independent unsigned app; other cameras are not supported.",
+  "platform_notes": "Apple Silicon macOS 13+. For supported 360 models, the app reads MP4 clips.",
   "display_platforms": "macOS",
-  "display_platform_notes": "Apple Silicon macOS 13+ only; Windows and Intel Macs unsupported. Independent unsigned app; other cameras are not supported.",
+  "display_platform_notes": "Apple Silicon macOS 13+. For supported 360 models, the app reads MP4 clips.",
   "platform_source": "https://logsortie.com/",
   "platform_checked_at": "2026-11-21",
   "research_snapshot": "2026-11-21",
@@ -57,11 +57,11 @@
     "name": "LogSortie",
     "url": "https://logsortie.com/",
     "kind": "vendor-version",
-    "version": "2.1",
+    "version": "2.2.1",
     "source": "https://logsortie.com/changelog/",
     "date": null,
     "date_kind": null,
-    "checked_at": "2026-12-10T10:06:30.815Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
     "note": "Original provider evidence reviewed."
   },
   "evidence": [
@@ -88,16 +88,38 @@
     },
     {
       "field": "version",
-      "level": "documented",
       "source": "https://logsortie.com/changelog/",
-      "checked_at": "2026-12-10",
-      "note": "Version verified in the provider release notes."
+      "note": "Verified provider version.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [],
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "LogSortie",
+      "display_name": "LogSortie",
+      "url": "https://logsortie.com/",
+      "from": "2.1",
+      "to": "2.2.1",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": null,
+      "source": "https://logsortie.com/changelog/",
+      "changes": [
+        "Adds 13 DJI models for a total of 23 in version 2.2.",
+        "Fixes sidecar handling during rename and undo, including duplicate filenames from different cards."
+      ],
+      "summary": "Adds 13 DJI models for a total of 23 in version 2.2. Fixes sidecar handling during rename and undo, including duplicate filenames from different cards.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://logsortie.com/changelog/"
+        }
+      ]
+    },
     {
       "name": "LogSortie",
       "display_name": "LogSortie",

@@ -80,10 +80,10 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.3",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.0",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -97,18 +97,40 @@
       "name": "HooperH/SubFix",
       "url": "https://github.com/HooperH/SubFix",
       "kind": "stable-release",
-      "version": "v3.5.0",
-      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.0",
-      "date": "2026-12-03T06:14:12Z",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "version": "v3.5.3",
+      "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.3",
+      "date": "2026-12-24T10:15:11Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-03T06:14:12Z",
-    "activityDate": "2026-12-03T06:14:39Z",
-    "stars": 46,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "releaseDate": "2026-12-24T10:15:11Z",
+    "activityDate": "2026-12-24T10:24:39Z",
+    "stars": 48,
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "HooperH/SubFix",
+        "display_name": "SubFix",
+        "url": "https://github.com/HooperH/SubFix",
+        "from": "v3.5.0",
+        "to": "v3.5.3",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-24T10:15:11Z",
+        "source": "https://github.com/HooperH/SubFix/releases/tag/v3.5.3",
+        "changes": [
+          "Opens subtitle search and selection tools faster and checks cached results in the background.",
+          "Supports undo for individual replacements and fixes repeated transcription errors."
+        ],
+        "summary": "Opens subtitle search and selection tools faster and checks cached results in the background. Supports undo for individual replacements and fixes repeated transcription errors.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/HooperH/SubFix/releases/tag/v3.5.3"
+          }
+        ]
+      },
       {
         "name": "HooperH/SubFix",
         "display_name": "SubFix",
@@ -266,6 +288,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

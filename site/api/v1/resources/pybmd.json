@@ -50,10 +50,10 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.7.0",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -69,18 +69,40 @@
       "name": "WheheoHu/pybmd",
       "url": "https://github.com/WheheoHu/pybmd",
       "kind": "stable-release",
-      "version": "v2026.6.0",
-      "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.6.0",
-      "date": "2026-12-10T06:57:59Z",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "version": "v2026.7.0",
+      "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.7.0",
+      "date": "2026-12-18T05:15:30Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-10T06:57:59Z",
-    "activityDate": "2026-12-10T06:57:41Z",
+    "releaseDate": "2026-12-18T05:15:30Z",
+    "activityDate": "2026-12-18T05:15:16Z",
     "stars": 37,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "WheheoHu/pybmd",
+        "display_name": "pybmd",
+        "url": "https://github.com/WheheoHu/pybmd",
+        "from": "v2026.6.0",
+        "to": "v2026.7.0",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-18T05:15:30Z",
+        "source": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.7.0",
+        "changes": [
+          "Marker queries now return typed MarkerInfo objects keyed by frame number.",
+          "In and out queries return typed ranges. Existing code that reads dictionary keys needs updating."
+        ],
+        "summary": "Marker queries now return typed MarkerInfo objects keyed by frame number. In and out queries return typed ranges. Existing code that reads dictionary keys needs updating.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/WheheoHu/pybmd/releases/tag/v2026.7.0"
+          }
+        ]
+      },
       {
         "name": "WheheoHu/pybmd",
         "display_name": "pybmd",
@@ -163,6 +185,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

@@ -19,7 +19,7 @@
       "host application",
       "official"
     ],
-    "description": "Official Fusion Studio 21.2.1 standalone compositing application. Includes expanded scripting reference material and fixes for Text+, OpenPBR materials and multilayer EXR output. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required.",
+    "description": "Official Fusion Studio 21.2.2 standalone compositing application. Adds Blackmagic RAW 6.1 support and fixes OpenPBR connections, EXR recovery and scripting. Mac builds require Apple Silicon and macOS 15 or later. A compatible license is required.",
     "access": "💰 Licensed software",
     "accessGroup": "paid",
     "platforms": [
@@ -42,24 +42,24 @@
     "evidence": [
       {
         "field": "version",
+        "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
       },
       {
         "field": "platforms",
+        "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+        "note": "Official release notes list Windows, macOS and Linux.",
         "level": "documented",
-        "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
-        "checked_at": "2026-12-10",
-        "note": "Official release notes list Windows, macOS and Linux."
+        "checked_at": "2026-12-25"
       },
       {
         "field": "requirements",
+        "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+        "note": "Mac builds require Apple Silicon and macOS 15 or later. See the official notes for platform-specific requirements.",
         "level": "documented",
-        "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
-        "checked_at": "2026-12-10",
-        "note": "macOS requires Apple Silicon and macOS 15 or later. Check the official release notes for the requirements on each platform."
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -75,18 +75,45 @@
       "name": "Fusion Studio — official product",
       "url": "https://www.blackmagicdesign.com/products/fusion",
       "kind": "vendor-version",
-      "version": "21.2.1",
-      "source": "https://www.blackmagicdesign.com/support/readme/4963c2f84cfb458c92f9f9ad8e188cba",
-      "date": "2026-12-02",
+      "version": "21.2.2",
+      "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+      "date": "2026-12-15",
       "date_kind": "release",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-02",
+    "releaseDate": "2026-12-15",
     "activityDate": null,
     "stars": null,
     "metadataChecked": null,
     "history": [
+      {
+        "name": "Fusion Studio — official product",
+        "display_name": "Fusion Studio — official product",
+        "url": "https://www.blackmagicdesign.com/products/fusion",
+        "from": "21.2.1",
+        "to": "21.2.2",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-15",
+        "source": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e",
+        "changes": [
+          "Adds Blackmagic RAW 6.1 SDK support.",
+          "Fixes connections between OpenPBR materials.",
+          "Corrects saved viewer buffer LUT settings.",
+          "Improves recovery after EXR read errors.",
+          "Corrects points returned by the Fuse shape GetPoints method.",
+          "Fixes font metrics in scripting calls.",
+          "Includes performance and stability fixes."
+        ],
+        "summary": "Adds Blackmagic RAW 6.1 SDK support. Fixes connections between OpenPBR materials.",
+        "changelogs": [
+          {
+            "label": "Official Fusion Studio release notes",
+            "url": "https://www.blackmagicdesign.com/support/readme/d3870f68408347a092360d8458ef589e"
+          }
+        ]
+      },
       {
         "name": "Fusion Studio — official product",
         "display_name": "Fusion Studio — official product",

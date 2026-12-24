@@ -37,9 +37,9 @@
   "platform_source": "https://github.com/vulture-s/arkiv#readme",
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
-  "stars": 84,
-  "last_pushed_at": "2026-12-10T09:56:07Z",
-  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
+  "stars": 87,
+  "last_pushed_at": "2026-12-24T21:07:57Z",
+  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -55,12 +55,12 @@
     "name": "vulture-s/arkiv",
     "url": "https://github.com/vulture-s/arkiv",
     "kind": "stable-release",
-    "version": "v1.9.0",
-    "source": "https://github.com/vulture-s/arkiv/releases/tag/v1.9.0",
-    "date": "2026-11-11T03:47:17Z",
-    "checked_at": "2026-11-14T07:53:12.819Z",
+    "version": "v1.10.0",
+    "source": "https://github.com/vulture-s/arkiv/releases/tag/v1.10.0",
+    "date": "2026-12-10T10:18:09Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
     "date_kind": "release",
-    "note": "Original provider source reviewed."
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -72,10 +72,10 @@
     },
     {
       "field": "version",
+      "source": "https://github.com/vulture-s/arkiv/releases/tag/v1.10.0",
+      "note": "Verified provider version.",
       "level": "documented",
-      "source": "https://github.com/vulture-s/arkiv/releases/tag/v1.9.0",
-      "checked_at": "2026-11-14T07:53:12.819Z",
-      "note": "Provider release evidence."
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [
@@ -87,6 +87,27 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "vulture-s/arkiv",
+      "display_name": "arkiv",
+      "url": "https://github.com/vulture-s/arkiv",
+      "from": "v1.9.0",
+      "to": "v1.10.0",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-10T10:18:09Z",
+      "source": "https://github.com/vulture-s/arkiv/releases/tag/v1.10.0",
+      "changes": [
+        "Publishes macOS Apple Silicon and Windows x64 builds. Both installers are unsigned."
+      ],
+      "summary": "Publishes macOS Apple Silicon and Windows x64 builds. Both installers are unsigned.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/vulture-s/arkiv/releases/tag/v1.10.0"
+        }
+      ]
+    },
     {
       "name": "vulture-s/arkiv",
       "url": "https://github.com/vulture-s/arkiv",

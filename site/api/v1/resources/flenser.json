@@ -58,10 +58,10 @@
       },
       {
         "field": "version",
+        "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.8",
+        "note": "Verified provider version.",
         "level": "documented",
-        "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.7",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -76,18 +76,39 @@
       "name": "stoatworks-labs/flenser",
       "url": "https://github.com/stoatworks-labs/flenser",
       "kind": "stable-release",
-      "version": "v0.1.7",
-      "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.7",
-      "date": "2026-11-29T17:40:10Z",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "version": "v0.1.8",
+      "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.8",
+      "date": "2026-12-19T18:15:33Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-11-29T17:40:10Z",
-    "activityDate": "2026-11-29T18:26:49Z",
+    "releaseDate": "2026-12-19T18:15:33Z",
+    "activityDate": "2026-12-19T20:17:12Z",
     "stars": 1,
-    "metadataChecked": "2026-12-10T09:58:25.520Z",
+    "metadataChecked": "2026-12-24T21:10:32.670Z",
     "history": [
+      {
+        "name": "stoatworks-labs/flenser",
+        "display_name": "flenser",
+        "url": "https://github.com/stoatworks-labs/flenser",
+        "from": "v0.1.7",
+        "to": "v0.1.8",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-19T18:15:33Z",
+        "source": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.8",
+        "changes": [
+          "Limits the preset installer to Resolume so it stays inactive in other hosts."
+        ],
+        "summary": "Limits the preset installer to Resolume so it stays inactive in other hosts.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/stoatworks-labs/flenser/releases/tag/v0.1.8"
+          }
+        ]
+      },
       {
         "name": "stoatworks-labs/flenser",
         "display_name": "flenser",
@@ -151,6 +172,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

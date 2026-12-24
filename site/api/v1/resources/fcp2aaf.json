@@ -74,10 +74,10 @@
       },
       {
         "field": "version",
-        "level": "documented",
         "source": "https://fcp2aaf.com/changelog/",
-        "checked_at": "2026-12-10",
-        "note": "Version verified in the provider release notes."
+        "note": "Verified provider version.",
+        "level": "documented",
+        "checked_at": "2026-12-25"
       }
     ],
     "unknownFields": [
@@ -91,18 +91,40 @@
       "name": "fcp2aaf",
       "url": "https://fcp2aaf.com/",
       "kind": "vendor-version",
-      "version": "26.12.01",
+      "version": "26.12.03",
       "source": "https://fcp2aaf.com/changelog/",
-      "date": "2026-12-01",
+      "date": "2026-12-23",
       "date_kind": "release",
-      "checked_at": "2026-12-10T10:06:30.815Z",
+      "checked_at": "2026-12-24T21:17:48.409Z",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-01",
+    "releaseDate": "2026-12-23",
     "activityDate": null,
     "stars": null,
     "metadataChecked": null,
     "history": [
+      {
+        "name": "fcp2aaf",
+        "display_name": "fcp2aaf",
+        "url": "https://fcp2aaf.com/",
+        "from": "26.12.01",
+        "to": "26.12.03",
+        "release": "v1.35",
+        "catalogue_date": "2026-12-25",
+        "upstream_date": "2026-12-23",
+        "source": "https://fcp2aaf.com/changelog/",
+        "changes": [
+          "Keeps silenced sections as separate clips with adjustable gain.",
+          "Improves speed changes, dissolves, fades and audio preparation for multi-microphone projects."
+        ],
+        "summary": "Keeps silenced sections as separate clips with adjustable gain. Improves speed changes, dissolves, fades and audio preparation for multi-microphone projects.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://fcp2aaf.com/changelog/"
+          }
+        ]
+      },
       {
         "name": "fcp2aaf",
         "display_name": "fcp2aaf",
@@ -252,6 +274,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.35",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"
+      },
       {
         "version": "v1.34",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.34"

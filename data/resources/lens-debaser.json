@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "lens-debaser",
+  "name": "lens-debaser",
+  "creator": "blacktar",
+  "urls": {
+    "canonical": "https://github.com/blacktar/lens-debaser",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Color grading, DCTLs, film looks, and color science",
+  "kind": "ofx",
+  "tasks": [
+    "color"
+  ],
+  "tags": [
+    "lens character",
+    "metal",
+    "optical diffusion",
+    "bokeh",
+    "lens distortion",
+    "apple silicon"
+  ],
+  "description": "Metal OFX effect for lens character, including softness, diffusion, distortion and bokeh. Version 1.73 preserves loaded preset lists across node copies and saved projects.",
+  "display_description": "Metal OFX effect for lens character, including softness, diffusion, distortion and bokeh. Version 1.73 preserves loaded preset lists across node copies and saved projects.",
+  "access": "Free download. CC BY-NC-SA 4.0 terms.",
+  "accessGroup": "free",
+  "platforms": [
+    "macOS"
+  ],
+  "platform_notes": "Apple Silicon and macOS 26 or later. Provider lists Resolve Free and Studio.",
+  "display_platforms": "macOS",
+  "display_platform_notes": "Apple Silicon and macOS 26 or later. Provider lists Resolve Free and Studio.",
+  "platform_source": "https://github.com/blacktar/lens-debaser/releases/tag/v1.73",
+  "platform_checked_at": "2026-12-25",
+  "research_snapshot": "2026-12-25",
+  "stars": 0,
+  "last_pushed_at": "2026-11-12T08:28:17Z",
+  "metadata_checked_at": "2026-12-24T21:17:48.409Z",
+  "requirements": {
+    "editions": [
+      "Free",
+      "Studio"
+    ],
+    "resolve": [],
+    "architectures": [
+      "arm64"
+    ],
+    "gpu": "Apple Silicon with Metal.",
+    "processing": "unknown",
+    "pricing": "free",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "blacktar/lens-debaser",
+    "url": "https://github.com/blacktar/lens-debaser",
+    "kind": "stable-release",
+    "version": "v1.73",
+    "source": "https://github.com/blacktar/lens-debaser/releases/tag/v1.73",
+    "date": "2026-10-26T10:17:18Z",
+    "date_kind": "release",
+    "checked_at": "2026-12-25",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html",
+      "note": "Apple Silicon and macOS 26 or later. Provider lists Resolve Free and Studio.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "requirements",
+      "source": "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html",
+      "note": "Apple Silicon and macOS 26 or later. Provider lists Resolve Free and Studio.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/blacktar/lens-debaser/releases/tag/v1.73",
+      "note": "Version confirmed by the provider.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "field": "editions",
+      "source": "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html",
+      "note": "Documented edition support for the listed tool.",
+      "level": "documented",
+      "checked_at": "2026-12-25"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/blacktar/lens-debaser",
+    "https://github.com/blacktar/lens-debaser/releases/tag/v1.73",
+    "https://vidarandersen.com/dmz/lens-debaser-ofx/index.html"
+  ],
+  "tags_reviewed_at": "2026-12-25",
+  "requirements_reviewed": true
+}

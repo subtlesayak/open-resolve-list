@@ -40,8 +40,8 @@
   "platform_checked_at": "2026-09-15",
   "research_snapshot": "2026-09-15",
   "stars": 2,
-  "last_pushed_at": "2026-11-29T04:29:49Z",
-  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
+  "last_pushed_at": "2026-12-19T18:38:17Z",
+  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -57,12 +57,12 @@
     "name": "stoatworks-labs/macroblock",
     "url": "https://github.com/stoatworks-labs/macroblock",
     "kind": "stable-release",
-    "version": "v0.1.5",
-    "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
-    "date": "2026-11-29T02:37:09Z",
-    "checked_at": "2026-11-29T19:53:20.063Z",
+    "version": "v0.1.6",
+    "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.6",
+    "date": "2026-12-19T18:08:16Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
     "date_kind": "release",
-    "note": "Original provider source reviewed."
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -81,10 +81,10 @@
     },
     {
       "field": "version",
+      "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.6",
+      "note": "Verified provider version.",
       "level": "documented",
-      "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.5",
-      "checked_at": "2026-11-29T19:53:20.063Z",
-      "note": "Original provider evidence."
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [
@@ -95,6 +95,27 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "stoatworks-labs/macroblock",
+      "display_name": "macroblock",
+      "url": "https://github.com/stoatworks-labs/macroblock",
+      "from": "v0.1.5",
+      "to": "v0.1.6",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-19T18:08:16Z",
+      "source": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.6",
+      "changes": [
+        "Limits the preset installer to Resolume so it stays inactive in other hosts."
+      ],
+      "summary": "Limits the preset installer to Resolume so it stays inactive in other hosts.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/stoatworks-labs/macroblock/releases/tag/v0.1.6"
+        }
+      ]
+    },
     {
       "name": "stoatworks-labs/macroblock",
       "display_name": "macroblock",

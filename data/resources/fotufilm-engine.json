@@ -39,9 +39,9 @@
   "platform_source": "https://github.com/DhaliwalX/fotufilm-engine#readme",
   "platform_checked_at": "2026-09-08",
   "research_snapshot": "2026-09-08",
-  "stars": 241,
-  "last_pushed_at": "2026-12-10T03:15:39Z",
-  "metadata_checked_at": "2026-12-10T09:58:25.520Z",
+  "stars": 257,
+  "last_pushed_at": "2026-12-24T15:11:11Z",
+  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -57,10 +57,10 @@
     "name": "DhaliwalX/fotufilm-engine",
     "url": "https://github.com/DhaliwalX/fotufilm-engine",
     "kind": "stable-release",
-    "version": "v1.19",
-    "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
-    "date": "2026-12-09T23:48:41Z",
-    "checked_at": "2026-12-10T10:06:30.815Z",
+    "version": "v1.20",
+    "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.20",
+    "date": "2026-12-14T20:10:40Z",
+    "checked_at": "2026-12-24T21:17:48.409Z",
     "date_kind": "release",
     "note": "Original provider evidence reviewed."
   },
@@ -81,10 +81,10 @@
     },
     {
       "field": "version",
+      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.20",
+      "note": "Verified provider version.",
       "level": "documented",
-      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.19",
-      "checked_at": "2026-12-10",
-      "note": "Version verified in the provider release notes."
+      "checked_at": "2026-12-25"
     }
   ],
   "unknownFields": [
@@ -95,6 +95,28 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "DhaliwalX/fotufilm-engine",
+      "display_name": "fotufilm-engine",
+      "url": "https://github.com/DhaliwalX/fotufilm-engine",
+      "from": "v1.19",
+      "to": "v1.20",
+      "release": "v1.35",
+      "catalogue_date": "2026-12-25",
+      "upstream_date": "2026-12-14T20:10:40Z",
+      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.20",
+      "changes": [
+        "Adds a Mac beta for scanning negatives with a connected Nikon camera.",
+        "Combines pixel-shift captures and brings exposure and color adjustments into one Print panel."
+      ],
+      "summary": "Adds a Mac beta for scanning negatives with a connected Nikon camera. Combines pixel-shift captures and brings exposure and color adjustments into one Print panel.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v1.20"
+        }
+      ]
+    },
     {
       "name": "DhaliwalX/fotufilm-engine",
       "display_name": "fotufilm-engine",
