@@ -1,7 +1,7 @@
 import {installDiscoveryEvents} from './discovery-events.mjs';
 import {FORMAT_LABELS} from './model.mjs';
 import {resourceIds,creatorIds} from './analytics-ids.mjs';
-import {umamiConfig} from './analytics-config.mjs?v=2';
+import {umamiConfig} from './analytics-config.mjs?v=3';
 
 const origin = 'https://subtlesayak.github.io';
 const prefix = '/open-resolve-list/';
@@ -71,6 +71,24 @@ function startAnalytics() {
     const data = clickData(analyticsEvent, analyticsId, analyticsPlacement);
     if (data) send(analyticsEvent, data);
   };
+  const trackNavigation = event => {
+    const link = event.target.closest?.('a[href]');
+    if (!link || link.origin !== origin || link.pathname === page.pathname) return;
+    if (link.pathname === prefix + 'directory.html') send('directory_opened');
+    const id = /^resource\/([a-z0-9-]+)\/$/.exec(link.pathname.slice(prefix.length))?.[1];
+    if (link.pathname.startsWith(prefix) && resourceIds.includes(id)) {
+      send('resource_selected', {id, placement: 'link'});
+    }
+  };
+  document.addEventListener('click', trackNavigation);
+  document.addEventListener('auxclick', event => {
+    if (event.button === 1) trackNavigation(event);
+  });
+  document.addEventListener('resolve:resource-opened', event => {
+    if (resourceIds.includes(event.detail)) {
+      send('resource_selected', {id: event.detail, placement: 'dialog'});
+    }
+  });
   document.addEventListener('click', trackLink);
   document.addEventListener('auxclick', event => {
     if (event.button === 1) trackLink(event);
