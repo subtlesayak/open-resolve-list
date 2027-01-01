@@ -12,6 +12,7 @@ import {DEFAULTS,UNFILTERED,TASKS,FORMAT_LABELS,collectResolveVersions,LEVELS,MA
 const $=s=>document.querySelector(s), make=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;};
 const link=(text,url)=>{if(url==='https://www.blackmagicdesign.com/api/support/us/downloads.json'){url='https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion';if(text==='Upstream source')text='Official downloads & release notes';}const a=make('a',text);try{if(new URL(url,location.href).protocol==='https:')a.href=url;}catch{}return a;};
 function originalLink(label, entry, placement) {
+ if (entry.unavailable) return make('p', 'Unavailable · Official source offline', 'source-unavailable');
  const anchor = link(label, entry.url);
  anchor.classList.add('source-cta');
  Object.assign(anchor.dataset, {analyticsEvent: 'tool_outbound_click', analyticsId: entry.id, analyticsPlacement: placement});

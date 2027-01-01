@@ -104,7 +104,17 @@ async function websites(external){
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
  fs.mkdirSync(dir,{recursive:true});
- if(process.argv.includes('--github'))github(loadCanonicalResources(root).filter(record=>record.origin==='github').map(toCatalogueEntry));
+ if(process.argv.includes('--github')){
+  const records=loadCanonicalResources(root).filter(record=>record.origin==='github');
+  github(records.map(toCatalogueEntry));
+  const unavailable=records.filter(record=>record.unavailable);
+  const checks=await pool(unavailable,async record=>({
+   id:record.id,
+   ...await fetchPage(record.urls.canonical),
+  }));
+  save('unavailable-sources',checks);
+  console.log(`Rechecked ${checks.length} unavailable sources for recovery or redirects.`);
+ }
  else if(process.argv.includes('--github-changelogs'))githubLogs();
  else if(process.argv.includes('--external'))await websites(loadCanonicalResources(root).filter(record=>record.origin==='external').map(toCatalogueEntry));
  else throw Error('Choose --github, --github-changelogs, or --external. Outputs go to .research/update-check for review.');

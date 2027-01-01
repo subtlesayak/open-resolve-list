@@ -1,5 +1,7 @@
 # Listing updates
 
+Recheck OSide Resolve MCP, BarkTed, Cinekive and every unavailable listing on each update. Keep the unavailable flag until the original source returns or a working official replacement is verified. Follow the restoration steps in [Every listings update](WEBSITE.md#every-listings-update).
+
 Before each update, verify the latest published catalogue release and the previous review cutoff. Cover the entire interval through the current run, including any gap before publication. Follow the date-window and incomplete-check rules in [Every listings update](WEBSITE.md#every-listings-update).
 
 Treat every "update listings" request as a review of **all sources used by this project so far**, not only the latest additions or the main Resolve subreddit. Follow [Every listings update](WEBSITE.md#every-listings-update) and [Contributing](CONTRIBUTING.md).

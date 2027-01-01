@@ -1914,6 +1914,7 @@
     },
     {
       "id": "barkted",
+      "unavailable": true,
       "name": "BarkTed",
       "creator": "TeddieWang",
       "url": "https://github.com/TeddieWang/BarkTed",
@@ -4046,6 +4047,7 @@
     },
     {
       "id": "cinekive",
+      "unavailable": true,
       "name": "cinekive",
       "creator": "Gianluca-Improta",
       "url": "https://github.com/Gianluca-Improta/cinekive",
@@ -18865,6 +18867,7 @@
     },
     {
       "id": "oside-resolve-mcp",
+      "unavailable": true,
       "name": "oside-resolve-mcp",
       "creator": "OSideMedia",
       "url": "https://github.com/OSideMedia/oside-resolve-mcp",

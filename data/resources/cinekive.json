@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "id": "cinekive",
+  "unavailable": true,
   "name": "cinekive",
   "creator": "Gianluca-Improta",
   "urls": {

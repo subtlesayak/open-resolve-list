@@ -8,6 +8,7 @@
     "origin": "github",
     "official": false,
     "reference": false,
+    "unavailable": true,
     "category": "Productivity scripts, workflow bridges, and integrations",
     "kind": "workflow-app",
     "tasks": [

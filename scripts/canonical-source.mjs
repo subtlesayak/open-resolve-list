@@ -32,6 +32,7 @@ export function toSiteEntry(record) {
   return {
     id: record.id, name: record.name, creator: record.creator, url: record.urls.canonical,
     origin: record.origin, official: record.official, reference: record.reference,
+    ...(record.unavailable ? {unavailable:true} : {}),
     category: record.category, kind: record.kind, tasks: record.tasks, tags: record.tags, description: record.description,
     access: record.access, accessGroup: record.accessGroup || accessGroup(record.access), platforms: record.platforms,
     platformNotes: record.platform_notes, requirements: record.requirements, evidence: record.evidence,

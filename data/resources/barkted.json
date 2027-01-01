@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "id": "barkted",
+  "unavailable": true,
   "name": "BarkTed",
   "creator": "TeddieWang",
   "urls": {

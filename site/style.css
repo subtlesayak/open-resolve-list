@@ -70,6 +70,11 @@ button:disabled {
   text-decoration:none;
   margin:4px 20px 4px 0
 }
+.source-unavailable {
+  color:var(--accent);
+  font-weight:650;
+  margin:0;
+}
 .source-cta {
   display:inline-flex;
   align-items:center;

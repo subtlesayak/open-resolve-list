@@ -26,6 +26,7 @@ export function validateResource(record) {
   for (const key of ['name', 'creator', 'category', 'kind', 'description', 'access', 'origin']) assert(typeof record[key] === 'string' && record[key].trim(), `${record.id}: missing ${key}`);
   assert(RESOURCE_KINDS.includes(record.kind), `${record.id}: unsupported kind ${record.kind}`);
   assert(['github', 'external'].includes(record.origin), `${record.id}: invalid origin`);
+  assert(record.unavailable === undefined || typeof record.unavailable === 'boolean', `${record.id}: invalid availability flag`);
   assert(record.urls && Array.isArray(record.urls.previous), `${record.id}: invalid URLs block`);
   https(record.urls.canonical, `${record.id} canonical URL`);
   for (const url of record.urls.previous) https(url, `${record.id} previous URL`);

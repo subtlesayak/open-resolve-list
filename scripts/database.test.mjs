@@ -18,6 +18,16 @@ test('canonical records validate without legacy files or an index',()=>{
  try{fs.mkdirSync(path.join(temp,'data/resources'),{recursive:true});const record=records[0];fs.writeFileSync(path.join(temp,'data/resources',record.id+'.json'),JSON.stringify(record));assert.deepEqual(loadCanonicalResources(temp),[record]);}
  finally{assert.ok(path.resolve(temp).startsWith(path.resolve(os.tmpdir())+path.sep));fs.rmSync(temp,{recursive:true,force:true});}
 });
+test('unavailable sources retain their listing and history without an active source button',()=>{
+ const entry=entries.find(item=>item.history.length);
+ const unavailable={...entry,unavailable:true};
+ assert.equal(browseEntry(unavailable).unavailable,true);
+ const html=resourceView(unavailable,entries);
+ assert.match(html,/Unavailable · The official source is offline/);
+ assert.match(html,/Version history/);
+ assert.doesNotMatch(html,/class="source-cta"/);
+ assert.match(resourceView({...unavailable,unavailable:false},entries),/class="source-cta"/);
+});
 test('compact index preserves filter results for every supported format and requirement facet',()=>{
  const cases=[...Object.keys(FORMAT_LABELS).map(kind=>({kind})),...['Windows','macOS','Linux','iPadOS'].map(platform=>({platform})),...collectResolveVersions(entries).map(resolve=>({resolve})),...['documented','creator','tested','unknown'].map(evidence=>({evidence})),{q:'Fusion macro'},{kind:'dctl',platform:'Windows',access:'free'}];
  for(const patch of cases){const state={...DEFAULTS,...patch};assert.deepEqual(filterEntries(compact,state).map(e=>e.id),filterEntries(entries,state).map(e=>e.id),JSON.stringify(patch));}

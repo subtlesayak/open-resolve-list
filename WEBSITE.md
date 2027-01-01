@@ -84,6 +84,7 @@ An update run follows this order:
 
 1. Build the accumulated source checklist.
 2. Check every maintained GitHub repository, its releases, tags and discovered changelogs. Review the catalogue and upstream issue queues using the [GitHub issues review](#github-issues-review).
+   Recheck [OSide Resolve MCP](https://github.com/OSideMedia/oside-resolve-mcp), [BarkTed](https://github.com/TeddieWang/BarkTed), [Cinekive](https://github.com/Gianluca-Improta/cinekive) and every record with `unavailable: true` on every run, regardless of the date window. Open the official URL, follow redirects and check the maintainer’s public projects and website for a move. Retain the flag for unresolved links, access errors and unverified mirrors. Remove it only when the official project is accessible again or the maintainer confirms a working replacement. For a move, update the canonical URL and retain the old URL as an alias. Record the result locally and rebuild the site.
 3. Check external providers, BMD support pages, marketplaces and all maintained Reddit communities across the review window.
 4. Verify every candidate against its original provider.
 5. Update canonical records, versions, tags, platforms and compatibility evidence.

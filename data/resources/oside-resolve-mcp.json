@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "id": "oside-resolve-mcp",
+  "unavailable": true,
   "name": "oside-resolve-mcp",
   "creator": "OSideMedia",
   "urls": {

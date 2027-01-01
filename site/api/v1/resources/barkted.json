@@ -8,6 +8,7 @@
     "origin": "github",
     "official": false,
     "reference": false,
+    "unavailable": true,
     "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
     "kind": "subtitle-tool",
     "tasks": [

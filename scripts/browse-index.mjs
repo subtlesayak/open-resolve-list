@@ -8,6 +8,7 @@ export function browseEntry(entry){
  const {kind:versionKind,version}=entry.version;
  return {id,name,creator,url,origin,category,kind,tasks,tags,description,access,accessGroup,platforms,releaseDate,activityDate,stars,
   ...(official?{official:true}:{}),
+  ...(entry.unavailable?{unavailable:true}:{}),
   ...(recommended?{recommended}:{}),
   ...(reference?{reference}:{}),
   hasUnknownRequirements:entry.unknownFields.length>0,
