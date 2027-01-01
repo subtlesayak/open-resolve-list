@@ -22,9 +22,8 @@ export function evidenceCoverage(entry) {
  const fields=EVIDENCE_FIELDS.map(field=>({key:field.key,label:field.label,known:field.known(entry),evidence:fieldEvidence(entry,field.key)}));
  return {total:fields.length,established:fields.filter(field=>field.known).length,fields};
 }
-// Official Blackmagic resources are opt-in in the catalogue. The UI exposes a
-// positive "Show" checkbox while shared URLs retain `hide` as the default.
-export const DEFAULTS = { q:'', task:'', kind:'', platform:'', edition:'', resolve:'', access:'', processing:'', pricing:'', architecture:'', evidence:'', official:'hide', sort:'name', mode:'all' };
+// Both visibility controls require an explicit opt-in.
+export const DEFAULTS = { q:'', task:'', kind:'', platform:'', edition:'', resolve:'', access:'', processing:'', pricing:'', architecture:'', evidence:'', official:'hide', unavailable:'hide', sort:'name', mode:'all' };
 export const UNFILTERED = {...DEFAULTS,edition:''};
 export const MAX_COMPARE = 3;
 const GENERIC_COMPARE_KINDS = new Set(['other','reference','guide','directory']);
@@ -88,7 +87,7 @@ export function searchScore(entry, query) {
 export function filterEntries(entries,state) {
  const words=normalizeSearch(state.q||'').split(/\s+/).filter(Boolean);
  return entries.filter(e=>{
-  if(state.official==='hide'&&e.official)return false;
+  if((state.official!=='show'&&e.official)||(state.unavailable!=='show'&&e.unavailable))return false;
   if(words.length){const searchable=searchIndex(e);if(!words.every(w=>searchable.includes(w)))return false;}
   if(state.mode==='tested'&&!e.recommended)return false;
   if(state.task&&!e.tasks.includes(state.task))return false;
@@ -116,7 +115,7 @@ export function facetCounts(entries, state, key, values) {
 }
 
 export function adaptTaskSelection(entries, state) {
- const scope = {...UNFILTERED, task:state.task, official:state.official};
+ const scope = {...UNFILTERED, task:state.task, official:state.official,unavailable:state.unavailable};
  const next = {...state}, cleared = [];
  // Preserve search, sorting and mode. Requirements are retained in setup order
  // only when they still describe at least one resource in the new task.
@@ -131,11 +130,17 @@ export function adaptTaskSelection(entries, state) {
 
 export function recoveryOptions(entries, state) {
  if(filterEntries(entries,state).length || state.mode==='tested') return [];
- const options = [...REQUIREMENT_FILTERS,'q','official','task'].filter(key=>state[key]).map(key=>({
+ const options = [...REQUIREMENT_FILTERS,'q','task'].filter(key=>state[key]).map(key=>({
   key, patch:{[key]:''}, count:filterEntries(entries,{...state,[key]:''}).length
  })).filter(option=>option.count>0).sort((a,b)=>a.count-b.count);
+ for(const key of ['unavailable','official']){
+  if(state[key]==='show')continue;
+  const patch={[key]:'show'};
+  const count=filterEntries(entries,{...state,...patch}).length;
+  if(count)options.unshift({key,patch,count});
+ }
  if(options.length) return options.slice(0,3);
- const taskOnly = {...DEFAULTS,task:state.task,official:state.official,sort:state.sort,mode:state.mode};
+ const taskOnly = {...DEFAULTS,task:state.task,official:state.official,unavailable:state.unavailable,sort:state.sort,mode:state.mode};
  const count = filterEntries(entries,taskOnly).length;
  if(count) return [{key:'taskOnly',patch:taskOnly,count}];
  return [{key:'clear',patch:{...DEFAULTS,sort:state.sort},count:filterEntries(entries,DEFAULTS).length}];

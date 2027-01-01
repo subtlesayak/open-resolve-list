@@ -20,6 +20,7 @@ function originalLink(label, entry, placement) {
 }
 let collectionIds=null;
 let data,state={...DEFAULTS},comparison=[],limit=30,lastFocus=null,lastCompareFocus=null;
+const isVisible=entry=>state.unavailable==='show'||!entry.unavailable;
 const reqText=(e,k)=>{const r=e.requirements;if(k==='editions')return r.editions.join(' / ')||'Not established';if(k==='resolve')return r.resolve.map(v=>(v.edition?v.edition+' ':'')+(v.min===v.max?v.min:(v.min||'Any')+(v.max?'–'+v.max:'+'))).join('; ')||'Not established';if(k==='architectures')return r.architectures.join(' / ')||'Not established';return ({local:'Local workflow documented',cloud:'Cloud service',hybrid:'Local and online features',free:'Free',mixed:'Mixed options','one-time':'One-time license',subscription:'Subscription',unknown:'Not established'})[r[k]]||r[k]||'Not established';};
 function notify(message){$('#notice').textContent=message;clearTimeout(notify.timer);notify.timer=setTimeout(()=>$('#notice').textContent='',4500);}
 function syncUrl(){const q=stateToUrl(state),compare=comparisonToUrl(comparison),params=[q,compare?'compare='+encodeURIComponent(compare):''].filter(Boolean).join('&');history.replaceState(null,'',location.pathname+(params?'?'+params:'')+location.hash);}
@@ -28,7 +29,7 @@ function setState(patch){
   if(Object.keys(patch).length===1 && patch.task && patch.task!==state.task) {
     const adapted=adaptTaskSelection(data.entries,next);next=adapted.state;cleared=adapted.cleared;
   }
-  state=next;limit=30;syncUrl();try{localStorage.setItem('open-resolve-setup',JSON.stringify({platform:state.platform,edition:state.edition,resolve:state.resolve}));}catch{}render();
+  state=next;comparison=comparison.filter(id=>isVisible(data.entries.find(e=>e.id===id)));limit=30;syncUrl();try{localStorage.setItem('open-resolve-setup',JSON.stringify({platform:state.platform,edition:state.edition,resolve:state.resolve}));}catch{}render();
   if(cleared.length)notify('Task changed. Cleared filters with no matching resources: '+cleared.map(k=>filterNames[k]).join(', ')+'.');
 }
 function enableBackdropClose(dialog) {
@@ -200,7 +201,7 @@ function openComparison(event){
  const related=make('section',undefined,'related-resources');related.append(make('h3','Related resources'));
  for(const entry of entries){
   const item=make('p');item.append(make('strong',entry.name),document.createTextNode(': '));
-  const alternatives=relatedResources(entry,data.entries,3,savedSetup);
+  const alternatives=relatedResources(entry,data.entries.filter(isVisible),3,savedSetup);
   alternatives.forEach((other,index)=>{if(index)item.append(document.createTextNode(' · '));const a=make('a',other.name);a.href='resource/'+encodeURIComponent(other.id)+'/';item.append(a);});
   if(alternatives.length)related.append(item);
  }
@@ -347,16 +348,16 @@ function row(entry) {
  return article;
 }
 
-const filterNames = {kind:'Format',platform:'Operating system',edition:'Resolve edition',resolve:'Resolve version',access:'Access',processing:'Processing',evidence:'Evidence',pricing:'Payment model',architecture:'Processor architecture',q:'Search',official:'Official BMD resources',task:'Task'};
+const filterNames = {kind:'Format',platform:'Operating system',edition:'Resolve edition',resolve:'Resolve version',access:'Access',processing:'Processing',evidence:'Evidence',pricing:'Payment model',architecture:'Processor architecture',q:'Search',official:'Official BMD resources',unavailable:'Unavailable resources',task:'Task'};
 const originalOptions = new Map();
 
 function updateFilterOptions() {
   const omitted = [];
-  const taskScope = {...UNFILTERED, task:state.task, official:state.official};
+  const taskScope = {...UNFILTERED, task:state.task, official:state.official,unavailable:state.unavailable};
   for(const select of $('#filters').querySelectorAll('select')) {
     if(!originalOptions.has(select.name)) originalOptions.set(select.name,[...select.options].map(o=>({value:o.value,label:o.textContent})));
     const options = originalOptions.get(select.name);
-    const scope = select.name==='task' ? {...UNFILTERED,official:state.official} : state;
+    const scope = select.name==='task' ? {...UNFILTERED,official:state.official,unavailable:state.unavailable} : state;
     const counts = facetCounts(data.entries,scope,select.name,options.map(o=>o.value));
     const taskCounts = facetCounts(data.entries,taskScope,select.name,options.map(o=>o.value));
     let relevant = !state.task || select.name==='task' || options.some(o=>o.value && o.value!=='unknown' && taskCounts[o.value]>0);
@@ -402,7 +403,7 @@ function renderRecovery(empty) {
   if(!options.length) return;
   const actions=make('div',undefined,'recovery-actions');
   for(const option of options) {
-    const label=option.key==='taskOnly'?'Keep task, clear search and other filters':option.key==='clear'?'Clear search and filters':option.key==='edition'?'Show all editions':'Remove '+filterNames[option.key]+' filter';
+    const label=option.patch[option.key]==='show'?'Show '+filterNames[option.key].replace(/^./,c=>c.toLowerCase()):option.key==='taskOnly'?'Keep task, clear search and other filters':option.key==='clear'?'Clear search and filters':option.key==='edition'?'Show all editions':'Remove '+filterNames[option.key]+' filter';
     actions.append(resultAction(label+' ('+option.count+' resource'+(option.count===1?'':'s')+')',option.patch));
   }
   empty.append(actions);
@@ -411,18 +412,18 @@ function renderRecovery(empty) {
 function renderFilterSummary() {
   const group = $('#active-filters');
   group.replaceChildren();
-  const active = [...$('#filters').elements].filter(el => el.name && (el.name==='official'?state.official==='show':state[el.name]) && !(el.name==='edition'&&!state.edition));
+  const active = [...$('#filters').elements].filter(el => el.name && (el.type==='checkbox'?el.checked:state[el.name]));
   $('#filter-label').textContent = 'Filters' + (active.length ? ' · ' + active.length + ' active' : '');
   group.hidden = !active.length;
   for (const el of active) {
     const label = el.type === 'checkbox' ? filterNames[el.name] : el.parentElement.firstChild.textContent.trim();
-    const value = el.type === 'checkbox' ? (el.name==='official'?'Show':'Include') : originalOptions.get(el.name)?.find(o=>o.value===state[el.name])?.label || state[el.name];
+    const value = el.type === 'checkbox' ? 'Show' : originalOptions.get(el.name)?.find(o=>o.value===state[el.name])?.label || state[el.name];
     const button = make('button', label + ': ' + value + ' ×', 'filter-chip');
     button.type = 'button';
     button.setAttribute('aria-label', 'Remove ' + label + ' filter: ' + value);
     button.addEventListener('click', () => {
       const index = active.indexOf(el);
-      setState({[el.name]: ''});
+      setState({[el.name]: DEFAULTS[el.name]});
       const remaining = group.querySelectorAll('button');
       (remaining[Math.min(index, remaining.length - 1)] || $('#search')).focus();
     });
@@ -452,11 +453,13 @@ function render() {
  );
 
  const officialHidden = state.official !== 'show' ? data.entries.filter(entry => entry.official).length : 0;
+ const unavailableHidden = state.unavailable !== 'show' ? data.entries.filter(entry => entry.unavailable && (!entry.official || !officialHidden)).length : 0;
+ const unavailableScope = unavailableHidden ? ' · ' + unavailableHidden + ' unavailable hidden' : '';
  const count = found.length + (officialHidden ? ' community' : '') + (found.length === 1 ? ' resource' : ' resources');
  const scope = officialHidden ? ' · ' + officialHidden + (officialHidden === 1 ? ' official resource hidden' : ' official resources hidden') : '';
  const matches = found.length + (found.length === 1 ? ' match' : ' matches');
  const searching = Boolean(state.q.trim());
- $('#count').textContent = collectionIds ? `${matches} in My collections` : searching ? matches : count + scope;
+ $('#count').textContent = collectionIds ? `${matches} in My collections` : searching ? matches : count + scope + unavailableScope;
  $('#filter-result-count').textContent = matches;
  $('#search-results-link').hidden = false;
  $('#filter-results-footer').hidden = false;
@@ -529,10 +532,10 @@ async function init(){const controls=[...document.querySelectorAll('#search, .mo
   filterPanel.hidden = !filterPanel.hidden;
   filterToggle.setAttribute('aria-expanded', String(!filterPanel.hidden));
  });
- $('#search').addEventListener('input',e=>setState({q:e.target.value}));$('#filters').addEventListener('submit',e=>e.preventDefault());$('#filters').addEventListener('change',e=>{if(e.target.name)setState({[e.target.name]:e.target.type==='checkbox'?(e.target.name==='official'?(e.target.checked?'show':'hide'):(e.target.checked?e.target.value:'')):e.target.value});});$('#sort').addEventListener('change',e=>setState({sort:e.target.value}));$('#clear').addEventListener('click',()=>{setState({...DEFAULTS,q:state.q,sort:state.sort});notify('Filters cleared.');});$('#all-mode').addEventListener('click',()=>setState({mode:'all'}));$('#tested-mode').addEventListener('click',()=>setState({mode:'tested'}));$('#more').addEventListener('click',showMoreResults);$('#share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);notify('View link copied.');}catch{notify('Copy the address from your browser to share this view.');}});enableBackdropClose($('#detail-dialog'));$('#dialog-close').addEventListener('click',()=>$('#detail-dialog').close());$('#detail-dialog').addEventListener('close',()=>lastFocus?.focus());window.addEventListener('popstate',()=>{state=stateFromUrl(location.search).state;limit=30;render();});controls.forEach(el=>el.disabled=false);render();}catch(error){$('#count').textContent='The catalogue could not load.';$('#results').append(make('p','Reload the page, or use the complete GitHub catalogue. This site needs an HTTP server rather than opening index.html directly.'),link('Open catalogue ↗','https://github.com/subtlesayak/open-resolve-list'));console.error(error);}}
+ $('#search').addEventListener('input',e=>setState({q:e.target.value}));$('#filters').addEventListener('submit',e=>e.preventDefault());$('#filters').addEventListener('change',e=>{if(e.target.name)setState({[e.target.name]:e.target.type==='checkbox'?(e.target.checked?e.target.value:DEFAULTS[e.target.name]):e.target.value});});$('#sort').addEventListener('change',e=>setState({sort:e.target.value}));$('#clear').addEventListener('click',()=>{setState({...DEFAULTS,q:state.q,sort:state.sort});notify('Filters cleared.');});$('#all-mode').addEventListener('click',()=>setState({mode:'all'}));$('#tested-mode').addEventListener('click',()=>setState({mode:'tested'}));$('#more').addEventListener('click',showMoreResults);$('#share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);notify('View link copied.');}catch{notify('Copy the address from your browser to share this view.');}});enableBackdropClose($('#detail-dialog'));$('#dialog-close').addEventListener('click',()=>$('#detail-dialog').close());$('#detail-dialog').addEventListener('close',()=>lastFocus?.focus());window.addEventListener('popstate',()=>{state=stateFromUrl(location.search).state;limit=30;render();});controls.forEach(el=>el.disabled=false);render();}catch(error){$('#count').textContent='The catalogue could not load.';$('#results').append(make('p','Reload the page, or use the complete GitHub catalogue. This site needs an HTTP server rather than opening index.html directly.'),link('Open catalogue ↗','https://github.com/subtlesayak/open-resolve-list'));console.error(error);}}
 init().then(()=>{
  if(!data)return;
- comparison=comparisonFromUrl(location.search).reduce((ids,id)=>{const e=data.entries.find(e=>e.id===id);return e&&comparisonCompatible(e,ids.map(id=>data.entries.find(e=>e.id===id)))?[...ids,id]:ids;},[]);
+ comparison=comparisonFromUrl(location.search).reduce((ids,id)=>{const e=data.entries.find(e=>e.id===id);return e&&isVisible(e)&&comparisonCompatible(e,ids.map(id=>data.entries.find(e=>e.id===id)))?[...ids,id]:ids;},[]);
  new ResizeObserver(reserveCompareSpace).observe($('#compare-tray'));
  $('#compare-open').addEventListener('click',openComparison);
  $('#compare-export').addEventListener('click',exportComparison);
@@ -548,7 +551,7 @@ init().then(()=>{
   if($('#compare-dialog').open)$('#compare-dialog').close();
   comparison=comparisonFromUrl(location.search).reduce((ids,id)=>{
    const entry=data.entries.find(item=>item.id===id);
-   return entry&&comparisonCompatible(entry,ids.map(selectedId=>data.entries.find(item=>item.id===selectedId)))?[...ids,id]:ids;
+   return entry&&isVisible(entry)&&comparisonCompatible(entry,ids.map(selectedId=>data.entries.find(item=>item.id===selectedId)))?[...ids,id]:ids;
   },[]);
   render();
  });

@@ -8,7 +8,7 @@ The resource count shows additions from the latest listings update. The number s
 
 The website in `site/` provides combined search and filters for tasks, platform, Resolve edition and version, access, payment model, processing, architecture and evidence. Official resources remain first. Resource details show field-specific sources, check dates, limitations and unknown requirements. Product releases and repository activity are separate sort options.
 
-Official Blackmagic Design resources are hidden by default. Check **Show official BMD resources** to include them; uncheck it to return to community and third-party listings. This preference is included in shared filter URLs. **Clear filters** resets requirements to the default All editions view while preserving the search text and selected sort order.
+Official Blackmagic Design resources and unavailable listings are hidden by default. Use **Show official BMD resources** and **Show unavailable resources** independently. Shared filter URLs preserve both choices. **Clear filters** resets both checkboxes and returns to All editions while preserving the search text and selected sort order.
 
 Filter options display match counts and disable empty combinations. Selecting a task hides filters without meaningful documented requirements for that task and clears conflicting requirements with a notice; search and sorting are preserved. Version filters use documented Resolve compatibility ranges, not provider release numbers. When version information is missing, a labelled action lets users remove the version constraint and inspect sources. Empty results suggest specific filters to remove, with the resulting counts; they never silently treat unknown compatibility as supported.
 

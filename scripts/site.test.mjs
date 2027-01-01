@@ -54,14 +54,29 @@ test('empty results offer concrete recovery choices without changing sorting or 
  assert.equal(fallback[0].count,3);
  assert.deepEqual(recoveryOptions(adaptiveEntries,{...state,mode:'tested'}),[]);
 });
+test('unavailable listings are opt-in independently of official BMD resources',()=>{
+ const entries=[fixture('Online','captions','Windows','Free',{}),fixture('Offline','captions','Windows','Free',{}),fixture('Official','captions','Windows','Free',{})];
+ entries[1].unavailable=true;
+ entries[2].official=true;
+ const visible=state=>filterEntries(entries,state).map(e=>e.name);
+ assert.deepEqual(visible(DEFAULTS),['Online']);
+ assert.deepEqual(visible({...DEFAULTS,official:'show'}),['Online','Official']);
+ const state={...DEFAULTS,unavailable:'show'};
+ assert.deepEqual(visible(state),['Online','Offline']);
+ assert.deepEqual(stateFromUrl('?'+stateToUrl(state)).state,state);
+ assert.equal(facetCounts(entries,state,'task',['captions']).captions,2);
+ const hidden={...DEFAULTS,q:'Offline'};
+ assert.deepEqual(visible(hidden),[]);
+ assert.deepEqual(recoveryOptions(entries,hidden)[0].patch,{unavailable:'show'});
+});
 test('hiding official BMD listings preserves third-party resources and shared preferences',()=>{
   const state={...DEFAULTS,edition:'Studio',official:'hide',sort:'stars'};
   const found=filterEntries(data.entries,state);
-  assert.equal(found.length,538);
+  assert.equal(found.length,data.entries.filter(e=>!e.official&&!e.unavailable).length);
   assert.ok(found.every(e=>!e.official));
   assert.ok(found.some(e=>e.name==='Resolve-OpenCaptions'));
   assert.deepEqual(stateFromUrl('?'+stateToUrl(state)).state,state);
-  assert.equal(filterEntries(data.entries,{...DEFAULTS}).length,538);
+  assert.equal(filterEntries(data.entries,{...DEFAULTS}).length,found.length);
   assert.equal(DEFAULTS.sort,'name');
 });
 test('website contains all 570 unique catalogue entries and no private outreach data',()=>{assert.equal(data.entries.length,570);assert.equal(new Set(data.entries.map(e=>e.id)).size,570);assert.equal(new Set(data.entries.map(e=>e.url)).size,570);const json=JSON.stringify(data);assert.doesNotMatch(json,/C:\\\\Users|D:\\\\Projects|gmail_draft_id|contact_email|gmail-receipts/);});
