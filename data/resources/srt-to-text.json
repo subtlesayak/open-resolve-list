@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "srt-to-text",
+  "name": "srt-to-text",
+  "creator": "Marlve",
+  "urls": {
+    "canonical": "https://github.com/Marlve/srt-to-text",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+  "kind": "resolve-script",
+  "tasks": [
+    "captions"
+  ],
+  "tags": [
+    "srt",
+    "text+",
+    "lua",
+    "subtitle conversion",
+    "resolve free"
+  ],
+  "description": "Converts subtitles to editable Text+ clips using a Lua script and Resolve’s built-in file picker.",
+  "display_description": "Converts subtitles to editable Text+ clips using a Lua script and Resolve’s built-in file picker.",
+  "access": "Free.",
+  "accessGroup": "free",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "platform_notes": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+  "display_platforms": "macOS;Windows;Linux",
+  "display_platform_notes": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+  "platform_source": "https://github.com/Marlve/srt-to-text#readme",
+  "platform_checked_at": "2027-01-02",
+  "research_snapshot": "2027-01-02",
+  "stars": 0,
+  "last_pushed_at": "2026-12-30T12:10:42Z",
+  "metadata_checked_at": "2027-01-01T20:52:00.881Z",
+  "requirements": {
+    "editions": [
+      "Free"
+    ],
+    "resolve": [],
+    "architectures": [],
+    "gpu": null,
+    "processing": "unknown",
+    "pricing": "free",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "Marlve/srt-to-text",
+    "url": "https://github.com/Marlve/srt-to-text",
+    "kind": "commit",
+    "version": "d1a9f468cc3af915680066a6cebdf3775e9d5a51",
+    "source": "https://github.com/Marlve/srt-to-text/commit/d1a9f468cc3af915680066a6cebdf3775e9d5a51",
+    "date": "2026-12-30T12:10:41Z",
+    "date_kind": "commit",
+    "checked_at": "2027-01-02",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://github.com/Marlve/srt-to-text#readme",
+      "note": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "requirements",
+      "source": "https://github.com/Marlve/srt-to-text#readme",
+      "note": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/Marlve/srt-to-text/commit/d1a9f468cc3af915680066a6cebdf3775e9d5a51",
+      "note": "Source revision.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "editions",
+      "source": "https://github.com/Marlve/srt-to-text#readme",
+      "note": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/Marlve/srt-to-text",
+    "https://github.com/Marlve/srt-to-text#readme",
+    "https://github.com/Marlve/srt-to-text/commit/d1a9f468cc3af915680066a6cebdf3775e9d5a51"
+  ],
+  "tags_reviewed_at": "2027-01-02",
+  "requirements_reviewed": true
+}

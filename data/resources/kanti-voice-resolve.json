@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "kanti-voice-resolve",
+  "name": "kanti-voice-resolve",
+  "creator": "kantiai",
+  "urls": {
+    "canonical": "https://github.com/kantiai/kanti-voice-resolve",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Productivity scripts, workflow bridges, and integrations",
+  "kind": "resolve-script",
+  "tasks": [
+    "workflow"
+  ],
+  "tags": [
+    "text to speech",
+    "voiceover",
+    "kanti tiny",
+    "timeline markers",
+    "subtitles"
+  ],
+  "description": "Generates English voiceovers from blue timeline markers or subtitles and places them on a separate audio track.",
+  "display_description": "Generates English voiceovers from blue timeline markers or subtitles and places them on a separate audio track.",
+  "access": "Free.",
+  "accessGroup": "free",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "platform_notes": "Lua script for Windows, macOS and Linux. Uses Kanti Tiny offline at 24 kHz.",
+  "display_platforms": "macOS;Windows;Linux",
+  "display_platform_notes": "Lua script for Windows, macOS and Linux. Uses Kanti Tiny offline at 24 kHz.",
+  "platform_source": "https://github.com/kantiai/kanti-voice-resolve#readme",
+  "platform_checked_at": "2027-01-02",
+  "research_snapshot": "2027-01-02",
+  "stars": 0,
+  "last_pushed_at": "2026-12-31T16:48:50Z",
+  "metadata_checked_at": "2027-01-01T20:52:00.881Z",
+  "requirements": {
+    "editions": [],
+    "resolve": [],
+    "architectures": [],
+    "gpu": null,
+    "processing": "local",
+    "pricing": "free",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "kantiai/kanti-voice-resolve",
+    "url": "https://github.com/kantiai/kanti-voice-resolve",
+    "kind": "stable-release",
+    "version": "v1.0.0",
+    "source": "https://github.com/kantiai/kanti-voice-resolve/releases/tag/v1.0.0",
+    "date": "2026-12-31T16:53:53Z",
+    "date_kind": "release",
+    "checked_at": "2027-01-02",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://github.com/kantiai/kanti-voice-resolve#readme",
+      "note": "Lua script for Windows, macOS and Linux. Uses Kanti Tiny offline at 24 kHz.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "requirements",
+      "source": "https://github.com/kantiai/kanti-voice-resolve#readme",
+      "note": "Lua script for Windows, macOS and Linux. Uses Kanti Tiny offline at 24 kHz.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/kantiai/kanti-voice-resolve/releases/tag/v1.0.0",
+      "note": "Published release.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "processing",
+      "source": "https://github.com/kantiai/kanti-voice-resolve#readme",
+      "note": "Generates English voiceovers from blue timeline markers or subtitles and places them on a separate audio track.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/kantiai/kanti-voice-resolve",
+    "https://github.com/kantiai/kanti-voice-resolve#readme",
+    "https://github.com/kantiai/kanti-voice-resolve/releases/tag/v1.0.0"
+  ],
+  "tags_reviewed_at": "2027-01-02",
+  "requirements_reviewed": true
+}

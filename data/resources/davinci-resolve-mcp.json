@@ -38,9 +38,9 @@
   "platform_source": "https://github.com/samuelgursky/davinci-resolve-mcp#readme",
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
-  "stars": 4961,
-  "last_pushed_at": "2026-12-24T19:38:08Z",
-  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
+  "stars": 5064,
+  "last_pushed_at": "2027-01-01T19:45:13Z",
+  "metadata_checked_at": "2027-01-01T20:40:14.506Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -56,10 +56,10 @@
     "name": "samuelgursky/davinci-resolve-mcp",
     "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
     "kind": "stable-release",
-    "version": "v11.12.1",
-    "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1",
-    "date": "2026-12-24T19:38:09Z",
-    "checked_at": "2026-12-24T21:17:48.409Z",
+    "version": "v11.19.3",
+    "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3",
+    "date": "2027-01-01T19:45:14Z",
+    "checked_at": "2027-01-01T20:52:00.881Z",
     "date_kind": "release",
     "note": "Original provider evidence reviewed."
   },
@@ -73,10 +73,10 @@
     },
     {
       "field": "version",
-      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3",
       "note": "Verified provider version.",
       "level": "documented",
-      "checked_at": "2026-12-25"
+      "checked_at": "2027-01-02"
     }
   ],
   "unknownFields": [
@@ -88,6 +88,174 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "samuelgursky/davinci-resolve-mcp",
+      "display_name": "davinci-resolve-mcp",
+      "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "from": "v11.12.1",
+      "to": "v11.19.3",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2027-01-01T19:45:14Z",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3",
+      "changes": [
+        "Preserves the audio out mark when opening a clip in the viewer with no new out point in v11.19.3.",
+        "Adds full image sequence verification in v11.19.0 and fixes marker replacement and CDL imports in v11.18.15 and v11.18.14.",
+        "Fixes annotation copying and improves transcript search in v11.18.11 and v11.18.7.",
+        "Adds Fairlight limiter controls in v11.16.0 and multicam inspection in v11.15.0."
+      ],
+      "summary": "Preserves the audio out mark when opening a clip in the viewer with no new out point in v11.19.3. Adds full image sequence verification in v11.19.0 and fixes marker replacement and CDL imports in v11.18.15 and v11.18.14.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3"
+        },
+        {
+          "label": "Audio marks issue #509",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/509"
+        },
+        {
+          "label": "Offline test issue #486",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/486"
+        },
+        {
+          "label": "Database issue #482",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/482"
+        },
+        {
+          "label": "Multicam issue #447",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/447"
+        },
+        {
+          "label": "v11.19.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.2"
+        },
+        {
+          "label": "v11.19.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.1"
+        },
+        {
+          "label": "v11.19.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.0"
+        },
+        {
+          "label": "v11.18.15",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.15"
+        },
+        {
+          "label": "v11.18.14",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.14"
+        },
+        {
+          "label": "v11.18.13",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.13"
+        },
+        {
+          "label": "v11.18.12",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.12"
+        },
+        {
+          "label": "v11.18.11",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.11"
+        },
+        {
+          "label": "v11.18.10",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.10"
+        },
+        {
+          "label": "v11.18.9",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.9"
+        },
+        {
+          "label": "v11.18.8",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.8"
+        },
+        {
+          "label": "v11.18.7",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.7"
+        },
+        {
+          "label": "v11.18.6",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.6"
+        },
+        {
+          "label": "v11.18.5",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.5"
+        },
+        {
+          "label": "v11.18.4",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.4"
+        },
+        {
+          "label": "v11.18.3",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.3"
+        },
+        {
+          "label": "v11.18.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.2"
+        },
+        {
+          "label": "v11.18.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.1"
+        },
+        {
+          "label": "v11.18.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.0"
+        },
+        {
+          "label": "v11.17.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.17.0"
+        },
+        {
+          "label": "v11.16.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.2"
+        },
+        {
+          "label": "v11.16.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.1"
+        },
+        {
+          "label": "v11.16.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.0"
+        },
+        {
+          "label": "v11.15.5",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.5"
+        },
+        {
+          "label": "v11.15.4",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.4"
+        },
+        {
+          "label": "v11.15.3",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.3"
+        },
+        {
+          "label": "v11.15.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.2"
+        },
+        {
+          "label": "v11.15.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.1"
+        },
+        {
+          "label": "v11.15.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.0"
+        },
+        {
+          "label": "v11.14.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.14.0"
+        },
+        {
+          "label": "v11.13.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.13.0"
+        },
+        {
+          "label": "v11.12.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.2"
+        }
+      ]
+    },
     {
       "name": "samuelgursky/davinci-resolve-mcp",
       "display_name": "davinci-resolve-mcp",

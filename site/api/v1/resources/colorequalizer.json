@@ -77,10 +77,36 @@
       "note": "Original provider source reviewed."
     },
     "releaseDate": "2026-11-27T04:10:37Z",
-    "activityDate": "2026-12-23T02:13:08Z",
+    "activityDate": "2026-12-27T22:40:40Z",
     "stars": 9,
-    "metadataChecked": "2026-12-24T21:10:32.670Z",
+    "metadataChecked": "2027-01-01T20:40:14.506Z",
     "history": [
+      {
+        "name": "ciqueira/ColorEqualizer",
+        "display_name": "ColorEqualizer",
+        "url": "https://github.com/ciqueira/ColorEqualizer",
+        "from": "eq-v0.7.5",
+        "to": "eq-v0.7.8",
+        "release": "v1.36",
+        "catalogue_date": "2027-01-02",
+        "upstream_date": "2026-12-27T22:39:11Z",
+        "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.8",
+        "changes": [
+          "The v0.7.8 prerelease improves gamut protection, LMS matrix calculations and HDR luminance scaling.",
+          "The stable release remains eq-v0.7.5."
+        ],
+        "summary": "Preview release. Stable version remains eq-v0.7.5. The v0.7.8 prerelease improves gamut protection, LMS matrix calculations and HDR luminance scaling.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.8"
+          },
+          {
+            "label": "eq-v0.7.7",
+            "url": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.7"
+          }
+        ]
+      },
       {
         "name": "ciqueira/ColorEqualizer",
         "display_name": "ColorEqualizer",
@@ -184,6 +210,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      },
       {
         "version": "v1.33",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.33"

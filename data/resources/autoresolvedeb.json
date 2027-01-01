@@ -36,8 +36,8 @@
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
   "stars": 31,
-  "last_pushed_at": "2026-12-06T16:04:34Z",
-  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
+  "last_pushed_at": "2026-12-31T15:38:10Z",
+  "metadata_checked_at": "2027-01-01T20:40:14.506Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -53,12 +53,12 @@
     "name": "psygreg/autoresolvedeb",
     "url": "https://github.com/psygreg/autoresolvedeb",
     "kind": "commit",
-    "version": "0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
-    "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
-    "date": "2026-12-06T16:04:31Z",
-    "checked_at": "2026-12-10T10:06:30.815Z",
+    "version": "079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+    "source": "https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+    "date": "2026-12-31T15:38:07Z",
+    "checked_at": "2027-01-01T20:52:00.881Z",
     "date_kind": "commit",
-    "note": "Verified source revision."
+    "note": "Original provider evidence reviewed."
   },
   "evidence": [
     {
@@ -91,10 +91,10 @@
     },
     {
       "field": "version",
+      "source": "https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+      "note": "Verified source revision.",
       "level": "documented",
-      "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
-      "checked_at": "2026-12-10",
-      "note": "Source change reviewed on the provider repository."
+      "checked_at": "2027-01-02"
     }
   ],
   "unknownFields": [
@@ -106,6 +106,31 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "psygreg/autoresolvedeb",
+      "display_name": "autoresolvedeb",
+      "url": "https://github.com/psygreg/autoresolvedeb",
+      "from": "0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+      "to": "079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-31T15:38:07Z",
+      "source": "https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+      "changes": [
+        "Adds unzip to the dependency check and clears a stale DaVinciBox checkout before retrying an installation."
+      ],
+      "summary": "Adds unzip to the dependency check and clears a stale DaVinciBox checkout before retrying an installation.",
+      "changelogs": [
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/psygreg/autoresolvedeb/compare/0d1392a253e85a75f6a03d2654547ec0e24bd6a6...079952baff39d1592bf5aa7f3ffd53c0e4cef1f4"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4"
+        }
+      ]
+    },
     {
       "name": "psygreg/autoresolvedeb",
       "display_name": "autoresolvedeb",

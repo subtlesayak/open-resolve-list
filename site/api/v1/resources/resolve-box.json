@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "resolve-box",
+    "name": "resolve-box",
+    "creator": "psygreg",
+    "url": "https://github.com/psygreg/resolve-box",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "Linux installation, compatibility, and troubleshooting",
+    "kind": "workflow-app",
+    "tasks": [
+      "linux"
+    ],
+    "tags": [
+      "containers",
+      "podman",
+      "docker",
+      "almalinux",
+      "cuda",
+      "opencl"
+    ],
+    "description": "Runs Resolve in AlmaLinux 10 containers. The launcher selects a CUDA or OpenCL image for the GPU.",
+    "access": "Public source. Resolve licensing applies.",
+    "accessGroup": "public",
+    "platforms": [
+      "Linux"
+    ],
+    "platformNotes": "Linux x64 with Docker or Podman. Studio requires a valid license.",
+    "requirements": {
+      "editions": [
+        "Free",
+        "Studio"
+      ],
+      "resolve": [],
+      "architectures": [
+        "x64"
+      ],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "unknown",
+      "account": "unknown",
+      "dependencies": "Docker or Podman.",
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://github.com/psygreg/resolve-box#readme",
+        "note": "Linux x64 with Docker or Podman. Studio requires a valid license.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "requirements",
+        "source": "https://github.com/psygreg/resolve-box#readme",
+        "note": "Linux x64 with Docker or Podman. Studio requires a valid license.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "version",
+        "source": "https://github.com/psygreg/resolve-box/commit/36f7b57a588265111c6bcc90fc443cf6b8847e9635b74da57c42ab7785498494",
+        "note": "Source revision.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "editions",
+        "source": "https://github.com/psygreg/resolve-box#readme",
+        "note": "Linux x64 with Docker or Podman. Studio requires a valid license.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      }
+    ],
+    "unknownFields": [
+      "Resolve version",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "psygreg/resolve-box",
+      "url": "https://github.com/psygreg/resolve-box",
+      "kind": "commit",
+      "version": "36f7b57a588265111c6bcc90fc443cf6b8847e9635b74da57c42ab7785498494",
+      "source": "https://github.com/psygreg/resolve-box/commit/36f7b57a588265111c6bcc90fc443cf6b8847e9635b74da57c42ab7785498494",
+      "date": "2027-01-01T02:24:05Z",
+      "date_kind": "commit",
+      "checked_at": "2027-01-02",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": null,
+    "activityDate": "2027-01-01T02:24:10Z",
+    "stars": 2,
+    "metadataChecked": "2027-01-01T20:52:00.881Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      }
+    ]
+  }
+}

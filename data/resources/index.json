@@ -408,6 +408,15 @@
       "kind": "workflow-app"
     },
     {
+      "id": "blender-agx-for-davinci-resolve-and-after-effects",
+      "name": "blender-agx-for-davinci-resolve-and-after-effects",
+      "creator": "burakyak",
+      "url": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
+      "kind": "dctl"
+    },
+    {
       "id": "blender-agx-resolve",
       "name": "Blender-AgX-Resolve",
       "creator": "EaryChow",
@@ -451,6 +460,15 @@
       "origin": "external",
       "category": "Effects and animation",
       "kind": "fuse"
+    },
+    {
+      "id": "bloodshot-fusion",
+      "name": "bloodshot-fusion",
+      "creator": "joshp123",
+      "url": "https://github.com/joshp123/bloodshot-fusion",
+      "origin": "github",
+      "category": "Fusion, motion graphics, visual effects, and package management",
+      "kind": "ofx"
     },
     {
       "id": "bmd-fusionextras",
@@ -577,6 +595,15 @@
       "origin": "github",
       "category": "Fusion, motion graphics, visual effects, and package management",
       "kind": "resolve-script"
+    },
+    {
+      "id": "caption-studio-free-subtitle-to-text-plus-plugin",
+      "name": "caption-studio-free-subtitle-to-text-plus-plugin",
+      "creator": "nogimarcell",
+      "url": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+      "origin": "github",
+      "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+      "kind": "subtitle-tool"
     },
     {
       "id": "cdl2resolve",
@@ -756,6 +783,15 @@
       "url": "https://github.com/stoatworks-labs/cogwheel",
       "origin": "github",
       "category": "Fusion, motion graphics, visual effects, and package management",
+      "kind": "ofx"
+    },
+    {
+      "id": "color-palette-ofx",
+      "name": "Color-Palette-OFX",
+      "creator": "Lo1s-pgn",
+      "url": "https://github.com/Lo1s-pgn/Color-Palette-OFX",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
       "kind": "ofx"
     },
     {
@@ -1254,6 +1290,24 @@
       "kind": "workflow-app"
     },
     {
+      "id": "davinci-resolve-skill",
+      "name": "davinci-resolve-skill",
+      "creator": "t2y",
+      "url": "https://github.com/t2y/davinci-resolve-skill",
+      "origin": "github",
+      "category": "AI assistants, MCP servers, and ComfyUI integrations",
+      "kind": "workflow-app"
+    },
+    {
+      "id": "davinci-resolve-streamdock-plugin",
+      "name": "davinci-resolve-streamdock-plugin",
+      "creator": "MeltdownCore",
+      "url": "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin",
+      "origin": "github",
+      "category": "Hardware, control surfaces, MIDI, and Speed Editor tools",
+      "kind": "control-surface"
+    },
+    {
       "id": "davinci-resolve-studio-and-ipad-features",
       "name": "DaVinci Resolve Studio and iPad Features",
       "creator": "Blackmagic Design",
@@ -1749,6 +1803,15 @@
       "kind": "encoder"
     },
     {
+      "id": "donclips-resolve-tools",
+      "name": "donclips-resolve-tools",
+      "creator": "donclips",
+      "url": "https://github.com/donclips/donclips-resolve-tools",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
+      "kind": "collection"
+    },
+    {
       "id": "dreamyflare",
       "name": "DreamyFlare",
       "creator": "Akascape",
@@ -1936,6 +1999,15 @@
       "origin": "github",
       "category": "Color grading, DCTLs, film looks, and color science",
       "kind": "dctl"
+    },
+    {
+      "id": "faded-balancer-ofx",
+      "name": "Faded-Balancer-OFX",
+      "creator": "fabiocolor",
+      "url": "https://github.com/fabiocolor/Faded-Balancer-OFX",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
+      "kind": "ofx"
     },
     {
       "id": "fairlight-console-assembly-instruction-manual",
@@ -2604,6 +2676,15 @@
       "kind": "powergrade"
     },
     {
+      "id": "kanti-voice-resolve",
+      "name": "kanti-voice-resolve",
+      "creator": "kantiai",
+      "url": "https://github.com/kantiai/kanti-voice-resolve",
+      "origin": "github",
+      "category": "Productivity scripts, workflow bridges, and integrations",
+      "kind": "resolve-script"
+    },
+    {
       "id": "kartaverse-docs",
       "name": "Kartaverse-Docs",
       "creator": "Kartaverse",
@@ -3117,6 +3198,15 @@
       "kind": "workflow-app"
     },
     {
+      "id": "newb-editor-tools",
+      "name": "newb-editor-tools",
+      "creator": "call-me-newbie",
+      "url": "https://github.com/call-me-newbie/newb-editor-tools",
+      "origin": "github",
+      "category": "Fusion, motion graphics, visual effects, and package management",
+      "kind": "ofx"
+    },
+    {
       "id": "nintendo-direct-graphics-pack",
       "name": "Nintendo Direct Graphics Pack",
       "creator": "Catharsis",
@@ -3198,6 +3288,15 @@
       "kind": "dctl"
     },
     {
+      "id": "open-texture-ofx",
+      "name": "Open-Texture-OFX",
+      "creator": "Lo1s-pgn",
+      "url": "https://github.com/Lo1s-pgn/Open-Texture-OFX",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
+      "kind": "ofx"
+    },
+    {
       "id": "openfilmpipe",
       "name": "Openfilmpipe",
       "creator": "lupoter",
@@ -3214,6 +3313,24 @@
       "origin": "github",
       "category": "Developer libraries and scripting references",
       "kind": "ofx"
+    },
+    {
+      "id": "opticaldiffusion",
+      "name": "OpticalDiffusion",
+      "creator": "doriup",
+      "url": "https://github.com/doriup/OpticalDiffusion",
+      "origin": "github",
+      "category": "Color grading, DCTLs, film looks, and color science",
+      "kind": "ofx"
+    },
+    {
+      "id": "ordrett",
+      "name": "ordrett",
+      "creator": "stephanteig",
+      "url": "https://github.com/stephanteig/ordrett",
+      "origin": "github",
+      "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+      "kind": "subtitle-tool"
     },
     {
       "id": "oside-resolve-mcp",
@@ -3331,6 +3448,15 @@
       "origin": "github",
       "category": "Fusion, motion graphics, visual effects, and package management",
       "kind": "fuse"
+    },
+    {
+      "id": "polyquickshade",
+      "name": "polyQuickshade",
+      "creator": "PolyNub",
+      "url": "https://github.com/PolyNub/polyQuickshade",
+      "origin": "github",
+      "category": "Fusion, motion graphics, visual effects, and package management",
+      "kind": "fusion-macro"
     },
     {
       "id": "postflows",
@@ -3675,6 +3801,15 @@
       "kind": "workflow-app"
     },
     {
+      "id": "resolve-box",
+      "name": "resolve-box",
+      "creator": "psygreg",
+      "url": "https://github.com/psygreg/resolve-box",
+      "origin": "github",
+      "category": "Linux installation, compatibility, and troubleshooting",
+      "kind": "workflow-app"
+    },
+    {
       "id": "resolve-bulk-exporter",
       "name": "resolve-bulk-exporter",
       "creator": "austinwitherspoon",
@@ -3745,6 +3880,15 @@
       "origin": "github",
       "category": "Color grading, DCTLs, film looks, and color science",
       "kind": "dctl"
+    },
+    {
+      "id": "resolve-ding-error-flash",
+      "name": "resolve-ding-error-flash",
+      "creator": "HiMyNameIsZuzi",
+      "url": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash",
+      "origin": "github",
+      "category": "Fusion, motion graphics, visual effects, and package management",
+      "kind": "fusion-macro"
     },
     {
       "id": "resolve-directory",
@@ -4267,6 +4411,15 @@
       "origin": "github",
       "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
       "kind": "subtitle-tool"
+    },
+    {
+      "id": "srt-to-text",
+      "name": "srt-to-text",
+      "creator": "Marlve",
+      "url": "https://github.com/Marlve/srt-to-text",
+      "origin": "github",
+      "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+      "kind": "resolve-script"
     },
     {
       "id": "srt-to-textplus",

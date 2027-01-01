@@ -26,8 +26,8 @@
     "negative",
     "print"
   ],
-  "description": "Film simulation engine with a Resolve OpenFX plugin and Mac app. Stable release v1.7.1-build12; v1.8-alpha adds scanned-negative import and sampled film curves. Includes film profiles with separate CC BY-SA terms.",
-  "display_description": "Film simulation engine with a Resolve OpenFX plugin and Mac app. Stable release v1.7.1-build12; v1.8-alpha adds scanned-negative import and sampled film curves. Includes film profiles with separate CC BY-SA terms.",
+  "description": "Film simulation with a Resolve OpenFX plugin and a Mac app. Stable version 1.20 remains available alongside the separate 2.0 preview builds.",
+  "display_description": "Film simulation with a Resolve OpenFX plugin and a Mac app. Stable version 1.20 remains available alongside the separate 2.0 preview builds.",
   "access": "Free",
   "accessGroup": "free",
   "platforms": [
@@ -39,9 +39,9 @@
   "platform_source": "https://github.com/DhaliwalX/fotufilm-engine#readme",
   "platform_checked_at": "2026-09-08",
   "research_snapshot": "2026-09-08",
-  "stars": 257,
-  "last_pushed_at": "2026-12-24T15:11:11Z",
-  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
+  "stars": 282,
+  "last_pushed_at": "2027-01-01T19:53:07Z",
+  "metadata_checked_at": "2027-01-01T20:40:14.506Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -95,6 +95,41 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "DhaliwalX/fotufilm-engine",
+      "display_name": "fotufilm-engine",
+      "url": "https://github.com/DhaliwalX/fotufilm-engine",
+      "from": "v1.20",
+      "to": "v2.0-beta.7",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2027-01-01T05:28:34Z",
+      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.7",
+      "changes": [
+        "Beta 7 adds a photo library with filtering, flags and copying edits between photos.",
+        "Beta 6 changes Kodak 2383 and 2393 print rendering. Beta 5 adds film borders and lens profiles on Windows and Linux.",
+        "The beta includes a Mac Resolve plugin. Stable version 1.20 remains available."
+      ],
+      "summary": "Preview release. Stable version remains v1.20. Beta 7 adds a photo library with filtering, flags and copying edits between photos.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.7"
+        },
+        {
+          "label": "v2.0-beta.6",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.6"
+        },
+        {
+          "label": "v2.0-beta.5",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.5"
+        },
+        {
+          "label": "v2.0-beta.4",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.4"
+        }
+      ]
+    },
     {
       "name": "DhaliwalX/fotufilm-engine",
       "display_name": "fotufilm-engine",

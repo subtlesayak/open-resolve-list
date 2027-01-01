@@ -64,11 +64,11 @@
     "name": "Resolve Telemetry Overlay",
     "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
     "kind": "vendor-version",
-    "version": "1.1.30 (build 202612141)",
+    "version": "1.1.34 (build 202612311)",
     "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
     "date": null,
     "date_kind": null,
-    "checked_at": "2026-12-24T21:17:48.409Z",
+    "checked_at": "2027-01-01T20:52:00.881Z",
     "note": "Original provider evidence reviewed."
   },
   "evidence": [
@@ -133,13 +133,36 @@
       "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
       "note": "Verified provider version.",
       "level": "documented",
-      "checked_at": "2026-12-25"
+      "checked_at": "2027-01-02"
     }
   ],
   "unknownFields": [],
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "Resolve Telemetry Overlay",
+      "display_name": "Resolve Telemetry Overlay",
+      "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
+      "from": "1.1.30 (build 202612141)",
+      "to": "1.1.34 (build 202612311)",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": null,
+      "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
+      "changes": [
+        "Adds manual magnetic variation for course gauges, saved with the project.",
+        "Version 1.1.33 adds nautical units, Course Over Ground and Course Compass.",
+        "Version 1.1.32 fixes paused readings and fills short heart rate and power gaps during activity."
+      ],
+      "summary": "Adds manual magnetic variation for course gauges, saved with the project. Version 1.1.33 adds nautical units, Course Over Ground and Course Compass.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en"
+        }
+      ]
+    },
     {
       "name": "Resolve Telemetry Overlay",
       "display_name": "Resolve Telemetry Overlay",

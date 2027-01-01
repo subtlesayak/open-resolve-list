@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "resolve-ding-error-flash",
+    "name": "resolve-ding-error-flash",
+    "creator": "HiMyNameIsZuzi",
+    "url": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "Fusion, motion graphics, visual effects, and package management",
+    "kind": "fusion-macro",
+    "tasks": [
+      "fusion"
+    ],
+    "tags": [
+      "ding",
+      "error flash",
+      "gaming edits",
+      "drfx",
+      "shorts"
+    ],
+    "description": "Adds a timed flash effect for ding and error cues in gaming clips and short videos.",
+    "access": "Free.",
+    "accessGroup": "free",
+    "platforms": [
+      "Windows",
+      "macOS"
+    ],
+    "platformNotes": "DRFX bundle for Resolve Free and Studio. Installation paths for Windows and macOS.",
+    "requirements": {
+      "editions": [
+        "Free",
+        "Studio"
+      ],
+      "resolve": [],
+      "architectures": [],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "free",
+      "account": "unknown",
+      "dependencies": null,
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash#readme",
+        "note": "DRFX bundle for Resolve Free and Studio. Installation paths for Windows and macOS.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "requirements",
+        "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash#readme",
+        "note": "DRFX bundle for Resolve Free and Studio. Installation paths for Windows and macOS.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "version",
+        "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash/commit/a17bf02a60aa87cab1387cf5e8f5fc9cf023ea36",
+        "note": "Source revision.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "editions",
+        "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash#readme",
+        "note": "DRFX bundle for Resolve Free and Studio. Installation paths for Windows and macOS.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      }
+    ],
+    "unknownFields": [
+      "Resolve version",
+      "architecture",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "HiMyNameIsZuzi/resolve-ding-error-flash",
+      "url": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash",
+      "kind": "commit",
+      "version": "a17bf02a60aa87cab1387cf5e8f5fc9cf023ea36",
+      "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash/commit/a17bf02a60aa87cab1387cf5e8f5fc9cf023ea36",
+      "date": "2026-12-27T05:50:41Z",
+      "date_kind": "commit",
+      "checked_at": "2027-01-02",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": null,
+    "activityDate": "2026-12-27T05:50:42Z",
+    "stars": 0,
+    "metadataChecked": "2027-01-01T20:52:00.881Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      }
+    ]
+  }
+}

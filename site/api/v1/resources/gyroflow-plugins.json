@@ -85,9 +85,9 @@
       "note": "Original provider source reviewed."
     },
     "releaseDate": "2026-11-27T02:24:26Z",
-    "activityDate": "2026-11-27T01:40:53Z",
-    "stars": 162,
-    "metadataChecked": "2026-12-24T21:10:32.670Z",
+    "activityDate": "2026-12-29T01:15:08Z",
+    "stars": 164,
+    "metadataChecked": "2027-01-01T20:40:14.506Z",
     "history": [
       {
         "name": "gyroflow/gyroflow-plugins",

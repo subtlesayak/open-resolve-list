@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "polyquickshade",
+  "name": "polyQuickshade",
+  "creator": "PolyNub",
+  "urls": {
+    "canonical": "https://github.com/PolyNub/polyQuickshade",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Fusion, motion graphics, visual effects, and package management",
+  "kind": "fusion-macro",
+  "tasks": [
+    "fusion"
+  ],
+  "tags": [
+    "alpha channel",
+    "rim light",
+    "sprites",
+    "shadows",
+    "text+"
+  ],
+  "description": "Adds directional highlights, shadows and rim lighting to transparent artwork. Includes eight presets and a Text+ example.",
+  "display_description": "Adds directional highlights, shadows and rim lighting to transparent artwork. Includes eight presets and a Text+ example.",
+  "access": "Free.",
+  "accessGroup": "free",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux"
+  ],
+  "platform_notes": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+  "display_platforms": "macOS;Windows;Linux",
+  "display_platform_notes": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+  "platform_source": "https://github.com/PolyNub/polyQuickshade#readme",
+  "platform_checked_at": "2027-01-02",
+  "research_snapshot": "2027-01-02",
+  "stars": 0,
+  "last_pushed_at": "2027-01-01T02:08:37Z",
+  "metadata_checked_at": "2027-01-01T20:52:00.881Z",
+  "requirements": {
+    "editions": [
+      "Studio"
+    ],
+    "resolve": [],
+    "architectures": [],
+    "gpu": null,
+    "processing": "unknown",
+    "pricing": "free",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "PolyNub/polyQuickshade",
+    "url": "https://github.com/PolyNub/polyQuickshade",
+    "kind": "stable-release",
+    "version": "v1.0.0",
+    "source": "https://github.com/PolyNub/polyQuickshade/releases/tag/v1.0.0",
+    "date": "2027-01-01T02:08:51Z",
+    "date_kind": "release",
+    "checked_at": "2027-01-02",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://github.com/PolyNub/polyQuickshade#readme",
+      "note": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "requirements",
+      "source": "https://github.com/PolyNub/polyQuickshade#readme",
+      "note": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/PolyNub/polyQuickshade/releases/tag/v1.0.0",
+      "note": "Published release.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "editions",
+      "source": "https://github.com/PolyNub/polyQuickshade#readme",
+      "note": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/PolyNub/polyQuickshade",
+    "https://github.com/PolyNub/polyQuickshade#readme",
+    "https://github.com/PolyNub/polyQuickshade/releases/tag/v1.0.0"
+  ],
+  "tags_reviewed_at": "2027-01-02",
+  "requirements_reviewed": true
+}

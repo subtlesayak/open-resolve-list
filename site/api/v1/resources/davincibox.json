@@ -48,10 +48,10 @@
       },
       {
         "field": "version",
-        "source": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0",
+        "source": "https://github.com/zelikos/davincibox/releases/tag/v4.0.0",
         "note": "Verified provider version.",
         "level": "documented",
-        "checked_at": "2026-12-25"
+        "checked_at": "2027-01-02"
       }
     ],
     "unknownFields": [
@@ -67,18 +67,52 @@
       "name": "zelikos/davincibox",
       "url": "https://github.com/zelikos/davincibox",
       "kind": "stable-release",
-      "version": "v3.6.0",
-      "source": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0",
-      "date": "2026-12-23T22:15:41Z",
-      "checked_at": "2026-12-24T21:17:48.409Z",
+      "version": "v4.0.0",
+      "source": "https://github.com/zelikos/davincibox/releases/tag/v4.0.0",
+      "date": "2026-12-26T15:51:31Z",
+      "checked_at": "2027-01-01T20:52:00.881Z",
       "date_kind": "release",
       "note": "Original provider evidence reviewed."
     },
-    "releaseDate": "2026-12-23T22:15:41Z",
-    "activityDate": "2026-12-24T15:19:32Z",
-    "stars": 1062,
-    "metadataChecked": "2026-12-24T21:10:32.670Z",
+    "releaseDate": "2026-12-26T15:51:31Z",
+    "activityDate": "2026-12-29T00:00:01Z",
+    "stars": 1064,
+    "metadataChecked": "2027-01-01T20:40:14.506Z",
     "history": [
+      {
+        "name": "zelikos/davincibox",
+        "display_name": "davincibox",
+        "url": "https://github.com/zelikos/davincibox",
+        "from": "v3.6.0",
+        "to": "v4.0.0",
+        "release": "v1.36",
+        "catalogue_date": "2027-01-02",
+        "upstream_date": "2026-12-26T15:51:31Z",
+        "source": "https://github.com/zelikos/davincibox/releases/tag/v4.0.0",
+        "changes": [
+          "Moves the CLI to Codeberg and keeps setup.sh for backwards compatibility.",
+          "Adds CLI logging and fixes installer paths containing spaces and special characters in issues #144 and #253."
+        ],
+        "summary": "Moves the CLI to Codeberg and keeps setup.sh for backwards compatibility. Adds CLI logging and fixes installer paths containing spaces and special characters in issues #144 and #253.",
+        "changelogs": [
+          {
+            "label": "Provider release notes",
+            "url": "https://github.com/zelikos/davincibox/releases/tag/v4.0.0"
+          },
+          {
+            "label": "Installer path issue #144",
+            "url": "https://github.com/zelikos/davincibox/issues/144"
+          },
+          {
+            "label": "Special characters issue #253",
+            "url": "https://github.com/zelikos/davincibox/issues/253"
+          },
+          {
+            "label": "DaVinciBox CLI",
+            "url": "https://codeberg.org/zelikos/davincibox-cli"
+          }
+        ]
+      },
       {
         "name": "zelikos/davincibox",
         "display_name": "davincibox",
@@ -120,6 +154,10 @@
       }
     ],
     "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      },
       {
         "version": "v1.35",
         "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35"

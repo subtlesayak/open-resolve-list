@@ -1,11 +1,24 @@
 {
   "schema_version": 1,
-  "date": "2026-12-25",
-  "release": "v1.35",
+  "date": "2027-01-02",
+  "release": "v1.36",
   "added_urls": [
-    "https://lined2.com/",
-    "https://github.com/wbarreto00/Glasspectrum",
-    "https://github.com/blacktar/lens-debaser",
-    "https://github.com/mjiggidy/resolve-mediapool-navigator"
+    "https://github.com/fabiocolor/Faded-Balancer-OFX",
+    "https://github.com/Lo1s-pgn/Open-Texture-OFX",
+    "https://github.com/Lo1s-pgn/Color-Palette-OFX",
+    "https://github.com/joshp123/bloodshot-fusion",
+    "https://github.com/psygreg/resolve-box",
+    "https://github.com/donclips/donclips-resolve-tools",
+    "https://github.com/stephanteig/ordrett",
+    "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+    "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+    "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin",
+    "https://github.com/Marlve/srt-to-text",
+    "https://github.com/doriup/OpticalDiffusion",
+    "https://github.com/call-me-newbie/newb-editor-tools",
+    "https://github.com/PolyNub/polyQuickshade",
+    "https://github.com/kantiai/kanti-voice-resolve",
+    "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash",
+    "https://github.com/t2y/davinci-resolve-skill"
   ]
 }

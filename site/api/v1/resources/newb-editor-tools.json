@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "newb-editor-tools",
+    "name": "newb-editor-tools",
+    "creator": "call-me-newbie",
+    "url": "https://github.com/call-me-newbie/newb-editor-tools",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "Fusion, motion graphics, visual effects, and package management",
+    "kind": "ofx",
+    "tasks": [
+      "fusion"
+    ],
+    "tags": [
+      "deflicker",
+      "led flicker",
+      "outline animation",
+      "screen recording",
+      "openfx",
+      "simple showcase"
+    ],
+    "description": "Includes Simple Deflicker, Simple Outline & Fill and Simple Showcase for animated outlines and framed video.",
+    "access": "Free.",
+    "accessGroup": "free",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformNotes": "macOS 12+, 64-bit Windows and Linux. Uses Metal or OpenCL with a CPU fallback.",
+    "requirements": {
+      "editions": [
+        "Free",
+        "Studio"
+      ],
+      "resolve": [],
+      "architectures": [
+        "x64",
+        "arm64"
+      ],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "free",
+      "account": "unknown",
+      "dependencies": null,
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://github.com/call-me-newbie/newb-editor-tools#readme",
+        "note": "macOS 12+, 64-bit Windows and Linux. Uses Metal or OpenCL with a CPU fallback.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "requirements",
+        "source": "https://github.com/call-me-newbie/newb-editor-tools#readme",
+        "note": "macOS 12+, 64-bit Windows and Linux. Uses Metal or OpenCL with a CPU fallback.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "version",
+        "source": "https://github.com/call-me-newbie/newb-editor-tools/commit/7fb56f0159d3d14fc1d5b4598b194a110120fb92",
+        "note": "Source revision.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "editions",
+        "source": "https://github.com/call-me-newbie/newb-editor-tools#readme",
+        "note": "macOS 12+, 64-bit Windows and Linux. Uses Metal or OpenCL with a CPU fallback.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      }
+    ],
+    "unknownFields": [
+      "Resolve version",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "call-me-newbie/newb-editor-tools",
+      "url": "https://github.com/call-me-newbie/newb-editor-tools",
+      "kind": "commit",
+      "version": "7fb56f0159d3d14fc1d5b4598b194a110120fb92",
+      "source": "https://github.com/call-me-newbie/newb-editor-tools/commit/7fb56f0159d3d14fc1d5b4598b194a110120fb92",
+      "date": "2027-01-01T19:02:24Z",
+      "date_kind": "commit",
+      "checked_at": "2027-01-02",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": null,
+    "activityDate": "2027-01-01T19:02:25Z",
+    "stars": 0,
+    "metadataChecked": "2027-01-01T20:52:00.881Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      }
+    ]
+  }
+}

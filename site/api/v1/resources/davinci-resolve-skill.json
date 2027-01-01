@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "davinci-resolve-skill",
+    "name": "davinci-resolve-skill",
+    "creator": "t2y",
+    "url": "https://github.com/t2y/davinci-resolve-skill",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "AI assistants, MCP servers, and ComfyUI integrations",
+    "kind": "workflow-app",
+    "tasks": [
+      "workflow"
+    ],
+    "tags": [
+      "headless editing",
+      "claude code",
+      "gpx",
+      "stabilization",
+      "ffmpeg"
+    ],
+    "description": "Agent skill for headless editing with Resolve and ffmpeg. Supports condensing footage, stabilization, GPX overlays and captions.",
+    "access": "Free.",
+    "accessGroup": "free",
+    "platforms": [
+      "Linux"
+    ],
+    "platformNotes": "Linux with Resolve Studio 21.2.2, ffmpeg and Python 3.12 or newer.",
+    "requirements": {
+      "editions": [
+        "Studio"
+      ],
+      "resolve": [],
+      "architectures": [],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "free",
+      "account": "unknown",
+      "dependencies": "ffmpeg and Python 3.12 or newer.",
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://github.com/t2y/davinci-resolve-skill#readme",
+        "note": "Linux with Resolve Studio 21.2.2, ffmpeg and Python 3.12 or newer.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "requirements",
+        "source": "https://github.com/t2y/davinci-resolve-skill#readme",
+        "note": "Linux with Resolve Studio 21.2.2, ffmpeg and Python 3.12 or newer.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "version",
+        "source": "https://github.com/t2y/davinci-resolve-skill/blob/main/CHANGELOG.md",
+        "note": "Version documented by the provider.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "editions",
+        "source": "https://github.com/t2y/davinci-resolve-skill#readme",
+        "note": "Linux with Resolve Studio 21.2.2, ffmpeg and Python 3.12 or newer.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      }
+    ],
+    "unknownFields": [
+      "Resolve version",
+      "architecture",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "t2y/davinci-resolve-skill",
+      "url": "https://github.com/t2y/davinci-resolve-skill",
+      "kind": "vendor-version",
+      "version": "0.4.0",
+      "source": "https://github.com/t2y/davinci-resolve-skill/blob/main/CHANGELOG.md",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2027-01-02",
+      "note": "Version documented by the provider."
+    },
+    "releaseDate": null,
+    "activityDate": "2026-12-31T05:36:33Z",
+    "stars": 0,
+    "metadataChecked": "2027-01-01T20:52:00.881Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      }
+    ]
+  }
+}

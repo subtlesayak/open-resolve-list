@@ -4,22 +4,22 @@
     {
       "id": "captions",
       "label": "Captions & dialogue",
-      "count": 31
+      "count": 34
     },
     {
       "id": "color",
       "label": "Color & film looks",
-      "count": 127
+      "count": 133
     },
     {
       "id": "fusion",
       "label": "Fusion & animation",
-      "count": 134
+      "count": 138
     },
     {
       "id": "workflow",
       "label": "Workflow & automation",
-      "count": 125
+      "count": 128
     },
     {
       "id": "media",
@@ -49,7 +49,7 @@
     {
       "id": "linux",
       "label": "Linux setup",
-      "count": 13
+      "count": 14
     }
   ]
 }

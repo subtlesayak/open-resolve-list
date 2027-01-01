@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "caption-studio-free-subtitle-to-text-plus-plugin",
+    "name": "caption-studio-free-subtitle-to-text-plus-plugin",
+    "creator": "nogimarcell",
+    "url": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "Subtitles, transcription, dialogue cleanup, and automatic editing",
+    "kind": "subtitle-tool",
+    "tasks": [
+      "captions"
+    ],
+    "tags": [
+      "caption studio",
+      "hungarian",
+      "animated subtitles",
+      "text+",
+      "fusion titles"
+    ],
+    "description": "Edits, splits and merges native subtitles into animated Text+ clips on a new track. The interface is Hungarian.",
+    "access": "Free.",
+    "accessGroup": "free",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "platformNotes": "Provider tested macOS with Resolve Studio 21.1.1. Windows and Linux paths are documented but untested in Resolve.",
+    "requirements": {
+      "editions": [
+        "Studio"
+      ],
+      "resolve": [],
+      "architectures": [],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "free",
+      "account": "unknown",
+      "dependencies": "Python standard library.",
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+        "note": "Provider tested macOS with Resolve Studio 21.1.1. Windows and Linux paths are documented but untested in Resolve.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "requirements",
+        "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+        "note": "Provider tested macOS with Resolve Studio 21.1.1. Windows and Linux paths are documented but untested in Resolve.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "version",
+        "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+        "note": "Version documented by the provider.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "editions",
+        "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+        "note": "Provider tested macOS with Resolve Studio 21.1.1. Windows and Linux paths are documented but untested in Resolve.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      }
+    ],
+    "unknownFields": [
+      "Resolve version",
+      "architecture",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+      "url": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+      "kind": "vendor-version",
+      "version": "2026.12.27.1",
+      "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+      "date": null,
+      "date_kind": null,
+      "checked_at": "2027-01-02",
+      "note": "Version documented by the provider."
+    },
+    "releaseDate": null,
+    "activityDate": "2026-12-27T10:14:44Z",
+    "stars": 0,
+    "metadataChecked": "2027-01-01T20:52:00.881Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      }
+    ]
+  }
+}

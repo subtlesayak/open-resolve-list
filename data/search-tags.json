@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "policy": "Generated from data/resources/*.json. Edit canonical records, then run npm run build.",
-  "reviewed_at": "2026-12-25",
+  "reviewed_at": "2027-01-02",
   "entries": [
     {
       "url": "https://tikastudio.gumroad.com/l/filmtitlepack",
@@ -631,6 +631,23 @@
       ]
     },
     {
+      "url": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+      "name": "blender-agx-for-davinci-resolve-and-after-effects",
+      "tags": [
+        "blender",
+        "agx log",
+        "acescct",
+        "exr",
+        "rec.709",
+        "punchy"
+      ],
+      "sources": [
+        "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+        "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects#readme",
+        "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects/releases/tag/v1.1.1"
+      ]
+    },
+    {
       "url": "https://github.com/EaryChow/Blender-AgX-Resolve",
       "name": "Blender-AgX-Resolve",
       "tags": [
@@ -696,6 +713,22 @@
       ],
       "sources": [
         "https://akascape.gumroad.com/l/blockglitch"
+      ]
+    },
+    {
+      "url": "https://github.com/joshp123/bloodshot-fusion",
+      "name": "bloodshot-fusion",
+      "tags": [
+        "bloodshot",
+        "motion graphics",
+        "editable titles",
+        "openfx",
+        "metal"
+      ],
+      "sources": [
+        "https://github.com/joshp123/bloodshot-fusion",
+        "https://github.com/joshp123/bloodshot-fusion#readme",
+        "https://github.com/joshp123/bloodshot-fusion/commit/5b88d4e828b7f545ba5149e61f806efe38ddbea2"
       ]
     },
     {
@@ -908,6 +941,22 @@
       ],
       "sources": [
         "https://github.com/raghavdhin/CapitalEase"
+      ]
+    },
+    {
+      "url": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+      "name": "caption-studio-free-subtitle-to-text-plus-plugin",
+      "tags": [
+        "caption studio",
+        "hungarian",
+        "animated subtitles",
+        "text+",
+        "fusion titles"
+      ],
+      "sources": [
+        "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+        "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+        "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin/commit/4f6e3d18210927df5c8bb19082321088bd1558ba"
       ]
     },
     {
@@ -1218,6 +1267,22 @@
       "sources": [
         "https://github.com/stoatworks-labs/cogwheel#readme",
         "https://github.com/stoatworks-labs/cogwheel/releases/tag/v0.6.0"
+      ]
+    },
+    {
+      "url": "https://github.com/Lo1s-pgn/Color-Palette-OFX",
+      "name": "Color-Palette-OFX",
+      "tags": [
+        "color palette",
+        "oklab",
+        "median cut",
+        "swatches",
+        "dominant colors"
+      ],
+      "sources": [
+        "https://github.com/Lo1s-pgn/Color-Palette-OFX",
+        "https://github.com/Lo1s-pgn/Color-Palette-OFX#readme",
+        "https://github.com/Lo1s-pgn/Color-Palette-OFX/releases/tag/v0.1.14"
       ]
     },
     {
@@ -2008,6 +2073,39 @@
       ]
     },
     {
+      "url": "https://github.com/t2y/davinci-resolve-skill",
+      "name": "davinci-resolve-skill",
+      "tags": [
+        "headless editing",
+        "claude code",
+        "gpx",
+        "stabilization",
+        "ffmpeg"
+      ],
+      "sources": [
+        "https://github.com/t2y/davinci-resolve-skill",
+        "https://github.com/t2y/davinci-resolve-skill#readme",
+        "https://github.com/t2y/davinci-resolve-skill/commit/519538ef3883faca14b507d5f4536b597113190d",
+        "https://github.com/t2y/davinci-resolve-skill/blob/main/CHANGELOG.md"
+      ]
+    },
+    {
+      "url": "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin",
+      "name": "davinci-resolve-streamdock-plugin",
+      "tags": [
+        "soomfon",
+        "stream dock",
+        "keyboard shortcuts",
+        "control surface",
+        "custom keys"
+      ],
+      "sources": [
+        "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin",
+        "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin#readme",
+        "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin/releases/tag/v1.0.1"
+      ]
+    },
+    {
       "url": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_Studio_20_Features.pdf",
       "name": "DaVinci Resolve Studio and iPad Features",
       "tags": [
@@ -2771,6 +2869,23 @@
       ]
     },
     {
+      "url": "https://github.com/donclips/donclips-resolve-tools",
+      "name": "donclips-resolve-tools",
+      "tags": [
+        "dctl",
+        "film emulation",
+        "kodak 2383",
+        "instagram reels",
+        "halation",
+        "anamorphic flares"
+      ],
+      "sources": [
+        "https://github.com/donclips/donclips-resolve-tools",
+        "https://github.com/donclips/donclips-resolve-tools#readme",
+        "https://github.com/donclips/donclips-resolve-tools/commit/8dc37b879eb25c8372a8868a02841952bb67068b"
+      ]
+    },
+    {
       "url": "https://akascape.gumroad.com/l/dreamyflare",
       "name": "DreamyFlare",
       "tags": [
@@ -3069,6 +3184,21 @@
       ],
       "sources": [
         "https://github.com/fabiocolor/Faded-Balancer-DCTL"
+      ]
+    },
+    {
+      "url": "https://github.com/fabiocolor/Faded-Balancer-OFX",
+      "name": "Faded-Balancer-OFX",
+      "tags": [
+        "faded balancer pro",
+        "film restoration",
+        "archival scans",
+        "rgb balance"
+      ],
+      "sources": [
+        "https://github.com/fabiocolor/Faded-Balancer-OFX",
+        "https://github.com/fabiocolor/Faded-Balancer-OFX#readme",
+        "https://github.com/fabiocolor/Faded-Balancer-OFX/releases/tag/v1.9.1"
       ]
     },
     {
@@ -4133,6 +4263,22 @@
       ]
     },
     {
+      "url": "https://github.com/kantiai/kanti-voice-resolve",
+      "name": "kanti-voice-resolve",
+      "tags": [
+        "text to speech",
+        "voiceover",
+        "kanti tiny",
+        "timeline markers",
+        "subtitles"
+      ],
+      "sources": [
+        "https://github.com/kantiai/kanti-voice-resolve",
+        "https://github.com/kantiai/kanti-voice-resolve#readme",
+        "https://github.com/kantiai/kanti-voice-resolve/releases/tag/v1.0.0"
+      ]
+    },
+    {
       "url": "https://github.com/Kartaverse/Kartaverse-Docs",
       "name": "Kartaverse-Docs",
       "tags": [
@@ -4979,6 +5125,24 @@
       ]
     },
     {
+      "url": "https://github.com/call-me-newbie/newb-editor-tools",
+      "name": "newb-editor-tools",
+      "tags": [
+        "deflicker",
+        "led flicker",
+        "outline animation",
+        "screen recording",
+        "openfx",
+        "simple showcase"
+      ],
+      "sources": [
+        "https://github.com/call-me-newbie/newb-editor-tools",
+        "https://github.com/call-me-newbie/newb-editor-tools#readme",
+        "https://github.com/call-me-newbie/newb-editor-tools/commit/7fb56f0159d3d14fc1d5b4598b194a110120fb92",
+        "https://github.com/call-me-newbie/newb-editor-tools/releases/tag/latest"
+      ]
+    },
+    {
       "url": "https://www.patreon.com/CatharsisYT/posts/catharsis-direct-119187139",
       "name": "Nintendo Direct Graphics Pack",
       "tags": [
@@ -5109,6 +5273,22 @@
       ]
     },
     {
+      "url": "https://github.com/Lo1s-pgn/Open-Texture-OFX",
+      "name": "Open-Texture-OFX",
+      "tags": [
+        "halation",
+        "diffusion",
+        "mtf",
+        "bloom",
+        "open texture"
+      ],
+      "sources": [
+        "https://github.com/Lo1s-pgn/Open-Texture-OFX",
+        "https://github.com/Lo1s-pgn/Open-Texture-OFX#readme",
+        "https://github.com/Lo1s-pgn/Open-Texture-OFX/releases/tag/v0.1.23"
+      ]
+    },
+    {
       "url": "https://github.com/lupoter/Openfilmpipe",
       "name": "Openfilmpipe",
       "tags": [
@@ -5135,6 +5315,37 @@
       ],
       "sources": [
         "https://github.com/gingray/openfx-template"
+      ]
+    },
+    {
+      "url": "https://github.com/doriup/OpticalDiffusion",
+      "name": "OpticalDiffusion",
+      "tags": [
+        "optical diffusion",
+        "filter emulation",
+        "ofx",
+        "livegrade"
+      ],
+      "sources": [
+        "https://github.com/doriup/OpticalDiffusion",
+        "https://github.com/doriup/OpticalDiffusion#readme",
+        "https://github.com/doriup/OpticalDiffusion/releases/tag/v0.6.1"
+      ]
+    },
+    {
+      "url": "https://github.com/stephanteig/ordrett",
+      "name": "ordrett",
+      "tags": [
+        "norwegian",
+        "nb-whisper",
+        "transcription",
+        "local subtitles",
+        "timecode"
+      ],
+      "sources": [
+        "https://github.com/stephanteig/ordrett",
+        "https://github.com/stephanteig/ordrett#readme",
+        "https://github.com/stephanteig/ordrett/commit/2e2910c4e685f6fd0af8d015ccd7e436657a9833"
       ]
     },
     {
@@ -5326,6 +5537,22 @@
       ],
       "sources": [
         "https://github.com/NishadDeulkar/PolyaMath-Vonk-Ultra-Fuses"
+      ]
+    },
+    {
+      "url": "https://github.com/PolyNub/polyQuickshade",
+      "name": "polyQuickshade",
+      "tags": [
+        "alpha channel",
+        "rim light",
+        "sprites",
+        "shadows",
+        "text+"
+      ],
+      "sources": [
+        "https://github.com/PolyNub/polyQuickshade",
+        "https://github.com/PolyNub/polyQuickshade#readme",
+        "https://github.com/PolyNub/polyQuickshade/releases/tag/v1.0.0"
       ]
     },
     {
@@ -5861,6 +6088,23 @@
       ]
     },
     {
+      "url": "https://github.com/psygreg/resolve-box",
+      "name": "resolve-box",
+      "tags": [
+        "containers",
+        "podman",
+        "docker",
+        "almalinux",
+        "cuda",
+        "opencl"
+      ],
+      "sources": [
+        "https://github.com/psygreg/resolve-box",
+        "https://github.com/psygreg/resolve-box#readme",
+        "https://github.com/psygreg/resolve-box/commit/36f7b57a588265111c6bcc90fc443cf6b8847e9635b74da57c42ab7785498494"
+      ]
+    },
+    {
       "url": "https://github.com/austinwitherspoon/resolve-bulk-exporter",
       "name": "resolve-bulk-exporter",
       "tags": [
@@ -5973,6 +6217,22 @@
       ],
       "sources": [
         "https://github.com/mitkunz/resolve_DCTLs"
+      ]
+    },
+    {
+      "url": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash",
+      "name": "resolve-ding-error-flash",
+      "tags": [
+        "ding",
+        "error flash",
+        "gaming edits",
+        "drfx",
+        "shorts"
+      ],
+      "sources": [
+        "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash",
+        "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash#readme",
+        "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash/commit/a17bf02a60aa87cab1387cf5e8f5fc9cf023ea36"
       ]
     },
     {
@@ -6788,6 +7048,22 @@
       ],
       "sources": [
         "https://github.com/in03/squawk"
+      ]
+    },
+    {
+      "url": "https://github.com/Marlve/srt-to-text",
+      "name": "srt-to-text",
+      "tags": [
+        "srt",
+        "text+",
+        "lua",
+        "subtitle conversion",
+        "resolve free"
+      ],
+      "sources": [
+        "https://github.com/Marlve/srt-to-text",
+        "https://github.com/Marlve/srt-to-text#readme",
+        "https://github.com/Marlve/srt-to-text/commit/d1a9f468cc3af915680066a6cebdf3775e9d5a51"
       ]
     },
     {

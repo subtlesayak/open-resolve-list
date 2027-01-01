@@ -37,9 +37,9 @@
   "platform_source": "https://github.com/veritus-git/BadWords#readme",
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
-  "stars": 52,
-  "last_pushed_at": "2026-12-23T18:29:48Z",
-  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
+  "stars": 53,
+  "last_pushed_at": "2026-12-31T17:04:39Z",
+  "metadata_checked_at": "2027-01-01T20:40:14.506Z",
   "requirements": {
     "editions": [],
     "resolve": [],
@@ -55,10 +55,10 @@
     "name": "veritus-git/BadWords",
     "url": "https://github.com/veritus-git/BadWords",
     "kind": "stable-release",
-    "version": "4.2.3",
-    "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
-    "date": "2026-12-09T20:58:14Z",
-    "checked_at": "2026-12-10T10:06:30.815Z",
+    "version": "4.2.5",
+    "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.5",
+    "date": "2026-12-30T22:02:21Z",
+    "checked_at": "2027-01-01T20:52:00.881Z",
     "date_kind": "release",
     "note": "Original provider evidence reviewed."
   },
@@ -79,10 +79,10 @@
     },
     {
       "field": "version",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.5",
+      "note": "Verified provider version.",
       "level": "documented",
-      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
-      "checked_at": "2026-12-10",
-      "note": "Version verified in the provider release notes."
+      "checked_at": "2027-01-02"
     }
   ],
   "unknownFields": [
@@ -93,6 +93,33 @@
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "veritus-git/BadWords",
+      "display_name": "BadWords",
+      "url": "https://github.com/veritus-git/BadWords",
+      "from": "4.2.3",
+      "to": "4.2.5",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-30T22:02:21Z",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.5",
+      "changes": [
+        "Adds experimental offline language switching on CUDA and Apple Silicon.",
+        "Speeds up cut recalculation on long recordings and fixes audio device changes and shutdown crashes.",
+        "Version 4.2.4 improves retake detection, script comparison and memory use on long recordings."
+      ],
+      "summary": "Adds experimental offline language switching on CUDA and Apple Silicon. Speeds up cut recalculation on long recordings and fixes audio device changes and shutdown crashes.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.2.5"
+        },
+        {
+          "label": "4.2.4",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.2.4"
+        }
+      ]
+    },
     {
       "name": "veritus-git/BadWords",
       "display_name": "BadWords",

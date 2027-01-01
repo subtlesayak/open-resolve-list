@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "id": "bloodshot-fusion",
+  "name": "bloodshot-fusion",
+  "creator": "joshp123",
+  "urls": {
+    "canonical": "https://github.com/joshp123/bloodshot-fusion",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Fusion, motion graphics, visual effects, and package management",
+  "kind": "ofx",
+  "tasks": [
+    "fusion"
+  ],
+  "tags": [
+    "bloodshot",
+    "motion graphics",
+    "editable titles",
+    "openfx",
+    "metal"
+  ],
+  "description": "Compiles Bloodshot graphics into editable Resolve titles and effects with six OpenFX generators.",
+  "display_description": "Compiles Bloodshot graphics into editable Resolve titles and effects with six OpenFX generators.",
+  "access": "Public source.",
+  "accessGroup": "public",
+  "platforms": [
+    "macOS"
+  ],
+  "platform_notes": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+  "display_platforms": "macOS",
+  "display_platform_notes": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+  "platform_source": "https://github.com/joshp123/bloodshot-fusion#readme",
+  "platform_checked_at": "2027-01-02",
+  "research_snapshot": "2027-01-02",
+  "stars": 6,
+  "last_pushed_at": "2026-12-31T03:34:58Z",
+  "metadata_checked_at": "2027-01-01T20:52:00.881Z",
+  "requirements": {
+    "editions": [
+      "Studio"
+    ],
+    "resolve": [],
+    "architectures": [
+      "arm64"
+    ],
+    "gpu": null,
+    "processing": "unknown",
+    "pricing": "unknown",
+    "account": "unknown",
+    "dependencies": "OpenFX SDK, Xcode Command Line Tools and devenv.",
+    "installation": null
+  },
+  "version": {
+    "name": "joshp123/bloodshot-fusion",
+    "url": "https://github.com/joshp123/bloodshot-fusion",
+    "kind": "commit",
+    "version": "5b88d4e828b7f545ba5149e61f806efe38ddbea2",
+    "source": "https://github.com/joshp123/bloodshot-fusion/commit/5b88d4e828b7f545ba5149e61f806efe38ddbea2",
+    "date": "2026-12-29T12:00:49Z",
+    "date_kind": "commit",
+    "checked_at": "2027-01-02",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://github.com/joshp123/bloodshot-fusion#readme",
+      "note": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "requirements",
+      "source": "https://github.com/joshp123/bloodshot-fusion#readme",
+      "note": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/joshp123/bloodshot-fusion/commit/5b88d4e828b7f545ba5149e61f806efe38ddbea2",
+      "note": "Source revision.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "editions",
+      "source": "https://github.com/joshp123/bloodshot-fusion#readme",
+      "note": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/joshp123/bloodshot-fusion",
+    "https://github.com/joshp123/bloodshot-fusion#readme",
+    "https://github.com/joshp123/bloodshot-fusion/commit/5b88d4e828b7f545ba5149e61f806efe38ddbea2"
+  ],
+  "tags_reviewed_at": "2027-01-02",
+  "requirements_reviewed": true
+}

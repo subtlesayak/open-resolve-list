@@ -16,7 +16,10 @@ test('every catalogue entry has one version state and an upstream source',()=>{
   if(e.kind==='unverified'){assert.equal(e.version,null);assert.match(versionLabel(e.url),/not established/);}
   else if(e.kind==='not-applicable'){assert.equal(e.version,null);assert.match(versionLabel(e.url),/not applicable/);}
   else assert.ok(e.version);
-  if(e.kind==='commit'){assert.match(e.version,/^[a-f0-9]{40}$/);assert.match(versionLabel(e.url),/Revision .*no published release/);}
+  if(e.kind==='commit'){
+   assert.match(e.version,/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/);
+   assert.match(versionLabel(e.url),/Revision .*no published release/);
+  }
   if(e.kind==='prerelease')assert.match(versionLabel(e.url),/prerelease/);
  }
 });

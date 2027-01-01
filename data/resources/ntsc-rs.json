@@ -37,9 +37,9 @@
   "platform_source": "https://github.com/ntsc-rs/ntsc-rs/releases/latest",
   "platform_checked_at": "2026-09-06",
   "research_snapshot": "2026-09-06",
-  "stars": 2809,
-  "last_pushed_at": "2026-12-24T17:51:08Z",
-  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
+  "stars": 2834,
+  "last_pushed_at": "2026-12-25T16:25:05Z",
+  "metadata_checked_at": "2027-01-01T20:40:14.506Z",
   "requirements": {
     "editions": [],
     "resolve": [],

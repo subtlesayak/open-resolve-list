@@ -820,10 +820,10 @@
         },
         {
           "field": "version",
-          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.13.0",
+          "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.14.0",
           "note": "Verified provider version.",
           "level": "documented",
-          "checked_at": "2026-12-25"
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -1141,10 +1141,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+          "note": "Verified source revision.",
           "level": "documented",
-          "source": "https://github.com/psygreg/autoresolvedeb/commit/0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
-          "checked_at": "2026-12-10",
-          "note": "Source change reviewed on the provider repository."
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -1322,10 +1322,10 @@
         },
         {
           "field": "version",
+          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.5",
+          "note": "Verified provider version.",
           "level": "documented",
-          "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.3",
-          "checked_at": "2026-12-10",
-          "note": "Version verified in the provider release notes."
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -1672,6 +1672,50 @@
       ]
     },
     {
+      "url": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects#readme",
+          "note": "Windows installer. Provider tested Resolve 21.2 with Blender 5.3.1.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects#readme",
+          "note": "Windows installer. Provider tested Resolve 21.2 with Blender 5.3.1.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects/releases/tag/v1.1.1",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
       "url": "https://github.com/EaryChow/Blender-AgX-Resolve",
       "requirements": {
         "editions": [],
@@ -1848,6 +1892,61 @@
           "source": "https://akascape.gumroad.com/l/blockglitch",
           "checked_at": "2026-09-06T12:10:28.575Z",
           "note": "Structured from the existing source-backed catalogue description; no new installation test: Block-glitch Fuse for Resolve 17+ Free or Studio. The creator explicitly offers a free download; the amount field can show a suggested donation."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/joshp123/bloodshot-fusion",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [
+          "arm64"
+        ],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "unknown",
+        "account": "unknown",
+        "dependencies": "OpenFX SDK, Xcode Command Line Tools and devenv.",
+        "installation": null
+      },
+      "tasks": [
+        "fusion"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "accessGroup": "public",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/joshp123/bloodshot-fusion#readme",
+          "note": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/joshp123/bloodshot-fusion#readme",
+          "note": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/joshp123/bloodshot-fusion/commit/5b88d4e828b7f545ba5149e61f806efe38ddbea2",
+          "note": "Source revision.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/joshp123/bloodshot-fusion#readme",
+          "note": "Build from source on Apple Silicon with Resolve Studio 21.2, OpenFX SDK, Xcode tools and devenv.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -2395,6 +2494,61 @@
           "source": "https://github.com/raghavdhin/CapitalEase",
           "checked_at": "2026-09-16T15:58:29.388Z",
           "note": "README installs CapitalEase.lua into Fusion Scripts/Comp."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": "Python standard library.",
+        "installation": null
+      },
+      "tasks": [
+        "captions"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+          "note": "Provider tested macOS with Resolve Studio 21.1.1. Windows and Linux paths are documented but untested in Resolve.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+          "note": "Provider tested macOS with Resolve Studio 21.1.1. Windows and Linux paths are documented but untested in Resolve.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+          "note": "Version documented by the provider.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme",
+          "note": "Provider tested macOS with Resolve Studio 21.1.1. Windows and Linux paths are documented but untested in Resolve.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -3111,6 +3265,55 @@
           "note": "Verified provider version.",
           "level": "documented",
           "checked_at": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Lo1s-pgn/Color-Palette-OFX",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [
+          "arm64",
+          "x64"
+        ],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/Lo1s-pgn/Color-Palette-OFX#readme",
+          "note": "macOS 11 or later, Windows x64 and Linux x64.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/Lo1s-pgn/Color-Palette-OFX#readme",
+          "note": "macOS 11 or later, Windows x64 and Linux x64.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/Lo1s-pgn/Color-Palette-OFX/releases/tag/v0.1.14",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -4920,10 +5123,10 @@
         },
         {
           "field": "version",
-          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.1",
+          "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3",
           "note": "Verified provider version.",
           "level": "documented",
-          "checked_at": "2026-12-25"
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -5168,6 +5371,104 @@
           "source": "https://github.com/X-Raym/DaVinci-Resolve-Scripts/commit/7906589d94a20d372a9b7d58b013330c1e5c47e2",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/t2y/davinci-resolve-skill",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": "ffmpeg and Python 3.12 or newer.",
+        "installation": null
+      },
+      "tasks": [
+        "workflow"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/t2y/davinci-resolve-skill#readme",
+          "note": "Linux with Resolve Studio 21.2.2, ffmpeg and Python 3.12 or newer.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/t2y/davinci-resolve-skill#readme",
+          "note": "Linux with Resolve Studio 21.2.2, ffmpeg and Python 3.12 or newer.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/t2y/davinci-resolve-skill/blob/main/CHANGELOG.md",
+          "note": "Version documented by the provider.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/t2y/davinci-resolve-skill#readme",
+          "note": "Linux with Resolve Studio 21.2.2, ffmpeg and Python 3.12 or newer.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": "Stream Controller or Stream Dock with Node.js plugin support.",
+        "installation": null
+      },
+      "tasks": [
+        "workflow"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin#readme",
+          "note": "Windows 10 or 11 or macOS 11+. Requires Stream Controller or Stream Dock 3.10.188.226 or newer.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin#readme",
+          "note": "Windows 10 or 11 or macOS 11+. Requires Stream Controller or Stream Dock 3.10.188.226 or newer.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin/releases/tag/v1.0.1",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -5671,10 +5972,10 @@
         },
         {
           "field": "version",
-          "source": "https://github.com/zelikos/davincibox/releases/tag/v3.6.0",
+          "source": "https://github.com/zelikos/davincibox/releases/tag/v4.0.0",
           "note": "Verified provider version.",
           "level": "documented",
-          "checked_at": "2026-12-25"
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -6959,6 +7260,59 @@
       ]
     },
     {
+      "url": "https://github.com/donclips/donclips-resolve-tools",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/donclips/donclips-resolve-tools#readme",
+          "note": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/donclips/donclips-resolve-tools#readme",
+          "note": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/donclips/donclips-resolve-tools/commit/8dc37b879eb25c8372a8868a02841952bb67068b",
+          "note": "Source revision.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/donclips/donclips-resolve-tools#readme",
+          "note": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
       "url": "https://akascape.gumroad.com/l/dreamyflare",
       "requirements": {
         "editions": [
@@ -7653,6 +8007,62 @@
           "source": "https://github.com/fabiocolor/Faded-Balancer-DCTL/releases/tag/v1.7.0",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Recorded version evidence, not installation testing."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/fabiocolor/Faded-Balancer-OFX",
+      "requirements": {
+        "editions": [
+          "Free",
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/fabiocolor/Faded-Balancer-OFX#readme",
+          "note": "Windows, macOS and Linux. The separate DCTL requires Studio.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/fabiocolor/Faded-Balancer-OFX#readme",
+          "note": "Windows, macOS and Linux. The separate DCTL requires Studio.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/fabiocolor/Faded-Balancer-OFX/releases/tag/v1.9.1",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/fabiocolor/Faded-Balancer-OFX#readme",
+          "note": "Windows, macOS and Linux. The separate DCTL requires Studio.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -10339,6 +10749,59 @@
       ]
     },
     {
+      "url": "https://github.com/kantiai/kanti-voice-resolve",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "local",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "workflow"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/kantiai/kanti-voice-resolve#readme",
+          "note": "Lua script for Windows, macOS and Linux. Uses Kanti Tiny offline at 24 kHz.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/kantiai/kanti-voice-resolve#readme",
+          "note": "Lua script for Windows, macOS and Linux. Uses Kanti Tiny offline at 24 kHz.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/kantiai/kanti-voice-resolve/releases/tag/v1.0.0",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "processing",
+          "source": "https://github.com/kantiai/kanti-voice-resolve#readme",
+          "note": "Generates English voiceovers from blue timeline markers or subtitles and places them on a separate audio track.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
       "url": "https://github.com/Kartaverse/Kartaverse-Docs",
       "requirements": {
         "editions": [],
@@ -12558,6 +13021,65 @@
       ]
     },
     {
+      "url": "https://github.com/call-me-newbie/newb-editor-tools",
+      "requirements": {
+        "editions": [
+          "Free",
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [
+          "x64",
+          "arm64"
+        ],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "fusion"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/call-me-newbie/newb-editor-tools#readme",
+          "note": "macOS 12+, 64-bit Windows and Linux. Uses Metal or OpenCL with a CPU fallback.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/call-me-newbie/newb-editor-tools#readme",
+          "note": "macOS 12+, 64-bit Windows and Linux. Uses Metal or OpenCL with a CPU fallback.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/call-me-newbie/newb-editor-tools/commit/7fb56f0159d3d14fc1d5b4598b194a110120fb92",
+          "note": "Source revision.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/call-me-newbie/newb-editor-tools#readme",
+          "note": "macOS 12+, 64-bit Windows and Linux. Uses Metal or OpenCL with a CPU fallback.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
       "url": "https://www.patreon.com/CatharsisYT/posts/catharsis-direct-119187139",
       "requirements": {
         "editions": [],
@@ -12920,6 +13442,54 @@
       ]
     },
     {
+      "url": "https://github.com/Lo1s-pgn/Open-Texture-OFX",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [
+          "arm64",
+          "x64"
+        ],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/Lo1s-pgn/Open-Texture-OFX#readme",
+          "note": "macOS 11 or later with Metal or Windows x64 with CUDA.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/Lo1s-pgn/Open-Texture-OFX#readme",
+          "note": "macOS 11 or later with Metal or Windows x64 with CUDA.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/Lo1s-pgn/Open-Texture-OFX/releases/tag/v0.1.23",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
       "url": "https://github.com/lupoter/Openfilmpipe",
       "requirements": {
         "editions": [],
@@ -12990,6 +13560,112 @@
           "source": "https://github.com/gingray/openfx-template/commit/a7dfd39f33cceeafa30273561292718dfd0d7f32",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/doriup/OpticalDiffusion",
+      "requirements": {
+        "editions": [],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "color"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/doriup/OpticalDiffusion#readme",
+          "note": "macOS 12 or newer. The provider tested Resolve 21.2 and reports the plugin is not notarized by Apple.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/doriup/OpticalDiffusion#readme",
+          "note": "macOS 12 or newer. The provider tested Resolve 21.2 and reports the plugin is not notarized by Apple.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/doriup/OpticalDiffusion/releases/tag/v0.6.1",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/stephanteig/ordrett",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [
+          "arm64"
+        ],
+        "gpu": null,
+        "processing": "local",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": "uv and ffmpeg.",
+        "installation": null
+      },
+      "tasks": [
+        "captions"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/stephanteig/ordrett#readme",
+          "note": "Apple Silicon, macOS 15 or later, uv and ffmpeg. Timeline integration requires Resolve Studio.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/stephanteig/ordrett#readme",
+          "note": "Apple Silicon, macOS 15 or later, uv and ffmpeg. Timeline integration requires Resolve Studio.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/stephanteig/ordrett/commit/2e2910c4e685f6fd0af8d015ccd7e436657a9833",
+          "note": "Source revision.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/stephanteig/ordrett#readme",
+          "note": "Apple Silicon, macOS 15 or later, uv and ffmpeg. Timeline integration requires Resolve Studio.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "processing",
+          "source": "https://github.com/stephanteig/ordrett#readme",
+          "note": "Transcribes files and timelines locally with NB-Whisper or Whisper Large v3 Turbo. Places timed subtitles back into Resolve.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -13454,6 +14130,61 @@
           "source": "https://github.com/NishadDeulkar/PolyaMath-Vonk-Ultra-Fuses",
           "checked_at": "2026-09-08",
           "note": "README documents Resolve 19+ Free, Windows use and installation paths for macOS/Linux. Creator has not verified Studio; experimental nodes and naming conflicts are described. No catalogue installation test."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/PolyNub/polyQuickshade",
+      "requirements": {
+        "editions": [
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "fusion"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/PolyNub/polyQuickshade#readme",
+          "note": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/PolyNub/polyQuickshade#readme",
+          "note": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/PolyNub/polyQuickshade/releases/tag/v1.0.0",
+          "note": "Published release.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/PolyNub/polyQuickshade#readme",
+          "note": "Provider tested Windows with Studio 21.1.1. macOS and Linux installation paths are listed.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -14774,6 +15505,62 @@
       ]
     },
     {
+      "url": "https://github.com/psygreg/resolve-box",
+      "requirements": {
+        "editions": [
+          "Free",
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [
+          "x64"
+        ],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "unknown",
+        "account": "unknown",
+        "dependencies": "Docker or Podman.",
+        "installation": null
+      },
+      "tasks": [
+        "linux"
+      ],
+      "platforms": [
+        "Linux"
+      ],
+      "accessGroup": "public",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/psygreg/resolve-box#readme",
+          "note": "Linux x64 with Docker or Podman. Studio requires a valid license.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/psygreg/resolve-box#readme",
+          "note": "Linux x64 with Docker or Podman. Studio requires a valid license.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/psygreg/resolve-box/commit/36f7b57a588265111c6bcc90fc443cf6b8847e9635b74da57c42ab7785498494",
+          "note": "Source revision.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/psygreg/resolve-box#readme",
+          "note": "Linux x64 with Docker or Podman. Studio requires a valid license.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        }
+      ]
+    },
+    {
       "url": "https://github.com/austinwitherspoon/resolve-bulk-exporter",
       "requirements": {
         "editions": [],
@@ -15097,6 +15884,61 @@
           "source": "https://github.com/mitkunz/resolve_DCTLs/commit/0a2db1314be8e7311509fc608a819fabec11a3f9",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash",
+      "requirements": {
+        "editions": [
+          "Free",
+          "Studio"
+        ],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "fusion"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash#readme",
+          "note": "DRFX bundle for Resolve Free and Studio. Installation paths for Windows and macOS.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash#readme",
+          "note": "DRFX bundle for Resolve Free and Studio. Installation paths for Windows and macOS.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash/commit/a17bf02a60aa87cab1387cf5e8f5fc9cf023ea36",
+          "note": "Source revision.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash#readme",
+          "note": "DRFX bundle for Resolve Free and Studio. Installation paths for Windows and macOS.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -15946,7 +16788,7 @@
           "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
           "note": "Verified provider version.",
           "level": "documented",
-          "checked_at": "2026-12-25"
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -16965,10 +17807,10 @@
         },
         {
           "field": "version",
-          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.6",
+          "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.8",
           "note": "Verified provider version.",
           "level": "documented",
-          "checked_at": "2026-12-25"
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -17146,17 +17988,17 @@
         },
         {
           "field": "version",
-          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
           "note": "Verified provider version.",
           "level": "documented",
-          "checked_at": "2026-12-25"
+          "checked_at": "2027-01-02"
         },
         {
           "field": "platforms",
-          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
-          "note": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
+          "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
+          "note": "macOS, Windows and Ubuntu x64. Sound Lab noise reduction has a known issue on Ubuntu 22.04.",
           "level": "documented",
-          "checked_at": "2026-12-25"
+          "checked_at": "2027-01-02"
         }
       ]
     },
@@ -17452,6 +18294,61 @@
           "source": "https://github.com/in03/squawk/commit/038cb7155d8ebb96df7c73f5625428a016894b76",
           "checked_at": "2026-09-15T05:06:04.860Z",
           "note": "Source revision, not a software release."
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Marlve/srt-to-text",
+      "requirements": {
+        "editions": [
+          "Free"
+        ],
+        "resolve": [],
+        "architectures": [],
+        "gpu": null,
+        "processing": "unknown",
+        "pricing": "free",
+        "account": "unknown",
+        "dependencies": null,
+        "installation": null
+      },
+      "tasks": [
+        "captions"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "accessGroup": "free",
+      "evidence": [
+        {
+          "field": "platforms",
+          "source": "https://github.com/Marlve/srt-to-text#readme",
+          "note": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "requirements",
+          "source": "https://github.com/Marlve/srt-to-text#readme",
+          "note": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "version",
+          "source": "https://github.com/Marlve/srt-to-text/commit/d1a9f468cc3af915680066a6cebdf3775e9d5a51",
+          "note": "Source revision.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
+        },
+        {
+          "field": "editions",
+          "source": "https://github.com/Marlve/srt-to-text#readme",
+          "note": "Provider supplies installation paths for Windows, macOS and Linux. Designed for Resolve Free.",
+          "level": "documented",
+          "checked_at": "2027-01-02"
         }
       ]
     },

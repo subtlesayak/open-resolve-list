@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "donclips-resolve-tools",
+  "name": "donclips-resolve-tools",
+  "creator": "donclips",
+  "urls": {
+    "canonical": "https://github.com/donclips/donclips-resolve-tools",
+    "previous": []
+  },
+  "origin": "github",
+  "official": false,
+  "reference": false,
+  "category": "Color grading, DCTLs, film looks, and color science",
+  "kind": "collection",
+  "tasks": [
+    "color"
+  ],
+  "tags": [
+    "dctl",
+    "film emulation",
+    "kodak 2383",
+    "instagram reels",
+    "halation",
+    "anamorphic flares"
+  ],
+  "description": "Includes single-node grades, film looks, anamorphic flares and a Reels safe-zone overlay.",
+  "display_description": "Includes single-node grades, film looks, anamorphic flares and a Reels safe-zone overlay.",
+  "access": "Free.",
+  "accessGroup": "free",
+  "platforms": [
+    "macOS"
+  ],
+  "platform_notes": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+  "display_platforms": "macOS",
+  "display_platform_notes": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+  "platform_source": "https://github.com/donclips/donclips-resolve-tools#readme",
+  "platform_checked_at": "2027-01-02",
+  "research_snapshot": "2027-01-02",
+  "stars": 0,
+  "last_pushed_at": "2027-01-01T20:17:34Z",
+  "metadata_checked_at": "2027-01-01T20:52:00.881Z",
+  "requirements": {
+    "editions": [
+      "Studio"
+    ],
+    "resolve": [],
+    "architectures": [],
+    "gpu": null,
+    "processing": "unknown",
+    "pricing": "free",
+    "account": "unknown",
+    "dependencies": null,
+    "installation": null
+  },
+  "version": {
+    "name": "donclips/donclips-resolve-tools",
+    "url": "https://github.com/donclips/donclips-resolve-tools",
+    "kind": "commit",
+    "version": "8dc37b879eb25c8372a8868a02841952bb67068b",
+    "source": "https://github.com/donclips/donclips-resolve-tools/commit/8dc37b879eb25c8372a8868a02841952bb67068b",
+    "date": "2027-01-01T20:17:33Z",
+    "date_kind": "commit",
+    "checked_at": "2027-01-02",
+    "note": "Original provider documentation reviewed."
+  },
+  "evidence": [
+    {
+      "field": "platforms",
+      "source": "https://github.com/donclips/donclips-resolve-tools#readme",
+      "note": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "requirements",
+      "source": "https://github.com/donclips/donclips-resolve-tools#readme",
+      "note": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "version",
+      "source": "https://github.com/donclips/donclips-resolve-tools/commit/8dc37b879eb25c8372a8868a02841952bb67068b",
+      "note": "Source revision.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "field": "editions",
+      "source": "https://github.com/donclips/donclips-resolve-tools#readme",
+      "note": "Developed on macOS with Studio 21.2.1. Free, Windows and Linux are untested.",
+      "level": "documented",
+      "checked_at": "2027-01-02"
+    }
+  ],
+  "unknownFields": [],
+  "recommended": false,
+  "recommendation": null,
+  "history": [],
+  "search_sources": [
+    "https://github.com/donclips/donclips-resolve-tools",
+    "https://github.com/donclips/donclips-resolve-tools#readme",
+    "https://github.com/donclips/donclips-resolve-tools/commit/8dc37b879eb25c8372a8868a02841952bb67068b"
+  ],
+  "tags_reviewed_at": "2027-01-02",
+  "requirements_reviewed": true
+}

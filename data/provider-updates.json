@@ -2,6 +2,423 @@
   "schema_version": 1,
   "entries": [
     {
+      "name": "WyattBlue/auto-editor",
+      "display_name": "auto-editor",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "from": "31.13.0",
+      "to": "31.14.0",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-30T05:08:12Z",
+      "source": "https://github.com/WyattBlue/auto-editor/releases/tag/31.14.0",
+      "changes": [
+        "Sets the output frame rate independently of the timeline and adds variable frame rate rendering.",
+        "Fixes packet writing for affected OBS recordings in issue #1299.",
+        "Combines adjacent effects and removes redundant flips."
+      ],
+      "summary": "Sets the output frame rate independently of the timeline and adds variable frame rate rendering. Fixes packet writing for affected OBS recordings in issue #1299.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/WyattBlue/auto-editor/releases/tag/31.14.0"
+        },
+        {
+          "label": "OBS packet issue #1299",
+          "url": "https://github.com/WyattBlue/auto-editor/issues/1299"
+        }
+      ]
+    },
+    {
+      "name": "veritus-git/BadWords",
+      "display_name": "BadWords",
+      "url": "https://github.com/veritus-git/BadWords",
+      "from": "4.2.3",
+      "to": "4.2.5",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-30T22:02:21Z",
+      "source": "https://github.com/veritus-git/BadWords/releases/tag/4.2.5",
+      "changes": [
+        "Adds experimental offline language switching on CUDA and Apple Silicon.",
+        "Speeds up cut recalculation on long recordings and fixes audio device changes and shutdown crashes.",
+        "Version 4.2.4 improves retake detection, script comparison and memory use on long recordings."
+      ],
+      "summary": "Adds experimental offline language switching on CUDA and Apple Silicon. Speeds up cut recalculation on long recordings and fixes audio device changes and shutdown crashes.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.2.5"
+        },
+        {
+          "label": "4.2.4",
+          "url": "https://github.com/veritus-git/BadWords/releases/tag/4.2.4"
+        }
+      ]
+    },
+    {
+      "name": "ciqueira/ColorEqualizer",
+      "display_name": "ColorEqualizer",
+      "url": "https://github.com/ciqueira/ColorEqualizer",
+      "from": "eq-v0.7.5",
+      "to": "eq-v0.7.8",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-27T22:39:11Z",
+      "source": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.8",
+      "changes": [
+        "The v0.7.8 prerelease improves gamut protection, LMS matrix calculations and HDR luminance scaling.",
+        "The stable release remains eq-v0.7.5."
+      ],
+      "summary": "Preview release. Stable version remains eq-v0.7.5. The v0.7.8 prerelease improves gamut protection, LMS matrix calculations and HDR luminance scaling.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.8"
+        },
+        {
+          "label": "eq-v0.7.7",
+          "url": "https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.7"
+        }
+      ]
+    },
+    {
+      "name": "samuelgursky/davinci-resolve-mcp",
+      "display_name": "davinci-resolve-mcp",
+      "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "from": "v11.12.1",
+      "to": "v11.19.3",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2027-01-01T19:45:14Z",
+      "source": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3",
+      "changes": [
+        "Preserves the audio out mark when opening a clip in the viewer with no new out point in v11.19.3.",
+        "Adds full image sequence verification in v11.19.0 and fixes marker replacement and CDL imports in v11.18.15 and v11.18.14.",
+        "Fixes annotation copying and improves transcript search in v11.18.11 and v11.18.7.",
+        "Adds Fairlight limiter controls in v11.16.0 and multicam inspection in v11.15.0."
+      ],
+      "summary": "Preserves the audio out mark when opening a clip in the viewer with no new out point in v11.19.3. Adds full image sequence verification in v11.19.0 and fixes marker replacement and CDL imports in v11.18.15 and v11.18.14.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3"
+        },
+        {
+          "label": "Audio marks issue #509",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/509"
+        },
+        {
+          "label": "Offline test issue #486",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/486"
+        },
+        {
+          "label": "Database issue #482",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/482"
+        },
+        {
+          "label": "Multicam issue #447",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/issues/447"
+        },
+        {
+          "label": "v11.19.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.2"
+        },
+        {
+          "label": "v11.19.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.1"
+        },
+        {
+          "label": "v11.19.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.0"
+        },
+        {
+          "label": "v11.18.15",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.15"
+        },
+        {
+          "label": "v11.18.14",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.14"
+        },
+        {
+          "label": "v11.18.13",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.13"
+        },
+        {
+          "label": "v11.18.12",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.12"
+        },
+        {
+          "label": "v11.18.11",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.11"
+        },
+        {
+          "label": "v11.18.10",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.10"
+        },
+        {
+          "label": "v11.18.9",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.9"
+        },
+        {
+          "label": "v11.18.8",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.8"
+        },
+        {
+          "label": "v11.18.7",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.7"
+        },
+        {
+          "label": "v11.18.6",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.6"
+        },
+        {
+          "label": "v11.18.5",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.5"
+        },
+        {
+          "label": "v11.18.4",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.4"
+        },
+        {
+          "label": "v11.18.3",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.3"
+        },
+        {
+          "label": "v11.18.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.2"
+        },
+        {
+          "label": "v11.18.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.1"
+        },
+        {
+          "label": "v11.18.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.0"
+        },
+        {
+          "label": "v11.17.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.17.0"
+        },
+        {
+          "label": "v11.16.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.2"
+        },
+        {
+          "label": "v11.16.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.1"
+        },
+        {
+          "label": "v11.16.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.0"
+        },
+        {
+          "label": "v11.15.5",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.5"
+        },
+        {
+          "label": "v11.15.4",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.4"
+        },
+        {
+          "label": "v11.15.3",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.3"
+        },
+        {
+          "label": "v11.15.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.2"
+        },
+        {
+          "label": "v11.15.1",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.1"
+        },
+        {
+          "label": "v11.15.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.0"
+        },
+        {
+          "label": "v11.14.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.14.0"
+        },
+        {
+          "label": "v11.13.0",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.13.0"
+        },
+        {
+          "label": "v11.12.2",
+          "url": "https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.2"
+        }
+      ]
+    },
+    {
+      "name": "zelikos/davincibox",
+      "display_name": "davincibox",
+      "url": "https://github.com/zelikos/davincibox",
+      "from": "v3.6.0",
+      "to": "v4.0.0",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-26T15:51:31Z",
+      "source": "https://github.com/zelikos/davincibox/releases/tag/v4.0.0",
+      "changes": [
+        "Moves the CLI to Codeberg and keeps setup.sh for backwards compatibility.",
+        "Adds CLI logging and fixes installer paths containing spaces and special characters in issues #144 and #253."
+      ],
+      "summary": "Moves the CLI to Codeberg and keeps setup.sh for backwards compatibility. Adds CLI logging and fixes installer paths containing spaces and special characters in issues #144 and #253.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/zelikos/davincibox/releases/tag/v4.0.0"
+        },
+        {
+          "label": "Installer path issue #144",
+          "url": "https://github.com/zelikos/davincibox/issues/144"
+        },
+        {
+          "label": "Special characters issue #253",
+          "url": "https://github.com/zelikos/davincibox/issues/253"
+        },
+        {
+          "label": "DaVinciBox CLI",
+          "url": "https://codeberg.org/zelikos/davincibox-cli"
+        }
+      ]
+    },
+    {
+      "name": "DhaliwalX/fotufilm-engine",
+      "display_name": "fotufilm-engine",
+      "url": "https://github.com/DhaliwalX/fotufilm-engine",
+      "from": "v1.20",
+      "to": "v2.0-beta.7",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2027-01-01T05:28:34Z",
+      "source": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.7",
+      "changes": [
+        "Beta 7 adds a photo library with filtering, flags and copying edits between photos.",
+        "Beta 6 changes Kodak 2383 and 2393 print rendering. Beta 5 adds film borders and lens profiles on Windows and Linux.",
+        "The beta includes a Mac Resolve plugin. Stable version 1.20 remains available."
+      ],
+      "summary": "Preview release. Stable version remains v1.20. Beta 7 adds a photo library with filtering, flags and copying edits between photos.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.7"
+        },
+        {
+          "label": "v2.0-beta.6",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.6"
+        },
+        {
+          "label": "v2.0-beta.5",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.5"
+        },
+        {
+          "label": "v2.0-beta.4",
+          "url": "https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.4"
+        }
+      ]
+    },
+    {
+      "name": "shumaiOne/shumai",
+      "display_name": "shumai",
+      "url": "https://github.com/shumaiOne/shumai",
+      "from": "v0.7.6",
+      "to": "v0.7.8",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-31T12:21:12Z",
+      "source": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.8",
+      "changes": [
+        "Adds opt-in Kanban commands and team controls for agent and MCP operations.",
+        "Adds workspace branding. Version 0.7.7 supports direct review of compatible MP4 uploads and compares source and proxy video properties."
+      ],
+      "summary": "Adds opt-in Kanban commands and team controls for agent and MCP operations. Adds workspace branding. Version 0.7.7 supports direct review of compatible MP4 uploads and compares source and proxy video properties.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.8"
+        },
+        {
+          "label": "v0.7.7",
+          "url": "https://github.com/shumaiOne/shumai/releases/tag/v0.7.7"
+        }
+      ]
+    },
+    {
+      "name": "alibahrawy/smoothyapp",
+      "display_name": "smoothyapp",
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "from": "v4.5.0",
+      "to": "v4.5.1",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-25T15:06:50Z",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
+      "changes": [
+        "Restores reading the current Resolve timeline. The provider recommends working on a copy.",
+        "Provides macOS, Windows and Ubuntu builds. Ubuntu 22.04 has a known Sound Lab noise reduction issue."
+      ],
+      "summary": "Restores reading the current Resolve timeline. The provider recommends working on a copy. Provides macOS, Windows and Ubuntu builds. Ubuntu 22.04 has a known Sound Lab noise reduction issue.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1"
+        },
+        {
+          "label": "SmoothyApp changelog",
+          "url": "https://smoothyedit.com/changelog"
+        }
+      ]
+    },
+    {
+      "name": "psygreg/autoresolvedeb",
+      "display_name": "autoresolvedeb",
+      "url": "https://github.com/psygreg/autoresolvedeb",
+      "from": "0d1392a253e85a75f6a03d2654547ec0e24bd6a6",
+      "to": "079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-31T15:38:07Z",
+      "source": "https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4",
+      "changes": [
+        "Adds unzip to the dependency check and clears a stale DaVinciBox checkout before retrying an installation."
+      ],
+      "summary": "Adds unzip to the dependency check and clears a stale DaVinciBox checkout before retrying an installation.",
+      "changelogs": [
+        {
+          "label": "Compare source revisions",
+          "url": "https://github.com/psygreg/autoresolvedeb/compare/0d1392a253e85a75f6a03d2654547ec0e24bd6a6...079952baff39d1592bf5aa7f3ffd53c0e4cef1f4"
+        },
+        {
+          "label": "Source commit",
+          "url": "https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4"
+        }
+      ]
+    },
+    {
+      "name": "Resolve Telemetry Overlay",
+      "display_name": "Resolve Telemetry Overlay",
+      "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/?lang=en",
+      "from": "1.1.30 (build 202612141)",
+      "to": "1.1.34 (build 202612311)",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": null,
+      "source": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en",
+      "changes": [
+        "Adds manual magnetic variation for course gauges, saved with the project.",
+        "Version 1.1.33 adds nautical units, Course Over Ground and Course Compass.",
+        "Version 1.1.32 fixes paused readings and fills short heart rate and power gaps during activity."
+      ],
+      "summary": "Adds manual magnetic variation for course gauges, saved with the project. Version 1.1.33 adds nautical units, Course Over Ground and Course Compass.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en"
+        }
+      ]
+    },
+    {
       "name": "DaVinci Resolve — official downloads",
       "display_name": "DaVinci Resolve — official downloads",
       "url": "https://www.blackmagicdesign.com/products/davinciresolve",

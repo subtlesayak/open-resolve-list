@@ -1,5 +1,120 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Open Resolve List — new tools and updates</title><link>https://subtlesayak.github.io/open-resolve-list/</link><description>New catalogue additions and recorded provider updates, grouped by catalogue release.</description><item><title>v1.35 - Resolve 21.2.2 and verified provider updates</title><link>https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35</link><guid isPermaLink="true">https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35</guid><pubDate>Thu, 24 Dec 2026 21:20:42 GMT</pubDate><description>## Verified provider updates
+<rss version="2.0"><channel><title>Open Resolve List — new tools and updates</title><link>https://subtlesayak.github.io/open-resolve-list/</link><description>New catalogue additions and recorded provider updates, grouped by catalogue release.</description><item><title>v1.36 - Provider updates and 17 new resources</title><link>https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36</link><guid isPermaLink="true">https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36</guid><pubDate>Fri, 01 Jan 2027 20:52:00 GMT</pubDate><description>## Verified provider updates
+
+### Auto-Editor
+
+31.13.0 → 31.14.0
+
+- Sets the output frame rate independently of the timeline and adds variable frame rate rendering.
+- Fixes packet writing for affected OBS recordings in issue #1299.
+- Combines adjacent effects and removes redundant flips.
+
+[Provider release notes](https://github.com/WyattBlue/auto-editor/releases/tag/31.14.0) · [OBS packet issue #1299](https://github.com/WyattBlue/auto-editor/issues/1299)
+
+### BadWords
+
+4.2.3 → 4.2.5
+
+- Adds experimental offline language switching on CUDA and Apple Silicon.
+- Speeds up cut recalculation on long recordings and fixes audio device changes and shutdown crashes.
+- Version 4.2.4 improves retake detection, script comparison and memory use on long recordings.
+
+[Provider release notes](https://github.com/veritus-git/BadWords/releases/tag/4.2.5) · [4.2.4](https://github.com/veritus-git/BadWords/releases/tag/4.2.4)
+
+### ColorEqualizer
+
+eq-v0.7.5 → eq-v0.7.8 (preview, stable remains eq-v0.7.5)
+
+- The v0.7.8 prerelease improves gamut protection, LMS matrix calculations and HDR luminance scaling.
+- The stable release remains eq-v0.7.5.
+
+[Provider release notes](https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.8) · [eq-v0.7.7](https://github.com/ciqueira/ColorEqualizer/releases/tag/eq-v0.7.7)
+
+### DaVinci Resolve MCP
+
+v11.12.1 → v11.19.3
+
+- Preserves the audio out mark when opening a clip in the viewer with no new out point in v11.19.3.
+- Adds full image sequence verification in v11.19.0 and fixes marker replacement and CDL imports in v11.18.15 and v11.18.14.
+- Fixes annotation copying and improves transcript search in v11.18.11 and v11.18.7.
+- Adds Fairlight limiter controls in v11.16.0 and multicam inspection in v11.15.0.
+
+[Provider release notes](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.3) · [Audio marks issue #509](https://github.com/samuelgursky/davinci-resolve-mcp/issues/509) · [Offline test issue #486](https://github.com/samuelgursky/davinci-resolve-mcp/issues/486) · [Database issue #482](https://github.com/samuelgursky/davinci-resolve-mcp/issues/482) · [Multicam issue #447](https://github.com/samuelgursky/davinci-resolve-mcp/issues/447) · [v11.19.2](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.2) · [v11.19.1](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.1) · [v11.19.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.19.0) · [v11.18.15](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.15) · [v11.18.14](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.14) · [v11.18.13](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.13) · [v11.18.12](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.12) · [v11.18.11](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.11) · [v11.18.10](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.10) · [v11.18.9](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.9) · [v11.18.8](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.8) · [v11.18.7](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.7) · [v11.18.6](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.6) · [v11.18.5](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.5) · [v11.18.4](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.4) · [v11.18.3](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.3) · [v11.18.2](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.2) · [v11.18.1](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.1) · [v11.18.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.18.0) · [v11.17.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.17.0) · [v11.16.2](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.2) · [v11.16.1](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.1) · [v11.16.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.16.0) · [v11.15.5](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.5) · [v11.15.4](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.4) · [v11.15.3](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.3) · [v11.15.2](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.2) · [v11.15.1](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.1) · [v11.15.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.15.0) · [v11.14.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.14.0) · [v11.13.0](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.13.0) · [v11.12.2](https://github.com/samuelgursky/davinci-resolve-mcp/releases/tag/v11.12.2)
+
+### davincibox
+
+v3.6.0 → v4.0.0
+
+- Moves the CLI to Codeberg and keeps setup.sh for backwards compatibility.
+- Adds CLI logging and fixes installer paths containing spaces and special characters in issues #144 and #253.
+
+[Provider release notes](https://github.com/zelikos/davincibox/releases/tag/v4.0.0) · [Installer path issue #144](https://github.com/zelikos/davincibox/issues/144) · [Special characters issue #253](https://github.com/zelikos/davincibox/issues/253) · [DaVinciBox CLI](https://codeberg.org/zelikos/davincibox-cli)
+
+### fotufilm-engine
+
+v1.20 → v2.0-beta.7 (preview, stable remains v1.20)
+
+- Beta 7 adds a photo library with filtering, flags and copying edits between photos.
+- Beta 6 changes Kodak 2383 and 2393 print rendering. Beta 5 adds film borders and lens profiles on Windows and Linux.
+- The beta includes a Mac Resolve plugin. Stable version 1.20 remains available.
+
+[Provider release notes](https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.7) · [v2.0-beta.6](https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.6) · [v2.0-beta.5](https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.5) · [v2.0-beta.4](https://github.com/DhaliwalX/fotufilm-engine/releases/tag/v2.0-beta.4)
+
+### shumai
+
+v0.7.6 → v0.7.8
+
+- Adds opt-in Kanban commands and team controls for agent and MCP operations.
+- Adds workspace branding. Version 0.7.7 supports direct review of compatible MP4 uploads and compares source and proxy video properties.
+
+[Provider release notes](https://github.com/shumaiOne/shumai/releases/tag/v0.7.8) · [v0.7.7](https://github.com/shumaiOne/shumai/releases/tag/v0.7.7)
+
+### smoothyapp
+
+v4.5.0 → v4.5.1
+
+- Restores reading the current Resolve timeline. The provider recommends working on a copy.
+- Provides macOS, Windows and Ubuntu builds. Ubuntu 22.04 has a known Sound Lab noise reduction issue.
+
+[Provider release notes](https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1) · [SmoothyApp changelog](https://smoothyedit.com/changelog)
+
+### autoresolvedeb
+
+Source update · 2026-12-31
+
+- Adds unzip to the dependency check and clears a stale DaVinciBox checkout before retrying an installation.
+
+[Compare source revisions](https://github.com/psygreg/autoresolvedeb/compare/0d1392a253e85a75f6a03d2654547ec0e24bd6a6...079952baff39d1592bf5aa7f3ffd53c0e4cef1f4) · [Source commit](https://github.com/psygreg/autoresolvedeb/commit/079952baff39d1592bf5aa7f3ffd53c0e4cef1f4)
+
+### Resolve Telemetry Overlay
+
+1.1.30 (build 202612141) → 1.1.34 (build 202612311)
+
+- Adds manual magnetic variation for course gauges, saved with the project.
+- Version 1.1.33 adds nautical units, Course Over Ground and Course Compass.
+- Version 1.1.32 fixes paused readings and fills short heart rate and power gaps during activity.
+
+[Provider release notes](https://ligh-t-ouch.com/resolve-telemetry-overlay/history?lang=en)
+
+## Added resources
+
+- [Faded-Balancer-OFX](https://github.com/fabiocolor/Faded-Balancer-OFX) (fabiocolor) — Balances faded film scans using an OpenFX plugin for Resolve Free and Studio. Free. [Source](https://github.com/fabiocolor/Faded-Balancer-OFX/releases/tag/v1.9.1)
+- [Open-Texture-OFX](https://github.com/Lo1s-pgn/Open-Texture-OFX) (Lo1s-pgn) — Combines halation, MTF blur and highlight diffusion in one node with factory presets. Free. [Source](https://github.com/Lo1s-pgn/Open-Texture-OFX/releases/tag/v0.1.23)
+- [Color-Palette-OFX](https://github.com/Lo1s-pgn/Color-Palette-OFX) (Lo1s-pgn) — Extracts 3 to 24 dominant colors in OKLab and overlays swatches sorted by weight, hue, lightness, saturation or temperature. Free. [Source](https://github.com/Lo1s-pgn/Color-Palette-OFX/releases/tag/v0.1.14)
+- [bloodshot-fusion](https://github.com/joshp123/bloodshot-fusion) (joshp123) — Compiles Bloodshot graphics into editable Resolve titles and effects with six OpenFX generators. Public source. [Source](https://github.com/joshp123/bloodshot-fusion/commit/5b88d4e828b7f545ba5149e61f806efe38ddbea2)
+- [resolve-box](https://github.com/psygreg/resolve-box) (psygreg) — Runs Resolve in AlmaLinux 10 containers. The launcher selects a CUDA or OpenCL image for the GPU. Public source. Resolve licensing applies. [Source](https://github.com/psygreg/resolve-box/commit/36f7b57a588265111c6bcc90fc443cf6b8847e9635b74da57c42ab7785498494)
+- [donclips-resolve-tools](https://github.com/donclips/donclips-resolve-tools) (donclips) — Includes single-node grades, film looks, anamorphic flares and a Reels safe-zone overlay. Free. [Source](https://github.com/donclips/donclips-resolve-tools/commit/8dc37b879eb25c8372a8868a02841952bb67068b)
+- [ordrett](https://github.com/stephanteig/ordrett) (stephanteig) — Transcribes files and timelines locally with NB-Whisper or Whisper Large v3 Turbo. Places timed subtitles back into Resolve. Free. [Source](https://github.com/stephanteig/ordrett/commit/2e2910c4e685f6fd0af8d015ccd7e436657a9833)
+- [caption-studio-free-subtitle-to-text-plus-plugin](https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin) (nogimarcell) — Edits, splits and merges native subtitles into animated Text+ clips on a new track. The interface is Hungarian. Free. [Version 2026.12.27.1](https://github.com/nogimarcell/caption-studio-free-subtitle-to-text-plus-plugin#readme)
+- [blender-agx-for-davinci-resolve-and-after-effects](https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects) (burakyak) — Transforms Blender AgX Log EXRs into Blender looks with DCTLs and ACES transforms. Includes sRGB and Rec.709 outputs. Free. [Source](https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects/releases/tag/v1.1.1)
+- [davinci-resolve-streamdock-plugin](https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin) (MeltdownCore) — Maps 475 Resolve shortcuts to the Soomfon Stream Controller and lets users record custom keys. Free. [Source](https://github.com/MeltdownCore/davinci-resolve-streamdock-plugin/releases/tag/v1.0.1)
+- [srt-to-text](https://github.com/Marlve/srt-to-text) (Marlve) — Converts subtitles to editable Text+ clips using a Lua script and Resolve’s built-in file picker. Free. [Source](https://github.com/Marlve/srt-to-text/commit/d1a9f468cc3af915680066a6cebdf3775e9d5a51)
+- [OpticalDiffusion](https://github.com/doriup/OpticalDiffusion) (doriup) — Simulates optical diffusion filters using measured filter data for Resolve and Livegrade Frontier. Free. [Source](https://github.com/doriup/OpticalDiffusion/releases/tag/v0.6.1)
+- [newb-editor-tools](https://github.com/call-me-newbie/newb-editor-tools) (call-me-newbie) — Includes Simple Deflicker, Simple Outline &amp; Fill and Simple Showcase for animated outlines and framed video. Free. [Source](https://github.com/call-me-newbie/newb-editor-tools/commit/7fb56f0159d3d14fc1d5b4598b194a110120fb92)
+- [polyQuickshade](https://github.com/PolyNub/polyQuickshade) (PolyNub) — Adds directional highlights, shadows and rim lighting to transparent artwork. Includes eight presets and a Text+ example. Free. [Source](https://github.com/PolyNub/polyQuickshade/releases/tag/v1.0.0)
+- [kanti-voice-resolve](https://github.com/kantiai/kanti-voice-resolve) (kantiai) — Generates English voiceovers from blue timeline markers or subtitles and places them on a separate audio track. Free. [Source](https://github.com/kantiai/kanti-voice-resolve/releases/tag/v1.0.0)
+- [resolve-ding-error-flash](https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash) (HiMyNameIsZuzi) — Adds a timed flash effect for ding and error cues in gaming clips and short videos. Free. [Source](https://github.com/HiMyNameIsZuzi/resolve-ding-error-flash/commit/a17bf02a60aa87cab1387cf5e8f5fc9cf023ea36)
+- [davinci-resolve-skill](https://github.com/t2y/davinci-resolve-skill) (t2y) — Agent skill for headless editing with Resolve and ffmpeg. Supports condensing footage, stabilization, GPX overlays and captions. Free. [Version 0.4.0](https://github.com/t2y/davinci-resolve-skill/blob/main/CHANGELOG.md)</description></item><item><title>v1.35 - Resolve 21.2.2 and verified provider updates</title><link>https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35</link><guid isPermaLink="true">https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.35</guid><pubDate>Thu, 24 Dec 2026 21:20:42 GMT</pubDate><description>## Verified provider updates
 
 ### DaVinci Resolve and Resolve Studio
 

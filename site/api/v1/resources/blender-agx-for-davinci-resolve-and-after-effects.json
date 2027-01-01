@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "resource": {
+    "id": "blender-agx-for-davinci-resolve-and-after-effects",
+    "name": "blender-agx-for-davinci-resolve-and-after-effects",
+    "creator": "burakyak",
+    "url": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+    "origin": "github",
+    "official": false,
+    "reference": false,
+    "category": "Color grading, DCTLs, film looks, and color science",
+    "kind": "dctl",
+    "tasks": [
+      "color"
+    ],
+    "tags": [
+      "blender",
+      "agx log",
+      "acescct",
+      "exr",
+      "rec.709",
+      "punchy"
+    ],
+    "description": "Transforms Blender AgX Log EXRs into Blender looks with DCTLs and ACES transforms. Includes sRGB and Rec.709 outputs.",
+    "access": "Free.",
+    "accessGroup": "free",
+    "platforms": [
+      "Windows"
+    ],
+    "platformNotes": "Windows installer. Provider tested Resolve 21.2 with Blender 5.3.1.",
+    "requirements": {
+      "editions": [],
+      "resolve": [],
+      "architectures": [],
+      "gpu": null,
+      "processing": "unknown",
+      "pricing": "free",
+      "account": "unknown",
+      "dependencies": null,
+      "installation": null
+    },
+    "evidence": [
+      {
+        "field": "platforms",
+        "source": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects#readme",
+        "note": "Windows installer. Provider tested Resolve 21.2 with Blender 5.3.1.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "requirements",
+        "source": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects#readme",
+        "note": "Windows installer. Provider tested Resolve 21.2 with Blender 5.3.1.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      },
+      {
+        "field": "version",
+        "source": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects/releases/tag/v1.1.1",
+        "note": "Published release.",
+        "level": "documented",
+        "checked_at": "2027-01-02"
+      }
+    ],
+    "unknownFields": [
+      "Resolve edition",
+      "Resolve version",
+      "architecture",
+      "processing"
+    ],
+    "recommended": false,
+    "recommendation": null,
+    "previousUrls": [],
+    "version": {
+      "name": "burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+      "url": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects",
+      "kind": "stable-release",
+      "version": "v1.1.1",
+      "source": "https://github.com/burakyak/blender-agx-for-davinci-resolve-and-after-effects/releases/tag/v1.1.1",
+      "date": "2026-12-30T05:42:07Z",
+      "date_kind": "release",
+      "checked_at": "2027-01-02",
+      "note": "Original provider documentation reviewed."
+    },
+    "releaseDate": "2026-12-30T05:42:07Z",
+    "activityDate": "2026-12-30T06:30:05Z",
+    "stars": 0,
+    "metadataChecked": "2027-01-01T20:52:00.881Z",
+    "history": [],
+    "catalogueReleases": [
+      {
+        "version": "v1.36",
+        "url": "https://github.com/subtlesayak/open-resolve-list/releases/tag/v1.36"
+      }
+    ]
+  }
+}

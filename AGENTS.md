@@ -1,5 +1,7 @@
 # Listing updates
 
+Before each update, verify the latest published catalogue release and the previous review cutoff. Cover the entire interval through the current run, including any gap before publication. Follow the date-window and incomplete-check rules in [Every listings update](WEBSITE.md#every-listings-update).
+
 Treat every "update listings" request as a review of **all sources used by this project so far**, not only the latest additions or the main Resolve subreddit. Follow [Every listings update](WEBSITE.md#every-listings-update) and [Contributing](CONTRIBUTING.md).
 
 Build the source checklist from the maintained discovery/evidence ledgers, existing listings, credits and local research follow-up notes. Include every previously used source and retain newly discovered sources for future runs. Record inaccessible or incomplete checks explicitly; do not silently skip sources or claim exhaustive coverage.

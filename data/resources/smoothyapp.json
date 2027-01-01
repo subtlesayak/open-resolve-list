@@ -34,15 +34,15 @@
     "Windows",
     "Linux"
   ],
-  "platform_notes": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
+  "platform_notes": "macOS, Windows and Ubuntu x64. Sound Lab noise reduction has a known issue on Ubuntu 22.04.",
   "display_platforms": "macOS;Windows;Linux",
-  "display_platform_notes": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
-  "platform_source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
-  "platform_checked_at": "2026-12-25",
+  "display_platform_notes": "macOS, Windows and Ubuntu x64. Sound Lab noise reduction has a known issue on Ubuntu 22.04.",
+  "platform_source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
+  "platform_checked_at": "2027-01-02",
   "research_snapshot": "2026-11-30",
   "stars": 2,
-  "last_pushed_at": "2026-12-19T21:40:11Z",
-  "metadata_checked_at": "2026-12-24T21:10:32.670Z",
+  "last_pushed_at": "2026-12-25T15:06:49Z",
+  "metadata_checked_at": "2027-01-01T20:40:14.506Z",
   "requirements": {
     "editions": [
       "Free"
@@ -63,11 +63,11 @@
     "name": "alibahrawy/smoothyapp",
     "url": "https://github.com/alibahrawy/smoothyapp",
     "kind": "stable-release",
-    "version": "v4.5.0",
-    "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
-    "date": "2026-12-19T21:40:12Z",
+    "version": "v4.5.1",
+    "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
+    "date": "2026-12-25T15:06:50Z",
     "date_kind": "release",
-    "checked_at": "2026-12-24T21:17:48.409Z",
+    "checked_at": "2027-01-01T20:52:00.881Z",
     "note": "Original provider evidence reviewed."
   },
   "evidence": [
@@ -80,23 +80,49 @@
     },
     {
       "field": "version",
-      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
       "note": "Verified provider version.",
       "level": "documented",
-      "checked_at": "2026-12-25"
+      "checked_at": "2027-01-02"
     },
     {
       "field": "platforms",
-      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.0",
-      "note": "Apple Silicon and Windows x64 builds for 4.5.0. Ubuntu x64 uses the earlier 4.0.2 release.",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
+      "note": "macOS, Windows and Ubuntu x64. Sound Lab noise reduction has a known issue on Ubuntu 22.04.",
       "level": "documented",
-      "checked_at": "2026-12-25"
+      "checked_at": "2027-01-02"
     }
   ],
   "unknownFields": [],
   "recommended": false,
   "recommendation": null,
   "history": [
+    {
+      "name": "alibahrawy/smoothyapp",
+      "display_name": "smoothyapp",
+      "url": "https://github.com/alibahrawy/smoothyapp",
+      "from": "v4.5.0",
+      "to": "v4.5.1",
+      "release": "v1.36",
+      "catalogue_date": "2027-01-02",
+      "upstream_date": "2026-12-25T15:06:50Z",
+      "source": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1",
+      "changes": [
+        "Restores reading the current Resolve timeline. The provider recommends working on a copy.",
+        "Provides macOS, Windows and Ubuntu builds. Ubuntu 22.04 has a known Sound Lab noise reduction issue."
+      ],
+      "summary": "Restores reading the current Resolve timeline. The provider recommends working on a copy. Provides macOS, Windows and Ubuntu builds. Ubuntu 22.04 has a known Sound Lab noise reduction issue.",
+      "changelogs": [
+        {
+          "label": "Provider release notes",
+          "url": "https://github.com/alibahrawy/smoothyapp/releases/tag/v4.5.1"
+        },
+        {
+          "label": "SmoothyApp changelog",
+          "url": "https://smoothyedit.com/changelog"
+        }
+      ]
+    },
     {
       "name": "alibahrawy/smoothyapp",
       "display_name": "smoothyapp",

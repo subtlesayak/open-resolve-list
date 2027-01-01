@@ -76,11 +76,15 @@ Search topics are maintained as `tags` and `search_sources` in each canonical re
 
 Every **update listings** request must revisit **all sources used by the project so far**, including earlier discovery sources and unresolved leads. The source set grows with each update; do not limit a run to recent additions, a few preferred providers or one subreddit.
 
+Before building the checklist, compare the latest published GitHub release timestamp with `data/latest-update.json`, `data/catalogue-releases.json` and the previous local review notes. Use the earliest of the last publication and the previous scan cutoff as the inclusive start. A maintenance review may be newer than the last release. If the cutoff is missing, start at midnight on the last update date in the catalogue's time zone. Revisit earlier unresolved sources and any gaps from partial checks.
+
+Record the start and current cutoff as UTC timestamps in local notes. Apply this interval to discovery, release and tag checks, changelogs, provider news, issues, posts and comments. Include the full trailing seven days for Reddit even if the last update was more recent. Compare against existing evidence to avoid duplicate entries. Recheck changes through the final cutoff before publication. Save the cutoff even for a review without a release and retain the earlier start for incomplete sources.
+
 An update run follows this order:
 
 1. Build the accumulated source checklist.
 2. Check every maintained GitHub repository, its releases, tags and discovered changelogs. Review the catalogue and upstream issue queues using the [GitHub issues review](#github-issues-review).
-3. Check external providers, BMD support pages, marketplaces and all maintained Reddit communities for the preceding seven days.
+3. Check external providers, BMD support pages, marketplaces and all maintained Reddit communities across the review window.
 4. Verify every candidate against its original provider.
 5. Update canonical records, versions, tags, platforms and compatibility evidence.
 6. Record each qualifying provider change in `data/provider-updates.json` with its source changelog.
@@ -117,9 +121,9 @@ For every new item, generate and review descriptive search tags from its title, 
 - Review each maintained upstream GitHub issue tracker for reports updated since the last review, including newly closed issues and earlier unresolved leads. For a claimed fix, follow the link to provider release notes, a merged pull request or a commit. Confirm which published version contains the fix before recording it as released. If the change is only verified in source, use the existing **Source update** convention where it qualifies. Keep the original release or source link in the changelog and resource history. Issue closure alone is insufficient evidence of a fix.
 - Record the review window, inaccessible or disabled trackers, unresolved reports and next actions in the local research notes. Retain the issue and provider links for follow-up. Keep raw issue text, logs and personal details out of published materials.
 
-### Reddit review: trailing seven days
+### Reddit review: since the last update, at least seven days
 
-Every **update listings** request includes posts and comments from the seven days immediately preceding the update across **r/davinciresolve, r/editors, r/VideoEditing, r/colorists, r/ColorGrading, r/AudioPost, r/vfx, r/bmpcc, r/blackmagicdesign, r/cinematography and r/Filmmakers**. Include any additional communities used in subsequent research. Record the review time and exact window in the local research notes. Check recent posts and their comment threads, and recent comments on older posts when accessible. Follow relevant links for new tools, creator resources, releases, changelogs and corrections to existing listings.
+Every **update listings** request includes posts and comments from the earlier of the review start and seven days before the cutoff across **r/davinciresolve, r/editors, r/VideoEditing, r/colorists, r/ColorGrading, r/AudioPost, r/vfx, r/bmpcc, r/blackmagicdesign, r/cinematography and r/Filmmakers**. Include any additional communities used in subsequent research. Record the review time and exact window in the local research notes. Check recent posts and their comment threads, and recent comments on older posts when accessible. Follow relevant links for new tools, creator resources, releases, changelogs and corrections to existing listings.
 
 Use Reddit as a discovery lead: verify additions and factual changes against original creator or official sources, deduplicate existing items, and generate reviewed search tags for new entries. Keep Reddit post/comment permalinks as discovery sources when relevant, and credit contributors where appropriate. Do not treat vote counts, anecdotes or comment dates as proof of compatibility or a product release date.
 

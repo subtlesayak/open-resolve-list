@@ -38,7 +38,7 @@ Each README category starts with a complete repository list sorted A–Z by repo
 
 - Link to the original public GitHub repository with a clear DaVinci Resolve or Fusion connection.
 - Choose the most relevant category; list each repository once.
-- Every listings update revisits all previously used sources, reconstructed from the discovery/evidence ledgers and local follow-up notes, including all eleven Reddit communities and their previous 14 days of posts/comments. Verify linked creator sources and report inaccessible or partial checks; follow [Every listings update](WEBSITE.md#every-listings-update) and the [Reddit review workflow](WEBSITE.md#reddit-review-trailing-seven-days).
+- Review all previously used sources from the last update through the current cutoff. Use discovery and evidence ledgers and local follow-up notes. Include at least seven days of Reddit posts and comments across all maintained communities. Verify linked creator sources and report inaccessible or partial checks. Follow [Every listings update](WEBSITE.md#every-listings-update) and the [Reddit review workflow](WEBSITE.md#reddit-review-since-the-last-update-at-least-seven-days).
 - Generate and review search tags for every new canonical record, with original source links. Commit tags alongside the item and rebuild the website; see [Every listings update](WEBSITE.md#every-listings-update).
 - Give a short, factual description of what the project provides.
 - Check upstream licensing before using **Free**. Use **Public** when access is known but licensing has not been established; use **Mixed** for combined free and paid offerings.
